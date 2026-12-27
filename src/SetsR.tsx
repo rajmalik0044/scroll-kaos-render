@@ -60,7 +60,7 @@ export const rporchdoor: Set3 = ({ t, v, len }) => {
 };
 rporchdoor.camR = (v) => camR(v, [1.2, 1.75, 4.2], [0, 1.3, 0.5], { fov: 60, box: PORCH_BOX });
 
-export const rzombiedrag: Set3 = ({ t }) => (
+export const rzombiedrag: Set3 = ({ t, v }) => (
   <>
     <SuburbanFront t={t} doorOpen={0.85} blood />
     <Person s={HERO_BLOOD} at={[0, 0.32, 0.45]} rot={0} t={t} pose={v?.pose || 'reach'} expr={v?.expr || 'scream'} seed={3} />
@@ -68,7 +68,7 @@ export const rzombiedrag: Set3 = ({ t }) => (
 );
 rzombiedrag.camR = (v) => camR(v, [0.8, 0.78, 2.2], [0, 0.7, 0.45], { fov: 48, box: PORCH_BOX }, 0.22);
 
-export const rstudio: Set3 = ({ t }) => (
+export const rstudio: Set3 = ({ t, v }) => (
   <>
     <StudioRoom t={t} blood />
     <Person s={HERO} at={[-0.9, 0, -1.35]} rot={Math.PI} t={t} pose={v?.pose || 'sit'} busy="work" expr={v?.expr || 'smile'} seed={2} />
@@ -88,7 +88,7 @@ export const rbloodkit: Set3 = ({ t, tag }) => {
 };
 rbloodkit.camR = (v) => camR(v, [-0.15, 1.25, -1.35], [-0.65, 0.9, -2.05], { fov: 44, box: ROOM_BOX }, 0.22);
 
-export const rroadstop: Set3 = ({ t }) => (
+export const rroadstop: Set3 = ({ t, v }) => (
   <>
     <Night t={t} density={0.014} amb={0.95} ambC="#ffd2b8" moonI={1.0} rim={0.45} fill={0.4} stars={false} fog={KIT.fog} />
     <Ground flat={20} c="#2b2d34" />
@@ -99,7 +99,7 @@ export const rroadstop: Set3 = ({ t }) => (
 );
 rroadstop.camR = (v) => camR(v, [3.8, 1.75, 4.1], [1.4, 1.3, 0.6], { fov: 58, box: ROAD_BOX });
 
-export const rhalldad: Set3 = ({ t, tag }) => {
+export const rhalldad: Set3 = ({ t, v, tag }) => {
   tag({ at: [-1.5, 2.15, -1.5], text: '2:45 PM', big: true });
   return (
     <>

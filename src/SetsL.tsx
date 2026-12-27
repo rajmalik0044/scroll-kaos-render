@@ -64,7 +64,7 @@ export const porchdoor: Set3 = ({ t, v, len }) => {
 porchdoor.cam = (v) =>
   onSpeaker(cam(v, [2.1, 1.5, 4.4], [0, 1.25, 0.5], { fov: 46, box: PORCH_BOX }), { man: headTop(HERO_BLOOD, [0, 0.32, 0.22]) }, v);
 
-export const zombiedrag: Set3 = ({ t }) => (
+export const zombiedrag: Set3 = ({ t, v }) => (
   <>
     <SuburbanFront t={t} doorOpen={0.85} blood />
     <Person s={HERO_BLOOD} at={[0, 0.32, 0.45]} rot={0} t={t} pose={v?.pose || 'reach'} expr={v?.expr || 'scream'} seed={3} />
@@ -97,7 +97,7 @@ export const studio: Set3 = ({ t, v }) => (
 studio.cam = (v) =>
   onSpeaker(cam(v, [2.2, 1.65, 2.9], [0, 1.2, -1.3], { fov: 46, box: ROOM_BOX }), { teacher: headTop(TEACHER, [0.35, 0, -0.5]) }, v);
 
-export const bloodkit: Set3 = ({ t }) => (
+export const bloodkit: Set3 = ({ t, v }) => (
   <>
     <StudioRoom t={t} blood />
     <StageBloodProps at={[-0.65, 0.82, -2.05]} t={t} spread={1.2} />

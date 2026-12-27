@@ -204,10 +204,13 @@ export const CamGuard: React.FC<{ s: CamState; W: number; H: number; on?: boolea
   React.useLayoutEffect(() => {
     if (!on) return;
     scene.updateMatrixWorld(true);
+    _ray.camera = camera as THREE.Camera;
+    const solids: THREE.Object3D[] = [];
+    scene.traverse((o: THREE.Object3D) => { if (solid(o)) solids.push(o); });
     const look = new THREE.Vector3(s.look[0], s.look[1], s.look[2]);
     const dir = new THREE.Vector3(s.pos[0], s.pos[1], s.pos[2]).sub(look); const D = dir.length(); if (D < 1e-3) return; dir.normalize();
     _ray.set(look, dir); _ray.near = 0.02; _ray.far = D + CLEAR + 0.01;
-    const hits = _ray.intersectObjects(scene.children, true).filter((h) => solid(h.object)).map((h) => ({ d: h.distance, r: radius(h.object) }));
+    const hits = _ray.intersectObjects(solids, false).map((h) => ({ d: h.distance, r: radius(h.object) }));
     let safe = safeDistance(hits, D);
     // PROXIMITY: a thin body (a skeleton-thin creature, a chair) can surround the camera without the ray touching it. Any
     // small solid part whose padded bounds hold the camera pushes it toward the subject until it is clear. The parts
@@ -239,7 +242,7 @@ export const CamGuard: React.FC<{ s: CamState; W: number; H: number; on?: boolea
         const up = base.clone(); up.y += k * 0.18;
         const d2 = up.clone().sub(look); const D2 = d2.length(); d2.normalize();
         _ray.set(look, d2); _ray.near = 0.02; _ray.far = D2 + 0.01;
-        const h2 = _ray.intersectObjects(scene.children, true).filter((h) => solid(h.object)).map((h) => ({ d: h.distance, r: radius(h.object) }));
+        const h2 = _ray.intersectObjects(solids, false).map((h) => ({ d: h.distance, r: radius(h.object) }));
         if (safeDistance(h2, D2) >= D2 - 1e-3) {
           applyCam(camera as THREE.PerspectiveCamera, { ...s, pos: [up.x, up.y, up.z] }, W / H);
           advance(performance.now());
