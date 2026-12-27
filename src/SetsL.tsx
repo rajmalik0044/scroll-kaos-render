@@ -62,7 +62,7 @@ export const porchdoor: Set3 = ({ t, v, len }) => {
   );
 };
 porchdoor.cam = (v) =>
-  onSpeaker(cam(v, [2.1, 1.5, 4.4], [0, 1.25, 0.5], { fov: 46, box: PORCH_BOX }), { man: headTop(HERO_BLOOD, [0, 0.32, 0.22]) }, v);
+  onSpeaker(cam(v, [1.55, 1.48, 3.85], [0, 1.25, 0.55], { fov: 44, box: PORCH_BOX }), { man: headTop(HERO_BLOOD, [0, 0.32, 0.22]) }, v);
 
 export const zombiedrag: Set3 = ({ t, v }) => (
   <>
@@ -70,7 +70,7 @@ export const zombiedrag: Set3 = ({ t, v }) => (
     <Person s={HERO_BLOOD} at={[0, 0.32, 0.45]} rot={0} t={t} pose={v?.pose || 'reach'} expr={v?.expr || 'scream'} seed={3} />
   </>
 );
-zombiedrag.cam = (v) => cam(v, [0.95, 0.68, 2.2], [0.05, 0.6, 0.45], { fov: 38, box: PORCH_BOX }, 0.22);
+zombiedrag.cam = (v) => cam(v, [0.95, 1.15, 2.2], [0.02, 0.95, 0.45], { fov: 40, box: PORCH_BOX }, 0.35);
 
 export const porchshock: Set3 = ({ t, v, tag }) => {
   if (v?.tag) tag({ at: [-0.65, 2.05, 1.35], text: '2:45 PM', big: true });
@@ -83,7 +83,7 @@ export const porchshock: Set3 = ({ t, v, tag }) => {
     </>
   );
 };
-porchshock.cam = (v) => cam(v, [0.2, 1.55, 3.8], [0, 1.4, 1.35], { fov: 40, box: PORCH_BOX }, 0.62);
+porchshock.cam = (v) => cam(v, [0.25, 1.48, 3.55], [0, 1.32, 1.35], { fov: 42, box: PORCH_BOX }, 0.62);
 
 // ---- 2: Theatre makeup class (October 2011)
 export const studio: Set3 = ({ t, v }) => (
@@ -101,21 +101,21 @@ export const bloodkit: Set3 = ({ t, v }) => (
   <>
     <StudioRoom t={t} blood />
     <StageBloodProps at={[-0.65, 0.82, -2.05]} t={t} spread={1.2} />
-    <Person s={HERO} at={[-0.9, 0, -1.35]} rot={Math.PI} t={t} pose={v?.pose || 'sit'} busy="work" expr={v?.expr || 'determined'} seed={2} />
+    <Person s={HERO} at={[-1.35, 0, -1.5]} rot={Math.PI * 0.72} t={t} pose={v?.pose || 'sit'} busy="work" expr={v?.expr || 'determined'} seed={2} />
   </>
 );
-bloodkit.cam = (v) => cam(v, [-0.15, 1.2, -1.45], [-0.65, 0.9, -2.05], { fov: 34, box: ROOM_BOX }, 0.22);
+bloodkit.cam = (v) => cam(v, [0.15, 1.35, -1.1], [-0.75, 1.0, -2.0], { fov: 38, box: ROOM_BOX }, 0.35);
 
 export const mirrorcheck: Set3 = ({ t, tag }) => {
-  tag({ at: [-0.9, 1.75, -1.4], text: 'STAGE BLOOD', big: true });
+  tag({ at: [-0.9, 1.75, -1.45], text: 'STAGE BLOOD', big: true });
   return (
     <>
       <StudioRoom t={t} blood />
-      <Person s={HERO_BLOOD} at={[-0.9, 0, -1.45]} rot={Math.PI} t={t} pose="idle" expr="smile" seed={3} />
+      <Person s={HERO_BLOOD} at={[-0.9, 0, -1.45]} rot={Math.PI * 0.42} t={t} pose="idle" expr="smile" seed={3} />
     </>
   );
 };
-mirrorcheck.cam = (v) => cam(v, [-0.55, 1.55, -0.25], [-0.9, 1.45, -1.45], { fov: 36, box: ROOM_BOX }, 0.42);
+mirrorcheck.cam = (v) => cam(v, [-1.95, 1.52, -0.55], [-0.9, 1.38, -1.55], { fov: 38, box: ROOM_BOX }, 0.45);
 
 // ---- 3: Pulled over by campus police
 export const roadstop: Set3 = ({ t, v }) => (
@@ -168,18 +168,18 @@ clockshot.cam = (v) => cam(v, [0.35, 1.85, -1.1], [-1.64, 1.92, -1.5], { fov: 32
 export const doorapproach: Set3 = ({ t }) => (
   <>
     <HallInterior t={t} doorOpen={0} blood />
-    <Person s={HERO_BLOOD} at={[0, 0, 2.2]} rot={0} t={t} pose="walk" speed={0.5} travel={false} expr="scream" seed={3} />
+    <Person s={HERO_BLOOD} at={[0, 0, 1.95]} rot={0} t={t} pose="walk" speed={0.5} travel={false} expr="scream" seed={3} />
   </>
 );
-doorapproach.cam = (v) => cam(v, [-1.1, 1.45, 0.2], [0, 1.2, 2.6], { fov: 42, box: HALL_BOX });
+doorapproach.cam = (v) => cam(v, [0.95, 1.38, 3.2], [0, 1.15, 1.95], { fov: 44, box: HALL_BOX });
 
 export const doorgrip: Set3 = ({ t }) => (
   <>
     <HallInterior t={t} doorOpen={0.04} blood />
-    <Person s={HERO_BLOOD} at={[0, 0, 2.95]} rot={0} t={t} pose="reach" expr="scream" seed={3} />
+    <Person s={HERO_BLOOD} at={[0, 0, 2.85]} rot={0} t={t} pose="reach" expr="scream" seed={3} />
   </>
 );
-doorgrip.cam = (v) => cam(v, [-0.9, 1.15, 2.1], [0.2, 1.05, 3.45], { fov: 36, box: HALL_BOX }, 0.22);
+doorgrip.cam = (v) => cam(v, [-0.95, 1.25, 1.85], [0.15, 1.05, 3.35], { fov: 40, box: HALL_BOX }, 0.35);
 
 export const dooropen: Set3 = ({ t, len, v }) => {
   const open = 0.05 + 0.78 * ss(t / Math.max(1, len));
@@ -230,7 +230,7 @@ export const devilrumor: Set3 = ({ t, v, tag }) => {
   );
 };
 devilrumor.cam = (v) =>
-  onSpeaker(cam(v, [0.8, 1.55, 9.2], [-2.2, 1.3, 6.8], { fov: 42, box: PORCH_BOX }), { solicitor: headTop(SOLICITOR_A, [-2.0, 0, 7.2]) }, v);
+  onSpeaker(cam(v, [0.85, 1.5, 9.0], [-2.0, 1.15, 6.2], { fov: 42, box: PORCH_BOX }), { solicitor: headTop(SOLICITOR_A, [-2.0, 0, 7.2]) }, v);
 
 // ---- End screen (last 10 s)
 export const end: Set3 = ({ t }) => (

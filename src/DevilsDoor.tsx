@@ -73,20 +73,147 @@ export const KID_B: P3 = {
   name: 'Nephew',
 };
 
-export const ROOM_BOX: [number, number, number, number, number, number] = [-3.1, 3.1, 0.15, 2.75, -2.85, 4.9];
-export const HALL_BOX: [number, number, number, number, number, number] = [-1.45, 1.45, 0.15, 2.65, -4.6, 4.2];
-export const PORCH_BOX: [number, number, number, number, number, number] = [-6.5, 6.5, 0.2, 4.5, -1.5, 10.5];
-export const ROAD_BOX: [number, number, number, number, number, number] = [-7.0, 7.0, 0.2, 4.5, -6.0, 9.5];
+export const ROOM_BOX: [number, number, number, number, number, number] = [-3.1, 3.1, 0.25, 2.65, -2.85, 4.5];
+export const HALL_BOX: [number, number, number, number, number, number] = [-1.38, 1.38, 0.35, 2.35, -4.2, 3.35];
+export const PORCH_BOX: [number, number, number, number, number, number] = [-5.8, 5.8, 0.9, 3.8, -1.2, 9.8];
+export const ROAD_BOX: [number, number, number, number, number, number] = [-6.5, 6.5, 0.6, 3.8, -5.5, 8.8];
 
-const canvasTex = (w: number, h: number, draw: (x: CanvasRenderingContext2D, w: number, h: number) => void) => {
+const canvasTex = (w: number, h: number, draw: (x: CanvasRenderingContext2D, w: number, h: number) => void, rx = 1, ry = 1) => {
   const c = document.createElement('canvas');
   c.width = w;
   c.height = h;
   draw(c.getContext('2d')!, w, h);
   const t = new THREE.CanvasTexture(c);
   t.colorSpace = THREE.SRGBColorSpace;
+  if (rx !== 1 || ry !== 1) {
+    t.wrapS = t.wrapT = THREE.RepeatWrapping;
+    t.repeat.set(rx, ry);
+  }
   return t;
 };
+
+let SKY_TEX: THREE.Texture | null = null;
+const skyTex = () =>
+  (SKY_TEX ??= canvasTex(512, 256, (x, w, h) => {
+    const g = x.createLinearGradient(0, 0, 0, h);
+    g.addColorStop(0, '#182238');
+    g.addColorStop(0.45, '#2b344d');
+    g.addColorStop(0.74, '#4c4654');
+    g.addColorStop(0.92, '#7d5646');
+    g.addColorStop(1, '#26242a');
+    x.fillStyle = g;
+    x.fillRect(0, 0, w, h);
+    const q = rng(31);
+    for (let i = 0; i < 65; i++) {
+      const cx = q() * w;
+      const cy = h * (0.06 + q() * 0.68);
+      const cw = 50 + q() * 140;
+      const ch = 10 + q() * 24;
+      x.fillStyle = q() > 0.45 ? `rgba(170,130,115,${0.12 + q() * 0.14})` : `rgba(22,28,46,${0.25 + q() * 0.2})`;
+      x.beginPath();
+      x.ellipse(cx, cy, cw, ch, 0, 0, Math.PI * 2);
+      x.fill();
+    }
+    // Distant silhouetted autumn treeline along horizon
+    x.fillStyle = '#1b1d24';
+    for (let bx = 0; bx < w; bx += 10) {
+      const bh = 28 + q() * 34;
+      x.beginPath();
+      x.moveTo(bx - 12, h);
+      x.lineTo(bx + 5, h - bh);
+      x.lineTo(bx + 22, h);
+      x.fill();
+    }
+  }, 3, 1));
+
+let SIDING_TEX: THREE.Texture | null = null;
+const sidingTex = () =>
+  (SIDING_TEX ??= canvasTex(256, 256, (x, w, h) => {
+    x.fillStyle = '#928277';
+    x.fillRect(0, 0, w, h);
+    const q = rng(19);
+    for (let y = 0; y < h; y += 22) {
+      x.fillStyle = q() > 0.5 ? '#87776c' : '#9c8c80';
+      x.fillRect(0, y, w, 19);
+      x.fillStyle = '#53473f';
+      x.fillRect(0, y + 19, w, 3);
+    }
+    for (let i = 0; i < 450; i++) {
+      x.fillStyle = `rgba(40,30,24,${q() * 0.12})`;
+      x.fillRect(q() * w, q() * h, 6 + q() * 14, 2);
+    }
+  }, 4, 2));
+
+let ROOF_TEX: THREE.Texture | null = null;
+const roofTex = () =>
+  (ROOF_TEX ??= canvasTex(256, 256, (x, w, h) => {
+    x.fillStyle = '#473934';
+    x.fillRect(0, 0, w, h);
+    const q = rng(42);
+    for (let r = 0; r * 20 < h; r++) {
+      const off = (r % 2) * 18;
+      for (let c = -20; c < w; c += 36) {
+        x.fillStyle = q() > 0.5 ? '#3b2e2a' : '#564741';
+        x.fillRect(c + off + 2, r * 20 + 2, 32, 16);
+      }
+    }
+  }, 5, 3));
+
+let ASPHALT_TEX: THREE.Texture | null = null;
+const asphaltTex = () =>
+  (ASPHALT_TEX ??= canvasTex(256, 256, (x, w, h) => {
+    x.fillStyle = '#2f323a';
+    x.fillRect(0, 0, w, h);
+    const q = rng(53);
+    for (let i = 0; i < 1400; i++) {
+      const v = Math.floor(28 + q() * 48);
+      x.fillStyle = `rgb(${v},${v + 2},${v + 6})`;
+      x.fillRect(q() * w, q() * h, 2 + q() * 3, 2 + q() * 3);
+    }
+    x.fillStyle = '#d4a63a';
+    x.fillRect(0, h / 2 - 4, w * 0.65, 8);
+  }, 6, 1));
+
+let CONCRETE_TEX: THREE.Texture | null = null;
+const concreteTex = () =>
+  (CONCRETE_TEX ??= canvasTex(256, 256, (x, w, h) => {
+    x.fillStyle = '#827b72';
+    x.fillRect(0, 0, w, h);
+    const q = rng(64);
+    for (let i = 0; i < 900; i++) {
+      x.fillStyle = q() > 0.5 ? 'rgba(40,36,30,0.16)' : 'rgba(220,210,195,0.14)';
+      x.fillRect(q() * w, q() * h, 3 + q() * 4, 3 + q() * 4);
+    }
+    x.fillStyle = '#4f4840';
+    for (let p = 64; p < w; p += 64) x.fillRect(p, 0, 3, h);
+    for (let p = 64; p < h; p += 64) x.fillRect(0, p, w, 3);
+  }, 4, 2));
+
+let DROPCLOTH_TEX: THREE.Texture | null = null;
+const dropclothTex = () =>
+  (DROPCLOTH_TEX ??= canvasTex(256, 256, (x, w, h) => {
+    x.fillStyle = '#d8ccb6';
+    x.fillRect(0, 0, w, h);
+    const q = rng(78);
+    x.fillStyle = '#2d2824';
+    for (let r = 14; r < h; r += 16) {
+      x.fillRect(14, r, 96 + (q() > 0.4 ? 120 : 40), 4);
+    }
+    // theatrical blood smudges on paper sheet
+    for (let i = 0; i < 24; i++) {
+      x.fillStyle = `rgba(155,18,22,${0.35 + q() * 0.45})`;
+      x.beginPath();
+      x.arc(q() * w, q() * h, 4 + q() * 14, 0, Math.PI * 2);
+      x.fill();
+    }
+  }));
+
+const TwilightDome: React.FC = () => (
+  <mesh position={[0, 10, 0]} userData={{ noCam: true }}>
+    <cylinderGeometry args={[34, 34, 32, 28, 1, true]} />
+    <meshBasicMaterial map={skyTex()} side={THREE.BackSide} fog={false} />
+  </mesh>
+);
 
 // ---- STORY OBJECT 1: FrontDoor (panelled timber door, brass handle, knocker, peephole, frame, threshold)
 export const FrontDoor: React.FC<{ at?: V3; rot?: number; open?: number; lit?: number; t: number }> = ({
@@ -189,7 +316,10 @@ export const MakeupStation: React.FC<{ at?: V3; rot?: number; t: number; blood?:
     <Chair at={[0, 0, 0.62]} rot={Math.PI} c="#362c28" />
     {/* vanity mirror frame & glowing bulbs */}
     <mesh position={[0, 1.38, -0.26]} material={M('#2e2522')} geometry={RBOX(1.16, 0.96, 0.06, 0.02)} />
-    <mesh position={[0, 1.38, -0.22]} material={M('#8da2b0', { m: 0.75, r: 0.15 })}><planeGeometry args={[0.96, 0.76]} /></mesh>
+    {/* mirror reflection hint */}
+    <mesh position={[0, 1.38, -0.22]} material={M('#6c7e8c', { m: 0.7, r: 0.2 })}><planeGeometry args={[0.96, 0.76]} /></mesh>
+    <mesh position={[0, 1.36, -0.215]} material={M('#b89a86', { op: 0.28 })}><circleGeometry args={[0.18, 16]} /></mesh>
+    <mesh position={[0, 1.12, -0.215]} material={M('#6e1a20', { op: 0.35 })}><boxGeometry args={[0.32, 0.28, 0.004]} /></mesh>
     {[-0.42, -0.14, 0.14, 0.42].map((bx, i) => (
       <mesh key={i} position={[bx, 1.81, -0.21]} material={G('#ffd9a0', 0.95 + 0.05 * Math.sin(t * 2 + i))}>
         <sphereGeometry args={[0.032, 8, 6]} />
@@ -203,7 +333,11 @@ export const MakeupStation: React.FC<{ at?: V3; rot?: number; t: number; blood?:
       )),
     )}
     <pointLight position={[0, 1.45, 0.2]} intensity={2.4} distance={5} decay={1.6} color={KIT.warm} />
-    {blood && <StageBloodProps at={[0.25, 0.82, 0.05]} t={t} spread={0.7} />}
+    <group position={[0.25, 0.81, 0.05]}>
+      <mesh rotation={[-Math.PI / 2, 0, 0.1]}><planeGeometry args={[0.88, 0.52]} /><meshStandardMaterial map={dropclothTex()} roughness={0.95} /></mesh>
+    </group>
+    <Clutter t={t} area={[-0.62, 0.6, -0.22, 0.22]} y={0.82} n={8} seed={31} s={0.75} kinds={['jar', 'bottle', 'paper', 'cup', 'cloth']} />
+    {blood && <StageBloodProps at={[0.25, 0.82, 0.05]} t={t} spread={0.9} />}
   </group>
 );
 
@@ -215,8 +349,15 @@ export const RoadCars: React.FC<{ at?: V3; t: number; cop?: boolean }> = ({ at =
       <mesh position={[0, 0.55, 0]} material={M(bodyC)} geometry={RBOX(1.85, 0.62, 4.1, 0.08)} />
       <mesh position={[0, 1.06, -0.15]} material={M(isCop ? '#ecebe6' : bodyC)} geometry={RBOX(1.62, 0.52, 2.05, 0.08)} />
       <mesh position={[0, 1.06, 0.9]} rotation={[0.35, 0, 0]} material={M('#6c88a4', { m: 0.4, r: 0.1 })} geometry={RBOX(1.48, 0.44, 0.06, 0.01)} />
+      <mesh position={[0, 1.06, -1.16]} rotation={[-0.3, 0, 0]} material={M('#4a6278', { m: 0.4, r: 0.1 })} geometry={RBOX(1.44, 0.4, 0.06, 0.01)} />
+      <mesh position={[0, 0.48, 2.06]} material={M('#22242a', { m: 0.5 })} geometry={RBOX(1.15, 0.22, 0.04, 0.01)} />
+      <mesh position={[0, 0.25, 2.05]} material={M('#b8bec6', { m: 0.6 })} geometry={RBOX(1.75, 0.12, 0.08, 0.02)} />
+      {isCop && <mesh position={[0, 0.62, 0]} material={M('#c8a24a')} geometry={RBOX(1.87, 0.08, 1.6, 0.01)} />}
       {[[-0.88, 1.3], [0.88, 1.3], [-0.88, -1.3], [0.88, -1.3]].map(([wx, wz], i) => (
-        <mesh key={i} position={[wx, 0.34, wz]} rotation={[0, 0, Math.PI / 2]} material={M('#1c1c20')} geometry={RCYL(0.34, 0.34, 0.24, 12)} />
+        <group key={i} position={[wx, 0.34, wz]} rotation={[0, 0, Math.PI / 2]}>
+          <mesh material={M('#1c1c20')} geometry={RCYL(0.34, 0.34, 0.24, 12)} />
+          <mesh position={[0, wx > 0 ? 0.13 : -0.13, 0]} material={M('#9ca2aa', { m: 0.6 })} geometry={RCYL(0.18, 0.18, 0.03, 10)} />
+        </group>
       ))}
       {[-0.64, 0.64].map((lx, i) => (
         <mesh key={i} position={[lx, 0.58, 2.06]} material={G('#fff2c4', 1.2)}><sphereGeometry args={[0.1, 8, 6]} /></mesh>
@@ -232,13 +373,30 @@ export const RoadCars: React.FC<{ at?: V3; t: number; cop?: boolean }> = ({ at =
   );
   return (
     <group position={at}>
+      <TwilightDome />
+      <mesh position={[0, 0.015, -1]} rotation={[-Math.PI / 2, 0, Math.PI / 2]}>
+        <planeGeometry args={[28, 7.5]} />
+        <meshStandardMaterial map={asphaltTex()} roughness={0.94} />
+      </mesh>
+      <mesh position={[4.2, 0.04, -1]} rotation={[-Math.PI / 2, 0, 0]}>
+        <planeGeometry args={[2.2, 28]} />
+        <meshStandardMaterial map={concreteTex()} roughness={0.95} />
+      </mesh>
+      <Fence from={[-4.2, 0, -14]} to={[-4.2, 0, 12]} n={18} h={0.95} c="#4e433a" />
+      <Forest t={t} n={24} area={[-18, -4.8, -16, 10]} s={[1.1, 2.0]} seed={18} />
+      <Forest t={t} n={20} area={[5.2, 18, -16, 10]} s={[1.1, 2.0]} seed={29} />
+      <Grass t={t} n={45} area={[-6, -4.0, -8, 8]} c="#4c5a38" />
       <CarBody p={[0, 0, 1.2]} bodyC="#536372" />
       {cop && <CarBody p={[-0.35, 0, -4.4]} bodyC="#222a38" isCop />}
-      {/* roadside streetlamp */}
-      <mesh position={[3.2, 2.4, -1.5]} material={M('#2c2e34')} geometry={RCYL(0.08, 0.12, 4.8, 8)} />
-      <mesh position={[2.6, 4.65, -1.5]} material={M('#2c2e34')} geometry={RBOX(1.3, 0.08, 0.08, 0.01)} />
-      <mesh position={[2.05, 4.55, -1.5]} material={G('#ffbe70', 1.1)}><sphereGeometry args={[0.14, 10, 8]} /></mesh>
-      <pointLight position={[2.05, 4.2, -1.5]} intensity={3.4} distance={11} decay={1.5} color={KIT.warm} />
+      {/* roadside streetlamps */}
+      {[-1.5, -8.5].map((lz, i) => (
+        <group key={i}>
+          <mesh position={[3.4, 2.4, lz]} material={M('#2c2e34')} geometry={RCYL(0.08, 0.12, 4.8, 8)} />
+          <mesh position={[2.8, 4.65, lz]} material={M('#2c2e34')} geometry={RBOX(1.3, 0.08, 0.08, 0.01)} />
+          <mesh position={[2.25, 4.55, lz]} material={G('#ffbe70', 1.1)}><sphereGeometry args={[0.14, 10, 8]} /></mesh>
+        </group>
+      ))}
+      <pointLight position={[2.25, 4.2, -1.5]} intensity={3.4} distance={12} decay={1.5} color={KIT.warm} />
     </group>
   );
 };
@@ -342,22 +500,30 @@ export const HallInterior: React.FC<{ t: number; doorOpen?: number; blood?: bool
     <PlankWall w={10} h={2.8} at={[-1.7, 0, 0]} rot={Math.PI / 2} seed={11} c={KIT.wall} />
     <PlankWall w={10} h={2.8} at={[1.7, 0, 0]} rot={-Math.PI / 2} seed={12} c={KIT.wall} />
     <PlankWall w={3.4} h={2.8} at={[0, 0, -5]} seed={13} c={KIT.wall2} />
-    <mesh position={[0, 2.8, 0]} rotation={[Math.PI / 2, 0, 0]} material={M('#3d322c')}><planeGeometry args={[3.4, 10]} /></mesh>
+    <PlankWall w={1.15} h={2.8} at={[-1.15, 0, 3.6]} rot={Math.PI} seed={15} c={KIT.wall} />
+    <PlankWall w={1.15} h={2.8} at={[1.15, 0, 3.6]} rot={Math.PI} seed={16} c={KIT.wall} />
+    <mesh position={[0, 2.55, 3.6]} material={M(KIT.wall2)} geometry={RBOX(1.2, 0.52, 0.08)} />
+    <mesh position={[0, 2.8, 0]} rotation={[Math.PI / 2, 0, 0]} material={M('#4a3c34')}><planeGeometry args={[3.4, 10]} /></mesh>
+    {[-3.2, -1.4, 0.4, 2.2].map((bz, i) => (
+      <mesh key={i} position={[0, 2.7, bz]} material={M('#2e231c')} geometry={RBOX(3.4, 0.2, 0.22)} />
+    ))}
+    <mesh position={[0, 2.66, 0.5]} material={G('#ffd69a', 1.1)}><sphereGeometry args={[0.14, 10, 8]} /></mesh>
     <Rug at={[0, 0.015, -0.8]} w={1.15} d={5.6} c="#6b2e2a" c2="#b59460" />
     <Table at={[-1.25, 0, -1.5]} w={0.45} d={1.1} h={0.78} c="#4a382c" />
     <Shelf at={[1.45, 0, -2.8]} rot={-Math.PI / 2} w={1.1} h={1.8} rows={3} seed={9} />
     <WallClock at={[-1.64, 1.92, -1.5]} rot={Math.PI / 2} t={t} />
+    <Clutter t={t} area={[-1.62, -1.58, -2.2, -0.8]} y={1.5} n={4} seed={19} s={1.1} kinds={['frame', 'paper', 'frame']} />
     <HouseWindow at={[-1.66, 1.48, 1.1]} rot={Math.PI / 2} w={0.9} h={1.15} lit={0.9} t={t} />
     <FrontDoor at={[0, 0, 3.6]} rot={Math.PI} open={doorOpen} lit={0.9} t={t} />
-    <Clutter t={t} area={[-1.4, -1.05, -2.0, -1.0]} y={0.78} n={5} seed={7} kinds={['frame', 'plant', 'cup', 'book', 'bottle']} />
-    <Clutter t={t} area={[0.8, 1.5, -1.5, 2.5]} y={0} n={7} seed={14} kinds={['shoe', 'box', 'book', 'cloth']} />
+    <Clutter t={t} area={[-1.4, -1.05, -2.0, -1.0]} y={0.78} n={6} seed={7} kinds={['frame', 'plant', 'cup', 'book', 'bottle']} />
+    <Clutter t={t} area={[0.8, 1.5, -1.5, 2.5]} y={0} n={9} seed={14} kinds={['shoe', 'box', 'book', 'cloth']} />
     {blood && (
       <>
         <Smear a={[-0.2, 0, 1.1]} b={[0.1, 0, 3.2]} w={0.2} />
         <Stain at={[0.15, 0.015, 2.4]} rot={[-Math.PI / 2, 0, 0.3]} r={0.24} t={t} seed={6} />
       </>
     )}
-    <pointLight position={[0, 2.45, 0.5]} intensity={2.6} distance={8} decay={1.5} color={KIT.warm} />
+    <pointLight position={[0, 2.45, 0.5]} intensity={2.8} distance={8.5} decay={1.5} color={KIT.warm} />
     <Mist t={t} n={3} area={[-1.4, 1.4, -4, 3.5]} y={0.25} o={0.04} c="#3a2f36" size={4.5} />
   </group>
 );
@@ -370,19 +536,23 @@ export const SuburbanFront: React.FC<{ t: number; doorOpen?: number; porch?: num
   bikes = true,
 }) => (
   <group>
-    <Night t={t} density={0.012} amb={1.05} ambC="#ffcfb0" moonI={1.1} moonC="#ffbf88" rim={0.5} fill={0.45} stars={false} fog="#3a2c38" />
-    <Ground flat={22} c="#363d34" />
-    {/* asphalt street & sidewalk */}
-    <mesh position={[0, 0.01, 7.6]} rotation={[-Math.PI / 2, 0, 0]} material={M('#2c2e34')}><planeGeometry args={[28, 4.4]} /></mesh>
-    <mesh position={[0, 0.015, 4.8]} rotation={[-Math.PI / 2, 0, 0]} material={M('#7a746c')}><planeGeometry args={[28, 1.1]} /></mesh>
-    <mesh position={[0, 0.018, 2.8]} rotation={[-Math.PI / 2, 0, 0]} material={M('#7a746c')}><planeGeometry args={[1.4, 3.6]} /></mesh>
-    {/* house body, porch & steps */}
+    <Night t={t} density={0.008} amb={1.1} ambC="#ffcfb0" moonI={1.15} moonC="#ffbf88" rim={0.55} fill={0.5} stars={true} fog="#362e3c" />
+    <TwilightDome />
+    <Ground flat={22} c="#3a4534" />
+    {/* asphalt street & textured sidewalks */}
+    <mesh position={[0, 0.01, 7.6]} rotation={[-Math.PI / 2, 0, 0]}><planeGeometry args={[28, 4.4]} /><meshStandardMaterial map={asphaltTex()} roughness={0.94} /></mesh>
+    <mesh position={[0, 0.015, 4.8]} rotation={[-Math.PI / 2, 0, 0]}><planeGeometry args={[28, 1.2]} /><meshStandardMaterial map={concreteTex()} roughness={0.94} /></mesh>
+    <mesh position={[0, 0.018, 2.8]} rotation={[-Math.PI / 2, 0, 0]}><planeGeometry args={[1.6, 3.6]} /><meshStandardMaterial map={concreteTex()} roughness={0.94} /></mesh>
+    {/* house body, textured clapboard siding & shingled roof */}
     <group position={[0, 0, -2.5]}>
-      <mesh position={[0, 1.85, 0]} material={M(KIT.wall)} geometry={RBOX(8.2, 3.7, 5.4, 0.04)} />
-      <mesh position={[0, 4.35, 0]} rotation={[0, Math.PI / 4, 0]} material={M('#4a3c36')}><coneGeometry args={[6.1, 1.8, 4]} /></mesh>
-      {/* porch platform & steps */}
+      <mesh position={[0, 1.85, 0]} geometry={RBOX(8.2, 3.7, 5.4, 0.04)}><meshStandardMaterial map={sidingTex()} roughness={0.92} /></mesh>
+      <mesh position={[0, 0.22, 2.72]} material={M('#585450')} geometry={RBOX(8.3, 0.44, 0.14)} />
+      <mesh position={[0, 4.35, 0]} rotation={[0, Math.PI / 4, 0]}><coneGeometry args={[6.1, 1.8, 4]} /><meshStandardMaterial map={roofTex()} roughness={0.95} /></mesh>
+      <mesh position={[2.2, 4.6, -0.5]} material={M('#6c423a')} geometry={RBOX(0.62, 1.35, 0.62, 0.02)} />
+      {/* porch platform, steps & railing */}
       <mesh position={[0, 0.16, 3.35]} material={M('#63574f')} geometry={RBOX(3.6, 0.32, 1.6, 0.02)} />
       <mesh position={[0, 0.08, 4.3]} material={M('#746960')} geometry={RBOX(1.8, 0.16, 0.45, 0.02)} />
+      <mesh position={[0, 0.33, 3.78]} material={M('#6a4a34')} geometry={RBOX(0.75, 0.02, 0.46)} />
       {[-1.65, 1.65].map((px, i) => (
         <mesh key={i} position={[px, 1.45, 4.02]} material={M('#ded6ca')} geometry={RBOX(0.14, 2.3, 0.14, 0.015)} />
       ))}
@@ -404,10 +574,22 @@ export const SuburbanFront: React.FC<{ t: number; doorOpen?: number; porch?: num
         </>
       )}
     </group>
-    <Fence from={[-10, 0, 4.1]} to={[-1.1, 0, 4.1]} n={10} h={1.0} c="#5a4e44" />
-    <Fence from={[1.1, 0, 4.1]} to={[10, 0, 4.1]} n={10} h={1.0} c="#5a4e44" />
-    <Forest t={t} n={12} area={[-16, 16, -15, -8]} />
-    <Grass t={t} n={50} area={[-9, 9, 1.5, 4.0]} c="#4c5a38" />
+    {/* mailbox & streetlamp */}
+    <group position={[1.45, 0, 4.35]}>
+      <mesh position={[0, 0.55, 0]} material={M('#4a3c32')} geometry={RBOX(0.1, 1.1, 0.1)} />
+      <mesh position={[0, 1.12, 0]} material={M('#2e343c')} geometry={RBOX(0.24, 0.22, 0.42, 0.04)} />
+    </group>
+    <mesh position={[-4.6, 2.2, 4.6]} material={M('#2c2e34')} geometry={RCYL(0.08, 0.11, 4.4, 8)} />
+    <mesh position={[-4.6, 4.4, 4.6]} material={G('#ffbe70', 1.1)}><sphereGeometry args={[0.16, 10, 8]} /></mesh>
+    <pointLight position={[-4.6, 4.2, 4.8]} intensity={2.4} distance={10} decay={1.5} color={KIT.warm} />
+    {/* wider front fence opening so cameras stay clear of rails */}
+    <Fence from={[-10, 0, 4.2]} to={[-2.2, 0, 4.2]} n={8} h={0.85} c="#5a4e44" />
+    <Fence from={[2.2, 0, 4.2]} to={[10, 0, 4.2]} n={8} h={0.85} c="#5a4e44" />
+    <Forest t={t} n={26} area={[-20, 20, -16, -6]} s={[1.2, 2.2]} seed={21} />
+    <Forest t={t} n={18} area={[-18, -5.2, -5, 3]} s={[1.2, 2.1]} seed={22} />
+    <Forest t={t} n={18} area={[5.2, 18, -5, 3]} s={[1.2, 2.1]} seed={23} />
+    <Grass t={t} n={90} area={[-9, 9, 1.5, 4.0]} c="#4c5a38" />
+    <Clutter t={t} area={[-4.5, 4.5, 1.8, 5.4]} y={0.02} n={10} seed={41} s={0.8} kinds={['plant', 'box', 'paper']} />
     {bikes && (
       <>
         <SolicitorBike at={[-2.2, 0, 4.9]} rot={0.25} t={t} />
@@ -421,14 +603,15 @@ export const SuburbanFront: React.FC<{ t: number; doorOpen?: number; porch?: num
 // ---- Theatre makeup classroom studio
 export const StudioRoom: React.FC<{ t: number; blood?: boolean }> = ({ t, blood = true }) => (
   <group>
-    <Night t={t} indoor density={0.014} amb={1.0} ambC="#ffe2c6" moonI={0.8} rim={0.45} fill={0.45} disc={null} stars={false} fog={KIT.fog} />
-    <Room w={7.0} d={6.4} h={3.0} wall="brick" wallC="#756862" floorC="#584c42" t={t} window={{ x: -2.0, moon: false, w: 1.4, h: 1.4 }} beams={false} seed={5} />
-    <HouseWindow at={[-2.0, 1.65, -3.14]} w={1.4} h={1.4} lit={0.95} t={t} />
+    <Night t={t} indoor density={0.012} amb={1.05} ambC="#ffe2c6" moonI={0.85} rim={0.5} fill={0.5} disc={null} stars={false} fog={KIT.fog} />
+    <Room w={7.0} d={6.4} h={3.0} wall="brick" wallC="#756862" floorC="#584c42" t={t} window={null} beams={true} seed={5} />
+    <HouseWindow at={[-2.0, 1.65, -3.12]} w={1.4} h={1.4} lit={0.95} t={t} />
+    <Clutter t={t} area={[0.1, 2.8, -3.1, -3.05]} y={1.65} n={4} seed={51} s={1.4} kinds={['frame', 'paper', 'frame']} />
     <MakeupStation at={[-0.9, 0, -2.1]} t={t} blood={blood} />
     <MakeupStation at={[1.6, 0, -2.1]} t={t} blood={false} />
     <Shelf at={[-3.32, 0, 0.3]} rot={Math.PI / 2} w={1.6} h={2.0} rows={4} seed={17} />
     <Rug at={[0.3, 0.015, 0.6]} w={2.8} d={1.8} c="#4e3d42" c2="#7c665a" />
-    <Clutter t={t} area={[-2.2, 2.4, -0.5, 1.8]} y={0} n={9} seed={22} kinds={['box', 'book', 'bottle', 'paper', 'cup', 'cloth']} />
+    <Clutter t={t} area={[-2.2, 2.4, -0.5, 1.8]} y={0} n={12} seed={22} kinds={['box', 'book', 'bottle', 'paper', 'cup', 'cloth']} />
     <pointLight position={[0, 2.75, 0]} intensity={3.2} distance={10} decay={1.4} color="#ffe0bc" />
     <Mist t={t} n={3} area={[-2.5, 2.5, -2.5, 2.5]} y={0.25} o={0.04} c="#3b2f38" size={5} />
   </group>

@@ -59,7 +59,7 @@ export const ThumbC: React.FC = () => (
     overlay={<Title3 a="STAGE" b="MAKEUP" W={1280} H={720} align="center" y={0.04} sa={66} sb={94} />}
   >
     <StudioRoom t={T} blood={false} />
-    <Person s={HERO} at={[-0.9, 0, -1.4]} rot={Math.PI} t={T} pose="scream" expr="shock" seed={3} />
+    <Person s={HERO} at={[-0.9, 0, -1.4]} rot={Math.PI * 0.45} t={T} pose="scream" expr="shock" seed={3} />
   </Thumb3>
 );
 
