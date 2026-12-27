@@ -58,7 +58,7 @@ export const rporchdoor: Set3 = ({ t, v, len }) => {
     </>
   );
 };
-rporchdoor.camR = (v) => camR(v, [1.15, 1.45, 3.7], [0, 1.2, 0.6], { fov: 56, box: PORCH_BOX });
+rporchdoor.camR = (v) => camR(v, [1.3, 1.28, 3.9], [0, 1.18, 0.75], { fov: 54, box: [-5.8, 5.8, 0.85, 2.1, -1.2, 9.8], minD: 1.4 });
 
 export const rzombiedrag: Set3 = ({ t, v }) => (
   <>
@@ -66,16 +66,16 @@ export const rzombiedrag: Set3 = ({ t, v }) => (
     <Person s={HERO_BLOOD} at={[0, 0.32, 0.45]} rot={0} t={t} pose={v?.pose || 'reach'} expr={v?.expr || 'scream'} seed={3} />
   </>
 );
-rzombiedrag.camR = (v) => camR(v, [0.85, 1.1, 2.2], [0, 0.95, 0.45], { fov: 48, box: PORCH_BOX }, 0.38);
+rzombiedrag.camR = (v) => camR(v, [1.25, 1.18, 2.6], [0, 1.32, 0.45], { angle: 'low', fov: 50, box: PORCH_BOX, minD: 1.4 }, 0.65);
 
 export const rstudio: Set3 = ({ t, v }) => (
   <>
     <StudioRoom t={t} blood />
-    <Person s={HERO} at={[-0.9, 0, -1.35]} rot={Math.PI} t={t} pose={v?.pose || 'sit'} busy="work" expr={v?.expr || 'smile'} seed={2} />
+    <Person s={HERO} at={[-0.9, 0, -1.35]} rot={Math.PI * 0.72} t={t} pose={v?.pose || 'sit'} busy="work" expr={v?.expr || 'smile'} seed={2} />
     <Person s={TEACHER} at={[0.35, 0, -0.5]} rot={-0.2} t={t} pose="idle" expr="calm" seed={9} />
   </>
 );
-rstudio.camR = (v) => camR(v, [1.1, 1.7, 2.8], [-0.3, 1.25, -1.2], { fov: 58, box: ROOM_BOX });
+rstudio.camR = (v) => camR(v, [1.15, 1.45, 2.75], [-0.35, 1.18, -1.25], { fov: 56, box: ROOM_BOX, minD: 1.2 });
 
 export const rbloodkit: Set3 = ({ t, tag }) => {
   tag({ at: [-0.65, 1.05, -2.05], text: 'STAGE BLOOD', big: true });
@@ -87,7 +87,7 @@ export const rbloodkit: Set3 = ({ t, tag }) => {
     </>
   );
 };
-rbloodkit.camR = (v) => camR(v, [0.1, 1.32, -1.0], [-0.75, 0.98, -2.0], { fov: 48, box: ROOM_BOX }, 0.38);
+rbloodkit.camR = (v) => camR(v, [0.35, 1.38, -0.75], [-0.75, 1.08, -1.95], { fov: 52, box: ROOM_BOX, minD: 1.2 }, 0.62);
 
 export const rroadstop: Set3 = ({ t, v }) => (
   <>
@@ -98,7 +98,7 @@ export const rroadstop: Set3 = ({ t, v }) => (
     <Person s={COP} at={[2.0, 0, 1.1]} rot={-Math.PI / 2} t={t} pose="point" expr="shock" seed={11} />
   </>
 );
-rroadstop.camR = (v) => camR(v, [3.6, 1.5, 4.0], [1.2, 1.15, 0.4], { fov: 56, box: ROAD_BOX });
+rroadstop.camR = (v) => camR(v, [4.0, 1.55, 4.1], [0.95, 1.12, 0.1], { fov: 58, box: ROAD_BOX, minD: 1.5 }, 0.72);
 
 export const rhalldad: Set3 = ({ t, v, tag }) => {
   tag({ at: [-1.5, 2.15, -1.5], text: '2:45 PM', big: true });
@@ -110,7 +110,7 @@ export const rhalldad: Set3 = ({ t, v, tag }) => {
     </>
   );
 };
-rhalldad.camR = (v) => camR(v, [0.4, 1.45, 3.15], [0, 1.15, 0.55], { fov: 54, box: HALL_BOX });
+rhalldad.camR = (v) => camR(v, [0.45, 1.4, 3.1], [0, 1.12, 0.4], { fov: 54, box: HALL_BOX, minD: 1.35 });
 
 export const rdoorapproach: Set3 = ({ t }) => (
   <>
@@ -118,15 +118,15 @@ export const rdoorapproach: Set3 = ({ t }) => (
     <Person s={HERO_BLOOD} at={[0, 0, 1.95]} rot={0} t={t} pose="walk" speed={0.5} travel={false} expr="scream" seed={3} />
   </>
 );
-rdoorapproach.camR = (v) => camR(v, [0.95, 1.38, 3.2], [0, 1.15, 1.95], { fov: 54, box: HALL_BOX });
+rdoorapproach.camR = (v) => camR(v, [0.95, 1.38, 3.2], [0, 1.15, 1.95], { fov: 54, box: HALL_BOX, minD: 1.25 }, 0.72);
 
 export const rdoorgrip: Set3 = ({ t }) => (
   <>
     <HallInterior t={t} doorOpen={0.05} blood />
-    <Person s={HERO_BLOOD} at={[0, 0, 2.85]} rot={0} t={t} pose="reach" expr="scream" seed={3} />
+    <Person s={HERO_BLOOD} at={[-0.35, 0, 2.85]} rot={0.35} t={t} pose="reach" expr="scream" seed={3} />
   </>
 );
-rdoorgrip.camR = (v) => camR(v, [-0.88, 1.28, 1.85], [0.15, 1.08, 3.35], { fov: 50, box: HALL_BOX }, 0.38);
+rdoorgrip.camR = (v) => camR(v, [1.15, 1.32, 2.1], [0.15, 1.05, 3.45], { fov: 52, box: HALL_BOX, angle: 'dutch', minD: 1.1 }, 0.55);
 
 export const rboltaway: Set3 = ({ t }) => (
   <>
@@ -137,20 +137,20 @@ export const rboltaway: Set3 = ({ t }) => (
     <SolicitorBike at={[-3.0, 0, 5.0]} rot={Math.PI} t={t} move />
   </>
 );
-rboltaway.camR = (v) => camR(v, [1.9, 1.65, 8.2], [-1.5, 1.12, 4.3], { fov: 56, box: PORCH_BOX });
+rboltaway.camR = (v) => camR(v, [1.85, 1.48, 8.2], [-1.45, 1.05, 4.6], { fov: 56, box: PORCH_BOX, minD: 1.6 }, 0.78);
 
 export const rkidsdevil: Set3 = ({ t, tag }) => {
-  tag({ at: [-1.8, 2.05, 7.2], text: 'HOME OF THE DEVIL', big: true });
+  tag({ at: [-1.4, 2.05, 5.8], text: 'HOME OF THE DEVIL', big: true });
   return (
     <>
       <SuburbanFront t={t} doorOpen={0.35} blood={false} />
       <Person s={KID_A} at={[-0.45, 0, 3.2]} rot={Math.PI} t={t} pose="cheer" expr="smile" seed={15} />
       <Person s={KID_B} at={[0.45, 0, 3.4]} rot={Math.PI} t={t} pose="walk" travel={false} expr="smile" seed={16} />
-      <Person s={SOLICITOR_A} at={[-1.8, 0, 7.2]} rot={1.3} t={t} pose="point" expr="fear" seed={4} />
+      <Person s={SOLICITOR_A} at={[-1.4, 0, 5.8]} rot={1.3} t={t} pose="point" expr="fear" seed={4} />
     </>
   );
 };
-rkidsdevil.camR = (v) => camR(v, [1.45, 1.55, 8.8], [-0.8, 1.12, 4.6], { fov: 56, box: PORCH_BOX });
+rkidsdevil.camR = (v) => camR(v, [1.35, 1.48, 8.4], [-0.55, 1.12, 4.4], { fov: 56, box: PORCH_BOX, minD: 1.6 }, 0.75);
 
 export const rqcard: Set3 = ({ t }) => (
   <>

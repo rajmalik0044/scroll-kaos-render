@@ -70,7 +70,7 @@ export const zombiedrag: Set3 = ({ t, v }) => (
     <Person s={HERO_BLOOD} at={[0, 0.32, 0.45]} rot={0} t={t} pose={v?.pose || 'reach'} expr={v?.expr || 'scream'} seed={3} />
   </>
 );
-zombiedrag.cam = (v) => cam(v, [0.95, 1.15, 2.2], [0.02, 0.95, 0.45], { fov: 40, box: PORCH_BOX }, 0.35);
+zombiedrag.cam = (v) => cam(v, [1.25, 1.18, 2.6], [0, 1.32, 0.45], { angle: 'low', fov: 44, box: PORCH_BOX, minD: 1.35 }, 0.65);
 
 export const porchshock: Set3 = ({ t, v, tag }) => {
   if (v?.tag) tag({ at: [-0.65, 2.05, 1.35], text: '2:45 PM', big: true });
@@ -111,11 +111,11 @@ export const mirrorcheck: Set3 = ({ t, tag }) => {
   return (
     <>
       <StudioRoom t={t} blood />
-      <Person s={HERO_BLOOD} at={[-0.9, 0, -1.45]} rot={Math.PI * 0.42} t={t} pose="idle" expr="smile" seed={3} />
+      <Person s={HERO_BLOOD} at={[-0.9, 0, -1.45]} rot={Math.PI * 0.25} t={t} pose="idle" expr="smile" seed={3} />
     </>
   );
 };
-mirrorcheck.cam = (v) => cam(v, [-1.95, 1.52, -0.55], [-0.9, 1.38, -1.55], { fov: 38, box: ROOM_BOX }, 0.45);
+mirrorcheck.cam = (v) => cam(v, [-1.95, 1.48, -0.65], [-0.95, 1.38, -1.55], { fov: 40, box: ROOM_BOX, minD: 1.25 }, 0.65);
 
 // ---- 3: Pulled over by campus police
 export const roadstop: Set3 = ({ t, v }) => (
@@ -162,7 +162,7 @@ export const clockshot: Set3 = ({ t, tag }) => {
     </>
   );
 };
-clockshot.cam = (v) => cam(v, [0.35, 1.85, -1.1], [-1.64, 1.92, -1.5], { fov: 32, box: HALL_BOX }, 0.22);
+clockshot.cam = (v) => cam(v, [0.55, 1.75, -0.75], [-1.45, 1.75, -1.5], { fov: 38, box: HALL_BOX, minD: 1.0 }, 0.45);
 
 // ---- 5: Answering the door (3+ act steps: door:approach -> door:grip -> door:open -> door:through)
 export const doorapproach: Set3 = ({ t }) => (
@@ -176,10 +176,10 @@ doorapproach.cam = (v) => cam(v, [0.95, 1.38, 3.2], [0, 1.15, 1.95], { fov: 44, 
 export const doorgrip: Set3 = ({ t }) => (
   <>
     <HallInterior t={t} doorOpen={0.04} blood />
-    <Person s={HERO_BLOOD} at={[0, 0, 2.85]} rot={0} t={t} pose="reach" expr="scream" seed={3} />
+    <Person s={HERO_BLOOD} at={[-0.35, 0, 2.85]} rot={0.35} t={t} pose="reach" expr="scream" seed={3} />
   </>
 );
-doorgrip.cam = (v) => cam(v, [-0.95, 1.25, 1.85], [0.15, 1.05, 3.35], { fov: 40, box: HALL_BOX }, 0.35);
+doorgrip.cam = (v) => cam(v, [1.15, 1.32, 2.1], [0.15, 1.05, 3.45], { fov: 44, box: HALL_BOX, angle: 'dutch', minD: 1.1 }, 0.55);
 
 export const dooropen: Set3 = ({ t, len, v }) => {
   const open = 0.05 + 0.78 * ss(t / Math.max(1, len));
