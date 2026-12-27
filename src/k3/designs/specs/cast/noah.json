@@ -1,0 +1,40 @@
+{
+ "id": "noah",
+ "name": "Noah Reed",
+ "palette": {
+  "outline": "#231a17",
+  "undershirt": "#9fc0c6",
+  "drawstring": "#f2efec",
+  "skin": "#c99a73",
+  "skinShadow": "#b68b68",
+  "blush": "#d4896a",
+  "hair": "#1d1a19",
+  "eyeIris": "#3a2a1c"
+ },
+ "head": {
+  "hair": {
+   "style": "scallop",
+   "color": "#1d1a19"
+  },
+  "browColor": "#191616"
+ },
+ "top": {
+  "type": "sweater",
+  "color": "#4e7a84"
+ },
+ "bottom": {
+  "type": "slacks",
+  "color": "#4a3728",
+  "backPockets": false
+ },
+ "shoes": {
+  "type": "boot",
+  "color": "#3a2a1e"
+ },
+ "acc": {
+  "backpack": {
+   "color": "#7a5a36",
+   "strap": "#7a5a36"
+  }
+ }
+}

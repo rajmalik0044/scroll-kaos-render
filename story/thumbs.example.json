@@ -1,0 +1,8 @@
+{
+ "_how": "Copy to story/thumbs.json. One entry per thumbnail: A, B, C (YouTube) and R1..Rn (one per Reel part; just R when the Reel is one video). Every layout, background and concept must be NEW: different from each other and from every thumbnail the channel delivered before (python3 tools/thumb_unique.py list).",
+ "A":  {"layout": "[where things sit in A]", "background": "[A's backdrop]", "concept": "[A's one visual idea]"},
+ "B":  {"layout": "[...]", "background": "[...]", "concept": "[...]"},
+ "C":  {"layout": "[...]", "background": "[...]", "concept": "[...]"},
+ "R1": {"layout": "[...]", "background": "[...]", "concept": "[...]"},
+ "R2": {"layout": "[...]", "background": "[...]", "concept": "[...]"}
+}

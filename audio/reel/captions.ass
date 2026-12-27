@@ -1,0 +1,106 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Lora,70,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,1,0,1,6,2,2,70,70,430,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.91,Cap,,0,0,0,,At two forty-five in\Nthe afternoon,
+Dialogue: 0,0:00:01.93,0:00:03.82,Cap,,0,0,0,,the front door creaked\Nopen.
+Dialogue: 0,0:00:03.84,0:00:05.48,Cap,,0,0,0,,A figure soaked in\Nblood dragged
+Dialogue: 0,0:00:05.50,0:00:07.19,Cap,,0,0,0,,one foot across the\Nporch.
+Dialogue: 0,0:00:07.21,0:00:08.89,Cap,,0,0,0,,Two strangers outside\Nfroze on
+Dialogue: 0,0:00:08.91,0:00:10.84,Cap,,0,0,0,,the steps in broad\Ndaylight.
+Dialogue: 0,0:00:10.86,0:00:12.69,Cap,,0,0,0,,How did a zombie end\Nup answering
+Dialogue: 0,0:00:12.71,0:00:14.29,Cap,,0,0,0,,a quiet suburban door?
+Dialogue: 0,0:00:14.31,0:00:16.18,Cap,,0,0,0,,Let us go back to the\Nbeginning.
+Dialogue: 0,0:00:16.20,0:00:18.20,Cap,,0,0,0,,Back in twenty eleven,\NI was majoring
+Dialogue: 0,0:00:18.22,0:00:20.54,Cap,,0,0,0,,in theatre arts at my\Nlocal college.
+Dialogue: 0,0:00:20.56,0:00:22.61,Cap,,0,0,0,,Theatrical makeup was\Nthe only class
+Dialogue: 0,0:00:22.63,0:00:24.64,Cap,,0,0,0,,I had every Friday\Nafternoon.
+Dialogue: 0,0:00:24.66,0:00:26.73,Cap,,0,0,0,,Almost every week, I\Ndrove straight home
+Dialogue: 0,0:00:26.75,0:00:28.72,Cap,,0,0,0,,wearing whatever\Ncreature or injury we
+Dialogue: 0,0:00:28.74,0:00:31.02,Cap,,0,0,0,,had practiced so I\Ncould show my dad.
+Dialogue: 0,0:00:31.04,0:00:32.98,Cap,,0,0,0,,That Friday landed\Nright in the middle
+Dialogue: 0,0:00:33.00,0:00:34.98,Cap,,0,0,0,,of Halloween week, and\Nthe whole studio
+Dialogue: 0,0:00:35.00,0:00:37.14,Cap,,0,0,0,,smelled like\Ngreasepaint and latex.
+Dialogue: 0,0:00:37.16,0:00:39.10,Cap,,0,0,0,,Our teacher placed\Nbottles of bright red
+Dialogue: 0,0:00:39.12,0:00:40.97,Cap,,0,0,0,,stage blood along\Nevery table and told
+Dialogue: 0,0:00:40.99,0:00:43.00,Cap,,0,0,0,,us we were practicing\Ngore makeup.
+Dialogue: 0,0:00:43.02,0:00:44.77,Cap,,0,0,0,,While the other\Nstudents settled
+Dialogue: 0,0:00:44.79,0:00:46.65,Cap,,0,0,0,,for a tiny scrape, a\Nfaded bruise,
+Dialogue: 0,0:00:46.67,0:00:48.08,Cap,,0,0,0,,or a small cut on the\Narm,
+Dialogue: 0,0:00:48.10,0:00:49.99,Cap,,0,0,0,,I went completely\Noverboard.
+Dialogue: 0,0:00:50.01,0:00:51.85,Cap,,0,0,0,,I poured dark Fleet\NStreet stage
+Dialogue: 0,0:00:51.87,0:00:53.71,Cap,,0,0,0,,blood across my\Ncollar, sleeves,
+Dialogue: 0,0:00:53.73,0:00:55.39,Cap,,0,0,0,,hands, and face until\Nnothing
+Dialogue: 0,0:00:55.41,0:00:57.03,Cap,,0,0,0,,looked normal anymore.
+Dialogue: 0,0:00:57.05,0:00:58.60,Cap,,0,0,0,,When I checked myself\Nin the mirror
+Dialogue: 0,0:00:58.62,0:01:00.08,Cap,,0,0,0,,under those bright\Nstudio lights,
+Dialogue: 0,0:01:00.10,0:01:01.33,Cap,,0,0,0,,I looked like a\Nmonster that
+Dialogue: 0,0:01:01.35,0:01:02.90,Cap,,0,0,0,,had crawled out of a\Nwreck.
+Dialogue: 0,0:01:02.92,0:01:04.59,Cap,,0,0,0,,Halfway down the\Ncampus road,
+Dialogue: 0,0:01:04.61,0:01:06.22,Cap,,0,0,0,,red and blue flashing\Nlights
+Dialogue: 0,0:01:06.24,0:01:07.86,Cap,,0,0,0,,lit up my rear window.
+Dialogue: 0,0:01:07.88,0:01:09.74,Cap,,0,0,0,,A very concerned\Ncampus police officer
+Dialogue: 0,0:01:09.76,0:01:11.42,Cap,,0,0,0,,pulled my car over to\Nthe curb and
+Dialogue: 0,0:01:11.44,0:01:13.35,Cap,,0,0,0,,tapped cautiously on\Nthe window.
+Dialogue: 0,0:01:13.37,0:01:15.20,Cap,,0,0,0,,Once he realized it\Nwas theatrical
+Dialogue: 0,0:01:15.22,0:01:16.51,Cap,,0,0,0,,Halloween makeup and\Nnot
+Dialogue: 0,0:01:16.53,0:01:18.09,Cap,,0,0,0,,an actual emergency,\Nhe shook
+Dialogue: 0,0:01:18.11,0:01:19.81,Cap,,0,0,0,,his head and waved me\Non.
+Dialogue: 0,0:01:19.83,0:01:21.79,Cap,,0,0,0,,I walked into the\Nhouse covered in fake
+Dialogue: 0,0:01:21.81,0:01:23.41,Cap,,0,0,0,,blood from head to\Ntoe, honestly
+Dialogue: 0,0:01:23.43,0:01:25.39,Cap,,0,0,0,,loving every second of\Nthe look.
+Dialogue: 0,0:01:25.41,0:01:27.12,Cap,,0,0,0,,My dad took one look\Nat me standing
+Dialogue: 0,0:01:27.14,0:01:29.10,Cap,,0,0,0,,in the hall and\Nstarted laughing.
+Dialogue: 0,0:01:29.12,0:01:30.50,Cap,,0,0,0,,He told me to leave\Nthe stage
+Dialogue: 0,0:01:30.52,0:01:31.90,Cap,,0,0,0,,blood on until two\Nforty-five
+Dialogue: 0,0:01:31.92,0:01:33.29,Cap,,0,0,0,,so my niece and\Nnephews could
+Dialogue: 0,0:01:33.31,0:01:34.90,Cap,,0,0,0,,see it right after\Nschool.
+Dialogue: 0,0:01:34.92,0:01:36.69,Cap,,0,0,0,,Since the kids already\Nknew about my
+Dialogue: 0,0:01:36.71,0:01:38.67,Cap,,0,0,0,,Friday theatre class,\NI knew the costume
+Dialogue: 0,0:01:38.69,0:01:40.42,Cap,,0,0,0,,would not scare them\Nat all.
+Dialogue: 0,0:01:40.44,0:01:42.44,Cap,,0,0,0,,Instead, I planned to\Nshuffle out like a
+Dialogue: 0,0:01:42.46,0:01:44.81,Cap,,0,0,0,,zombie and make them\Nburst out laughing.
+Dialogue: 0,0:01:44.83,0:01:46.56,Cap,,0,0,0,,Right around two\Nforty-five on the
+Dialogue: 0,0:01:46.58,0:01:48.05,Cap,,0,0,0,,hall clock, three firm\Nknocks
+Dialogue: 0,0:01:48.07,0:01:49.96,Cap,,0,0,0,,echoed against the\Nfront door.
+Dialogue: 0,0:01:49.98,0:01:51.38,Cap,,0,0,0,,I never bothered to\Nglance through
+Dialogue: 0,0:01:51.40,0:01:52.60,Cap,,0,0,0,,the front window to\Ncheck who
+Dialogue: 0,0:01:52.62,0:01:54.05,Cap,,0,0,0,,was standing on the\Nporch.
+Dialogue: 0,0:01:54.07,0:01:55.64,Cap,,0,0,0,,I slumped my\Nshoulders, dragged
+Dialogue: 0,0:01:55.66,0:01:57.63,Cap,,0,0,0,,one foot slowly across\Nthe floorboards,
+Dialogue: 0,0:01:57.65,0:01:58.50,Cap,,0,0,0,,gripped the brass
+Dialogue: 0,0:01:58.52,0:02:00.14,Cap,,0,0,0,,handle, and pulled the\Ndoor open
+Dialogue: 0,0:02:00.16,0:02:01.83,Cap,,0,0,0,,while groaning for\Nbrains.
+Dialogue: 0,0:02:01.85,0:02:03.85,Cap,,0,0,0,,Standing on the porch\Nwere two suited
+Dialogue: 0,0:02:03.87,0:02:06.09,Cap,,0,0,0,,solicitors holding\Npamphlet bags, staring
+Dialogue: 0,0:02:06.11,0:02:08.09,Cap,,0,0,0,,straight into my\Ncrimson face.
+Dialogue: 0,0:02:08.11,0:02:09.60,Cap,,0,0,0,,Both visitors went\Ncompletely
+Dialogue: 0,0:02:09.62,0:02:11.38,Cap,,0,0,0,,pale, dropped their\Npolite smiles,
+Dialogue: 0,0:02:11.40,0:02:12.64,Cap,,0,0,0,,and bolted straight\Ndown
+Dialogue: 0,0:02:12.66,0:02:14.52,Cap,,0,0,0,,the steps toward their\Nbikes.
+Dialogue: 0,0:02:14.54,0:02:15.86,Cap,,0,0,0,,I stood frozen in the\Ndoorway
+Dialogue: 0,0:02:15.88,0:02:17.44,Cap,,0,0,0,,still processing what\Nhad happened
+Dialogue: 0,0:02:17.46,0:02:18.55,Cap,,0,0,0,,as they peeled\Nfuriously
+Dialogue: 0,0:02:18.57,0:02:20.07,Cap,,0,0,0,,around the street\Ncorner.
+Dialogue: 0,0:02:20.09,0:02:21.77,Cap,,0,0,0,,A second later, my\Nbrother pulled
+Dialogue: 0,0:02:21.79,0:02:23.22,Cap,,0,0,0,,up to the curb with my\Nniece
+Dialogue: 0,0:02:23.24,0:02:25.12,Cap,,0,0,0,,and nephews right on\Nschedule.
+Dialogue: 0,0:02:25.14,0:02:26.65,Cap,,0,0,0,,To this day, my dad\Nsays those
+Dialogue: 0,0:02:26.67,0:02:27.93,Cap,,0,0,0,,two visitors cross to\Nthe
+Dialogue: 0,0:02:27.95,0:02:29.61,Cap,,0,0,0,,other side of the\Nstreet whenever
+Dialogue: 0,0:02:29.63,0:02:30.99,Cap,,0,0,0,,they pass our house.
+Dialogue: 0,0:02:31.01,0:02:33.15,Cap,,0,0,0,,He even overheard one\Nof them warn the other
+Dialogue: 0,0:02:33.17,0:02:35.48,Cap,,0,0,0,,to stay away from the\Nhome of the devil.
+Dialogue: 0,0:02:35.50,0:02:36.90,Cap,,0,0,0,,This story was\Ninspired by
+Dialogue: 0,0:02:36.92,0:02:38.53,Cap,,0,0,0,,a true twenty eleven\NHalloween
+Dialogue: 0,0:02:38.55,0:02:40.10,Cap,,0,0,0,,theatre makeup memory.
+Dialogue: 0,0:02:40.12,0:02:41.63,Cap,,0,0,0,,Would you have checked\Nthe window
+Dialogue: 0,0:02:41.65,0:02:42.82,Cap,,0,0,0,,before opening that\Ndoor?

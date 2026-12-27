@@ -1,0 +1,35 @@
+{
+ "id": "matthew",
+ "name": "Matthew",
+ "palette": {
+  "outline": "#231a17",
+  "undershirt": "#f0eeec",
+  "drawstring": "#f2efec",
+  "skin": "#d6a97f",
+  "skinShadow": "#c29972",
+  "blush": "#db9372",
+  "hair": "#7a5a33",
+  "eyeIris": "#3d2a18"
+ },
+ "head": {
+  "hair": {
+   "style": "neat",
+   "color": "#7a5a33"
+  },
+  "browColor": "#6e512d"
+ },
+ "top": {
+  "type": "sweater",
+  "color": "#7a7262"
+ },
+ "bottom": {
+  "type": "slacks",
+  "color": "#4a4336",
+  "backPockets": false
+ },
+ "shoes": {
+  "type": "sneaker",
+  "color": "#2a2018"
+ },
+ "acc": {}
+}

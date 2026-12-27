@@ -1,0 +1,37 @@
+{
+ "id": "dale",
+ "name": "Dale Reyes",
+ "palette": {
+  "outline": "#231a17",
+  "undershirt": "#f0eeec",
+  "drawstring": "#f2efec",
+  "skin": "#a9774f",
+  "skinShadow": "#996b47",
+  "blush": "#c47456",
+  "hair": "#17140f",
+  "eyeIris": "#2e2014"
+ },
+ "head": {
+  "hair": {
+   "style": "neat",
+   "color": "#17140f"
+  },
+  "mustache": true,
+  "browColor": "#14110c"
+ },
+ "top": {
+  "type": "uniform",
+  "color": "#2d3a4a",
+  "badge": true
+ },
+ "bottom": {
+  "type": "slacks",
+  "color": "#232c38",
+  "backPockets": false
+ },
+ "shoes": {
+  "type": "boot",
+  "color": "#15120f"
+ },
+ "acc": {}
+}

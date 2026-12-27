@@ -1,0 +1,36 @@
+{
+ "id": "tom",
+ "name": "Tom Sutherland",
+ "palette": {
+  "outline": "#231a17",
+  "undershirt": "#f0eeec",
+  "drawstring": "#f2efec",
+  "skin": "#bd8a60",
+  "skinShadow": "#ab7d56",
+  "blush": "#ce7f5f",
+  "hair": "#141210",
+  "eyeIris": "#2a1d12"
+ },
+ "head": {
+  "hair": {
+   "style": "scallop",
+   "color": "#141210"
+  },
+  "mustache": true,
+  "browColor": "#110f0d"
+ },
+ "top": {
+  "type": "tee",
+  "color": "#5c5448"
+ },
+ "bottom": {
+  "type": "slacks",
+  "color": "#3f3a31",
+  "backPockets": false
+ },
+ "shoes": {
+  "type": "boot",
+  "color": "#201a15"
+ },
+ "acc": {}
+}

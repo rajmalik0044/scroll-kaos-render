@@ -1,0 +1,2 @@
+[{"match": "A scream woke me up", "kind": "jumpscare", "at": "start"},
+ {"match": "A scream woke me up", "kind": "hiss", "at": "end", "db": -26}, {"match": "I heard its teeth click", "kind": "click", "at": "end", "db": -14}]

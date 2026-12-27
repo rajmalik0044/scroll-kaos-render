@@ -1,0 +1,36 @@
+{
+ "id": "rose",
+ "name": "Rose Marlow",
+ "palette": {
+  "outline": "#231a17",
+  "undershirt": "#ded5c2",
+  "drawstring": "#f2efec",
+  "skin": "#cfb199",
+  "skinShadow": "#bba08a",
+  "blush": "#d79883",
+  "hair": "#9b9893",
+  "eyeIris": "#4a4038"
+ },
+ "head": {
+  "hair": {
+   "style": "bun",
+   "color": "#9b9893"
+  },
+  "lashes": 1,
+  "browColor": "#8c8985"
+ },
+ "top": {
+  "type": "sweater",
+  "color": "#5c5a52"
+ },
+ "bottom": {
+  "type": "slacks",
+  "color": "#3a3730",
+  "backPockets": false
+ },
+ "shoes": {
+  "type": "flat",
+  "color": "#211b17"
+ },
+ "acc": {}
+}

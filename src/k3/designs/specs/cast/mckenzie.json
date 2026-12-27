@@ -1,0 +1,36 @@
+{
+ "id": "mckenzie",
+ "name": "Vicar McKenzie",
+ "palette": {
+  "outline": "#231a17",
+  "undershirt": "#d8d2c4",
+  "drawstring": "#f2efec",
+  "skin": "#c2a189",
+  "skinShadow": "#b0917c",
+  "blush": "#d08e78",
+  "hair": "#8d8a84",
+  "eyeIris": "#4a4038"
+ },
+ "head": {
+  "hair": {
+   "style": "neat",
+   "color": "#8d8a84"
+  },
+  "mustache": true,
+  "browColor": "#7f7d77"
+ },
+ "top": {
+  "type": "hoodie",
+  "color": "#1b1b20"
+ },
+ "bottom": {
+  "type": "slacks",
+  "color": "#20201c",
+  "backPockets": false
+ },
+ "shoes": {
+  "type": "boot",
+  "color": "#141110"
+ },
+ "acc": {}
+}

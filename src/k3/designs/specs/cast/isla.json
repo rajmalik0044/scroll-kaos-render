@@ -1,0 +1,36 @@
+{
+ "id": "isla",
+ "name": "Isla Sutherland",
+ "palette": {
+  "outline": "#231a17",
+  "undershirt": "#cdbfa4",
+  "drawstring": "#f2efec",
+  "skin": "#dcb28e",
+  "skinShadow": "#c7a180",
+  "blush": "#de997b",
+  "hair": "#8c4a24",
+  "eyeIris": "#43301e"
+ },
+ "head": {
+  "hair": {
+   "style": "long",
+   "color": "#8c4a24"
+  },
+  "lashes": 1,
+  "browColor": "#7e4220"
+ },
+ "top": {
+  "type": "sweater",
+  "color": "#6a5f4c"
+ },
+ "bottom": {
+  "type": "slacks",
+  "color": "#6a5f4c",
+  "backPockets": false
+ },
+ "shoes": {
+  "type": "sneaker",
+  "color": "#2a2018"
+ },
+ "acc": {}
+}

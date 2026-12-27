@@ -1,0 +1,36 @@
+{
+ "id": "lyra",
+ "name": "Lyra",
+ "palette": {
+  "outline": "#231a17",
+  "undershirt": "#f0eeec",
+  "drawstring": "#f2efec",
+  "skin": "#c89a74",
+  "skinShadow": "#b58b68",
+  "blush": "#d3896b",
+  "hair": "#2f2420",
+  "eyeIris": "#33231a"
+ },
+ "head": {
+  "hair": {
+   "style": "bob",
+   "color": "#2f2420"
+  },
+  "lashes": 1,
+  "browColor": "#2a201c"
+ },
+ "top": {
+  "type": "tee",
+  "color": "#6b665c"
+ },
+ "bottom": {
+  "type": "slacks",
+  "color": "#6b665c",
+  "backPockets": false
+ },
+ "shoes": {
+  "type": "sneaker",
+  "color": "#2a2018"
+ },
+ "acc": {}
+}

@@ -1,0 +1,767 @@
+{
+ "about": "The channel sound pack (48 kHz stereo, MP3 320 kbps). Read by tools/soundlib.py.",
+ "sample_rate": 48000,
+ "count": 76,
+ "tracks": [
+  {
+   "category": "01_background_music",
+   "name": "01_bgm_scroll_kaos_horror_theme",
+   "duration_sec": 36.0,
+   "peak_dbfs": -2.5,
+   "rms_dbfs": -15.94,
+   "description": "Dark minor drone + eerie celesta bells + cold air (story/music.wav theme)",
+   "loopable": true,
+   "file": "01_background_music/01_bgm_scroll_kaos_horror_theme.mp3"
+  },
+  {
+   "category": "01_background_music",
+   "name": "02_bgm_mystery_investigation",
+   "duration_sec": 36.0,
+   "peak_dbfs": -2.5,
+   "rms_dbfs": -17.12,
+   "description": "Hypnotic Dorian pluck + felt piano bass + subtle clock tick mystery BGM",
+   "loopable": true,
+   "file": "01_background_music/02_bgm_mystery_investigation.mp3"
+  },
+  {
+   "category": "01_background_music",
+   "name": "03_bgm_cursed_music_box_lullaby",
+   "duration_sec": 36.0,
+   "peak_dbfs": -2.5,
+   "rms_dbfs": -17.9,
+   "description": "Detuned antique C-minor music box melody + hollow wind pad",
+   "loopable": true,
+   "file": "01_background_music/03_bgm_cursed_music_box_lullaby.mp3"
+  },
+  {
+   "category": "01_background_music",
+   "name": "04_bgm_midnight_teaser_tension",
+   "duration_sec": 32.0,
+   "peak_dbfs": -2.5,
+   "rms_dbfs": -16.1,
+   "description": "Muffled heartbeat pulse + anxious ostinato ideal for 30s YouTube teasers",
+   "loopable": true,
+   "file": "01_background_music/04_bgm_midnight_teaser_tension.mp3"
+  },
+  {
+   "category": "01_background_music",
+   "name": "05_bgm_deep_abyss_dread_drone",
+   "duration_sec": 36.0,
+   "peak_dbfs": -3.0,
+   "rms_dbfs": -16.86,
+   "description": "Deep 41 Hz cavern sub drone + shimmering minor tension pad",
+   "loopable": true,
+   "file": "01_background_music/05_bgm_deep_abyss_dread_drone.mp3"
+  },
+  {
+   "category": "01_background_music",
+   "name": "06_bgm_reel_underscore_clean",
+   "duration_sec": 32.0,
+   "peak_dbfs": -3.5,
+   "rms_dbfs": -15.11,
+   "description": "Clean sub+pad underscore recessed in speech midrange for Reels/Shorts",
+   "loopable": true,
+   "file": "01_background_music/06_bgm_reel_underscore_clean.mp3"
+  },
+  {
+   "category": "01_background_music",
+   "name": "07_bgm_ending_outro_cold_reflection",
+   "duration_sec": 24.0,
+   "peak_dbfs": -2.5,
+   "rms_dbfs": -16.36,
+   "description": "24s cold reflective piano outro for ending question screen",
+   "loopable": false,
+   "file": "01_background_music/07_bgm_ending_outro_cold_reflection.mp3"
+  },
+  {
+   "category": "02_mystery_and_suspense",
+   "name": "01_mystery_clue_discovered",
+   "duration_sec": 4.5,
+   "peak_dbfs": -1.5,
+   "rms_dbfs": -17.99,
+   "description": "Reverse chime bloom into mysterious minor-9th chord + sub swell",
+   "loopable": false,
+   "file": "02_mystery_and_suspense/01_mystery_clue_discovered.mp3"
+  },
+  {
+   "category": "02_mystery_and_suspense",
+   "name": "02_mystery_strange_revelation",
+   "duration_sec": 4.8,
+   "peak_dbfs": -1.5,
+   "rms_dbfs": -15.22,
+   "description": "Eerie felt-piano tritone / minor-2nd dyad + glass shimmer decay",
+   "loopable": false,
+   "file": "02_mystery_and_suspense/02_mystery_strange_revelation.mp3"
+  },
+  {
+   "category": "02_mystery_and_suspense",
+   "name": "03_mystery_eerie_plot_twist_sting",
+   "duration_sec": 4.2,
+   "peak_dbfs": -1.2,
+   "rms_dbfs": -14.99,
+   "description": "Reverse cymbal inhale into deep resonant piano twist slam",
+   "loopable": false,
+   "file": "02_mystery_and_suspense/03_mystery_eerie_plot_twist_sting.mp3"
+  },
+  {
+   "category": "02_mystery_and_suspense",
+   "name": "04_mystery_grand_clock_paranoia_loop",
+   "duration_sec": 12.0,
+   "peak_dbfs": -2.0,
+   "rms_dbfs": -12.67,
+   "description": "Echoing hollow grandfather clock tick-tock over low dread drone",
+   "loopable": true,
+   "file": "02_mystery_and_suspense/04_mystery_grand_clock_paranoia_loop.mp3"
+  },
+  {
+   "category": "02_mystery_and_suspense",
+   "name": "05_mystery_unsolved_question_chord",
+   "duration_sec": 5.0,
+   "peak_dbfs": -1.5,
+   "rms_dbfs": -13.81,
+   "description": "Unresolved haunting piano chord sting for cliffhangers",
+   "loopable": false,
+   "file": "02_mystery_and_suspense/05_mystery_unsolved_question_chord.mp3"
+  },
+  {
+   "category": "02_mystery_and_suspense",
+   "name": "06_mystery_phantom_radio_anomaly",
+   "duration_sec": 8.0,
+   "peak_dbfs": -2.0,
+   "rms_dbfs": -17.6,
+   "description": "Static radio interference with ghosted minor melody bleeding through",
+   "loopable": false,
+   "file": "02_mystery_and_suspense/06_mystery_phantom_radio_anomaly.mp3"
+  },
+  {
+   "category": "02_mystery_and_suspense",
+   "name": "07_mystery_shadow_movement_whoosh",
+   "duration_sec": 2.0,
+   "peak_dbfs": -1.5,
+   "rms_dbfs": -16.51,
+   "description": "Dark stereo shadow pass-by swoosh with chest sub tremor",
+   "loopable": false,
+   "file": "02_mystery_and_suspense/07_mystery_shadow_movement_whoosh.mp3"
+  },
+  {
+   "category": "03_jumpscares_and_shocks",
+   "name": "01_jumpscare_full_monster_lunge",
+   "duration_sec": 3.2,
+   "peak_dbfs": -0.8,
+   "rms_dbfs": -15.48,
+   "description": "0.55s vacuum hush -> full screech cluster + thunderous sub slam",
+   "loopable": false,
+   "file": "03_jumpscares_and_shocks/01_jumpscare_full_monster_lunge.mp3"
+  },
+  {
+   "category": "03_jumpscares_and_shocks",
+   "name": "02_jumpscare_instant_shock_hit",
+   "duration_sec": 2.2,
+   "peak_dbfs": -0.8,
+   "rms_dbfs": -16.91,
+   "description": "Zero-warning instantaneous horror shriek + chest kick slam",
+   "loopable": false,
+   "file": "03_jumpscares_and_shocks/02_jumpscare_instant_shock_hit.mp3"
+  },
+  {
+   "category": "03_jumpscares_and_shocks",
+   "name": "03_jumpscare_door_slam_terrors",
+   "duration_sec": 2.6,
+   "peak_dbfs": -0.8,
+   "rms_dbfs": -15.33,
+   "description": "Heavy echoing iron/wood door slam + lingering ringing tension",
+   "loopable": false,
+   "file": "03_jumpscares_and_shocks/03_jumpscare_door_slam_terrors.mp3"
+  },
+  {
+   "category": "03_jumpscares_and_shocks",
+   "name": "04_jumpscare_mirror_shatter_sting",
+   "duration_sec": 2.5,
+   "peak_dbfs": -0.8,
+   "rms_dbfs": -15.7,
+   "description": "High flash shriek + shattering mirror glass + sub impact",
+   "loopable": false,
+   "file": "03_jumpscares_and_shocks/04_jumpscare_mirror_shatter_sting.mp3"
+  },
+  {
+   "category": "03_jumpscares_and_shocks",
+   "name": "05_jumpscare_monster_growl_roar",
+   "duration_sec": 2.6,
+   "peak_dbfs": -0.8,
+   "rms_dbfs": -13.59,
+   "description": "Chest-shaking monster guttural roar + jagged formant rasp",
+   "loopable": false,
+   "file": "03_jumpscares_and_shocks/05_jumpscare_monster_growl_roar.mp3"
+  },
+  {
+   "category": "03_jumpscares_and_shocks",
+   "name": "06_jumpscare_sub_bass_bwam_drop",
+   "duration_sec": 2.8,
+   "peak_dbfs": -0.8,
+   "rms_dbfs": -14.97,
+   "description": "Cinema sub-bass floor collapse dropping 92 Hz -> 22 Hz",
+   "loopable": false,
+   "file": "03_jumpscares_and_shocks/06_jumpscare_sub_bass_bwam_drop.mp3"
+  },
+  {
+   "category": "03_jumpscares_and_shocks",
+   "name": "07_jumpscare_violin_shriek_psycho",
+   "duration_sec": 2.0,
+   "peak_dbfs": -0.8,
+   "rms_dbfs": -15.91,
+   "description": "Triple jagged dissonant high-string stabs over low hit",
+   "loopable": false,
+   "file": "03_jumpscares_and_shocks/07_jumpscare_violin_shriek_psycho.mp3"
+  },
+  {
+   "category": "04_risers_and_tension",
+   "name": "01_riser_dread_climb_4s",
+   "duration_sec": 4.0,
+   "peak_dbfs": -1.2,
+   "rms_dbfs": -20.07,
+   "description": "4s climbing dissonant dread swell cutting cleanly at peak",
+   "loopable": false,
+   "file": "04_risers_and_tension/01_riser_dread_climb_4s.mp3"
+  },
+  {
+   "category": "04_risers_and_tension",
+   "name": "02_riser_panic_fast_2s",
+   "duration_sec": 2.0,
+   "peak_dbfs": -1.0,
+   "rms_dbfs": -19.49,
+   "description": "2s urgent screaming tension riser for quick scare cuts",
+   "loopable": false,
+   "file": "04_risers_and_tension/02_riser_panic_fast_2s.mp3"
+  },
+  {
+   "category": "04_risers_and_tension",
+   "name": "03_hush_silence_suck_in",
+   "duration_sec": 1.2,
+   "peak_dbfs": -2.5,
+   "rms_dbfs": -14.84,
+   "description": "Vacuum pull dropping cleanly into 0.55s pre-jumpscare silence",
+   "loopable": false,
+   "file": "04_risers_and_tension/03_hush_silence_suck_in.mp3"
+  },
+  {
+   "category": "04_risers_and_tension",
+   "name": "04_heartbeat_slow_dread_12s",
+   "duration_sec": 12.0,
+   "peak_dbfs": -1.5,
+   "rms_dbfs": -13.55,
+   "description": "Slow anxious echoing double-thump heartbeat (loopable)",
+   "loopable": true,
+   "file": "04_risers_and_tension/04_heartbeat_slow_dread_12s.mp3"
+  },
+  {
+   "category": "04_risers_and_tension",
+   "name": "05_heartbeat_fast_panic_12s",
+   "duration_sec": 12.0,
+   "peak_dbfs": -1.5,
+   "rms_dbfs": -14.83,
+   "description": "Accelerating panicked chase heartbeat",
+   "loopable": false,
+   "file": "04_risers_and_tension/05_heartbeat_fast_panic_12s.mp3"
+  },
+  {
+   "category": "04_risers_and_tension",
+   "name": "06_reverse_cymbal_transition",
+   "duration_sec": 2.6,
+   "peak_dbfs": -1.5,
+   "rms_dbfs": -18.0,
+   "description": "Reverse wash transition landing on dark bell & sub hit",
+   "loopable": false,
+   "file": "04_risers_and_tension/06_reverse_cymbal_transition.mp3"
+  },
+  {
+   "category": "05_ambience_backgrounds",
+   "name": "01_amb_haunted_house_room_tone",
+   "duration_sec": 20.0,
+   "peak_dbfs": -3.5,
+   "rms_dbfs": -18.03,
+   "description": "20s dark indoor house stillness + 38 Hz air pressure (loopable)",
+   "loopable": true,
+   "file": "05_ambience_backgrounds/01_amb_haunted_house_room_tone.mp3"
+  },
+  {
+   "category": "05_ambience_backgrounds",
+   "name": "02_amb_midnight_wind_howling",
+   "duration_sec": 20.0,
+   "peak_dbfs": -3.0,
+   "rms_dbfs": -20.56,
+   "description": "20s cold howling stereo night wind gusts (loopable)",
+   "loopable": true,
+   "file": "05_ambience_backgrounds/02_amb_midnight_wind_howling.mp3"
+  },
+  {
+   "category": "05_ambience_backgrounds",
+   "name": "03_amb_basement_drips_cavern",
+   "duration_sec": 20.0,
+   "peak_dbfs": -3.0,
+   "rms_dbfs": -16.68,
+   "description": "20s damp cellar room tone + echoing water drips (loopable)",
+   "loopable": true,
+   "file": "05_ambience_backgrounds/03_amb_basement_drips_cavern.mp3"
+  },
+  {
+   "category": "05_ambience_backgrounds",
+   "name": "04_amb_forest_crickets_eerie_night",
+   "duration_sec": 20.0,
+   "peak_dbfs": -3.5,
+   "rms_dbfs": -16.71,
+   "description": "20s eerie night air + sparse nocturnal chirps (loopable)",
+   "loopable": true,
+   "file": "05_ambience_backgrounds/04_amb_forest_crickets_eerie_night.mp3"
+  },
+  {
+   "category": "05_ambience_backgrounds",
+   "name": "05_amb_intense_terror_pressure",
+   "duration_sec": 20.0,
+   "peak_dbfs": -2.5,
+   "rms_dbfs": -14.52,
+   "description": "20s heavy dread sub + high nerve shimmer + slow pulse (loopable)",
+   "loopable": true,
+   "file": "05_ambience_backgrounds/05_amb_intense_terror_pressure.mp3"
+  },
+  {
+   "category": "06_horror_sfx_cues",
+   "name": "01_sfx_heavy_door_creak",
+   "duration_sec": 1.6,
+   "peak_dbfs": -1.2,
+   "rms_dbfs": -14.43,
+   "description": "Slow rusty hinge groan opening in dark hall",
+   "loopable": false,
+   "file": "06_horror_sfx_cues/01_sfx_heavy_door_creak.mp3"
+  },
+  {
+   "category": "06_horror_sfx_cues",
+   "name": "02_sfx_three_knocks_wood",
+   "duration_sec": 1.8,
+   "peak_dbfs": -1.2,
+   "rms_dbfs": -12.66,
+   "description": "Three deliberate hollow knocks on a wooden door",
+   "loopable": false,
+   "file": "06_horror_sfx_cues/02_sfx_three_knocks_wood.mp3"
+  },
+  {
+   "category": "06_horror_sfx_cues",
+   "name": "03_sfx_footsteps_slow_approach",
+   "duration_sec": 3.8,
+   "peak_dbfs": -1.5,
+   "rms_dbfs": -13.88,
+   "description": "Five slow creeping footsteps approaching left-to-center",
+   "loopable": false,
+   "file": "06_horror_sfx_cues/03_sfx_footsteps_slow_approach.mp3"
+  },
+  {
+   "category": "06_horror_sfx_cues",
+   "name": "04_sfx_footsteps_running_chase",
+   "duration_sec": 2.8,
+   "peak_dbfs": -1.2,
+   "rms_dbfs": -14.14,
+   "description": "Urgent panicked footsteps running down hallway",
+   "loopable": false,
+   "file": "06_horror_sfx_cues/04_sfx_footsteps_running_chase.mp3"
+  },
+  {
+   "category": "06_horror_sfx_cues",
+   "name": "05_sfx_close_breathing_behind",
+   "duration_sec": 2.6,
+   "peak_dbfs": -1.5,
+   "rms_dbfs": -17.18,
+   "description": "Uncomfortably close shaky inhale/exhale behind listener",
+   "loopable": false,
+   "file": "06_horror_sfx_cues/05_sfx_close_breathing_behind.mp3"
+  },
+  {
+   "category": "06_horror_sfx_cues",
+   "name": "06_sfx_ghostly_whispers",
+   "duration_sec": 2.8,
+   "peak_dbfs": -1.5,
+   "rms_dbfs": -15.79,
+   "description": "Eerie stereo syllable-shaped whisper panning left/right",
+   "loopable": false,
+   "file": "06_horror_sfx_cues/06_sfx_ghostly_whispers.mp3"
+  },
+  {
+   "category": "06_horror_sfx_cues",
+   "name": "07_sfx_distant_scream",
+   "duration_sec": 2.1,
+   "peak_dbfs": -1.2,
+   "rms_dbfs": -16.44,
+   "description": "Horrified muffled scream heard from down the corridor",
+   "loopable": false,
+   "file": "06_horror_sfx_cues/07_sfx_distant_scream.mp3"
+  },
+  {
+   "category": "06_horror_sfx_cues",
+   "name": "08_sfx_glass_shatter",
+   "duration_sec": 1.8,
+   "peak_dbfs": -1.0,
+   "rms_dbfs": -15.96,
+   "description": "Breaking window / mirror bursting into crystalline shards",
+   "loopable": false,
+   "file": "06_horror_sfx_cues/08_sfx_glass_shatter.mp3"
+  },
+  {
+   "category": "06_horror_sfx_cues",
+   "name": "09_sfx_metal_blade_scrape",
+   "duration_sec": 2.0,
+   "peak_dbfs": -1.2,
+   "rms_dbfs": -15.85,
+   "description": "Sharp metal scraped slowly across stone",
+   "loopable": false,
+   "file": "06_horror_sfx_cues/09_sfx_metal_blade_scrape.mp3"
+  },
+  {
+   "category": "06_horror_sfx_cues",
+   "name": "10_sfx_church_bell_toll",
+   "duration_sec": 5.0,
+   "peak_dbfs": -1.2,
+   "rms_dbfs": -14.21,
+   "description": "Heavy ominous cathedral bell toll with cavernous decay",
+   "loopable": false,
+   "file": "06_horror_sfx_cues/10_sfx_church_bell_toll.mp3"
+  },
+  {
+   "category": "06_horror_sfx_cues",
+   "name": "11_sfx_vinyl_vhs_static_glitch",
+   "duration_sec": 1.6,
+   "peak_dbfs": -1.5,
+   "rms_dbfs": -6.2,
+   "description": "Analog VHS tracking tear & 60 Hz electrical static pop",
+   "loopable": false,
+   "file": "06_horror_sfx_cues/11_sfx_vinyl_vhs_static_glitch.mp3"
+  },
+  {
+   "category": "06_horror_sfx_cues",
+   "name": "12_sfx_body_thud_fall",
+   "duration_sec": 1.4,
+   "peak_dbfs": -1.0,
+   "rms_dbfs": -15.25,
+   "description": "Heavy dull thud collapsing onto wooden floor",
+   "loopable": false,
+   "file": "06_horror_sfx_cues/12_sfx_body_thud_fall.mp3"
+  },
+  {
+   "category": "06_horror_sfx_cues",
+   "name": "13_sfx_phone_vibrate_table",
+   "duration_sec": 2.2,
+   "peak_dbfs": -1.5,
+   "rms_dbfs": -12.94,
+   "description": "Late-night phone buzz-buzz vibrating on wooden table",
+   "loopable": false,
+   "file": "06_horror_sfx_cues/13_sfx_phone_vibrate_table.mp3"
+  },
+  {
+   "category": "06_horror_sfx_cues",
+   "name": "14_sfx_floorboard_groan",
+   "duration_sec": 1.2,
+   "peak_dbfs": -1.5,
+   "rms_dbfs": -14.66,
+   "description": "Single tense wooden floorboard groaning under weight",
+   "loopable": false,
+   "file": "06_horror_sfx_cues/14_sfx_floorboard_groan.mp3"
+  },
+  {
+   "category": "07_screaming_sounds",
+   "name": "01_scream_female_pure_terror",
+   "duration_sec": 2.9,
+   "peak_dbfs": -0.8,
+   "rms_dbfs": -15.3,
+   "description": "Sharp panic gasp into piercing woman's full-throat terror scream",
+   "loopable": false,
+   "file": "07_screaming_sounds/01_scream_female_pure_terror.mp3"
+  },
+  {
+   "category": "07_screaming_sounds",
+   "name": "02_scream_male_agony_pain",
+   "duration_sec": 2.7,
+   "peak_dbfs": -0.8,
+   "rms_dbfs": -15.15,
+   "description": "Deep visceral male scream of agony with chest break & exhale",
+   "loopable": false,
+   "file": "07_screaming_sounds/02_scream_male_agony_pain.mp3"
+  },
+  {
+   "category": "07_screaming_sounds",
+   "name": "03_scream_sudden_shock_yelp",
+   "duration_sec": 1.3,
+   "peak_dbfs": -0.8,
+   "rms_dbfs": -15.54,
+   "description": "Explosive jumpscare female shriek cut off into sudden dead silence",
+   "loopable": false,
+   "file": "07_screaming_sounds/03_scream_sudden_shock_yelp.mp3"
+  },
+  {
+   "category": "07_screaming_sounds",
+   "name": "04_scream_male_sudden_startle",
+   "duration_sec": 1.2,
+   "peak_dbfs": -0.8,
+   "rms_dbfs": -15.12,
+   "description": "Instantaneous startled man's shout-scream for tight scare cuts",
+   "loopable": false,
+   "file": "07_screaming_sounds/04_scream_male_sudden_startle.mp3"
+  },
+  {
+   "category": "07_screaming_sounds",
+   "name": "05_scream_child_ghost_wail",
+   "duration_sec": 3.0,
+   "peak_dbfs": -1.0,
+   "rms_dbfs": -14.3,
+   "description": "Haunting fragile childlike ghost shriek echoing in cavern",
+   "loopable": false,
+   "file": "07_screaming_sounds/05_scream_child_ghost_wail.mp3"
+  },
+  {
+   "category": "07_screaming_sounds",
+   "name": "06_scream_banshee_supernatural",
+   "duration_sec": 3.3,
+   "peak_dbfs": -0.8,
+   "rms_dbfs": -15.35,
+   "description": "Unnatural supernatural banshee shriek with metallic harmonic tail",
+   "loopable": false,
+   "file": "07_screaming_sounds/06_scream_banshee_supernatural.mp3"
+  },
+  {
+   "category": "07_screaming_sounds",
+   "name": "07_scream_demonic_possessed_roar",
+   "duration_sec": 3.1,
+   "peak_dbfs": -0.8,
+   "rms_dbfs": -15.11,
+   "description": "Possessed dual-layer scream blending human shriek + 78 Hz demon roar",
+   "loopable": false,
+   "file": "07_screaming_sounds/07_scream_demonic_possessed_roar.mp3"
+  },
+  {
+   "category": "07_screaming_sounds",
+   "name": "08_scream_distant_corridor_echo",
+   "duration_sec": 3.6,
+   "peak_dbfs": -1.2,
+   "rms_dbfs": -16.8,
+   "description": "Terrified woman's scream echoing down a long dark hallway",
+   "loopable": false,
+   "file": "07_screaming_sounds/08_scream_distant_corridor_echo.mp3"
+  },
+  {
+   "category": "07_screaming_sounds",
+   "name": "09_scream_behind_closed_door",
+   "duration_sec": 2.8,
+   "peak_dbfs": -1.0,
+   "rms_dbfs": -14.5,
+   "description": "Desperate muffled screaming + frantic pounding behind locked door",
+   "loopable": false,
+   "file": "07_screaming_sounds/09_scream_behind_closed_door.mp3"
+  },
+  {
+   "category": "07_screaming_sounds",
+   "name": "10_scream_falling_into_abyss",
+   "duration_sec": 3.2,
+   "peak_dbfs": -1.0,
+   "rms_dbfs": -14.92,
+   "description": "Doppler-falling scream dropping -9 semitones into abyss",
+   "loopable": false,
+   "file": "07_screaming_sounds/10_scream_falling_into_abyss.mp3"
+  },
+  {
+   "category": "07_screaming_sounds",
+   "name": "11_scream_choking_struggle_gasp",
+   "duration_sec": 2.7,
+   "peak_dbfs": -1.0,
+   "rms_dbfs": -13.78,
+   "description": "Constricted strangled struggle breaking into ragged desperate gasp",
+   "loopable": false,
+   "file": "07_screaming_sounds/11_scream_choking_struggle_gasp.mp3"
+  },
+  {
+   "category": "07_screaming_sounds",
+   "name": "12_scream_nightmare_wake_gasp",
+   "duration_sec": 1.9,
+   "peak_dbfs": -1.0,
+   "rms_dbfs": -18.77,
+   "description": "Violent sleep-paralysis waking gasp + shaky terrified exhale",
+   "loopable": false,
+   "file": "07_screaming_sounds/12_scream_nightmare_wake_gasp.mp3"
+  },
+  {
+   "category": "07_screaming_sounds",
+   "name": "13_scream_crowd_mass_panic",
+   "duration_sec": 3.8,
+   "peak_dbfs": -0.8,
+   "rms_dbfs": -17.07,
+   "description": "Wide stereo overlapping crowd panic screams in large hall",
+   "loopable": false,
+   "file": "07_screaming_sounds/13_scream_crowd_mass_panic.mp3"
+  },
+  {
+   "category": "07_screaming_sounds",
+   "name": "14_scream_crying_sobbing_breakdown",
+   "duration_sec": 3.6,
+   "peak_dbfs": -1.2,
+   "rms_dbfs": -16.25,
+   "description": "Terrified choking sobs & trembling breath breaking into wail",
+   "loopable": false,
+   "file": "07_screaming_sounds/14_scream_crying_sobbing_breakdown.mp3"
+  },
+  {
+   "category": "08_horror_voices_and_whispers",
+   "name": "01_voice_ghost_behind_you",
+   "duration_sec": 3.91,
+   "peak_dbfs": -1.2,
+   "rms_dbfs": -19.49,
+   "description": "Reverse-reverb whisper: 'Don't look behind you...' (af_bella)",
+   "loopable": false,
+   "file": "08_horror_voices_and_whispers/01_voice_ghost_behind_you.mp3"
+  },
+  {
+   "category": "08_horror_voices_and_whispers",
+   "name": "02_voice_child_let_me_in",
+   "duration_sec": 3.69,
+   "peak_dbfs": -1.2,
+   "rms_dbfs": -21.14,
+   "description": "Eerie slow child ghost voice: 'Please... let me inside.' (af_sky)",
+   "loopable": false,
+   "file": "08_horror_voices_and_whispers/02_voice_child_let_me_in.mp3"
+  },
+  {
+   "category": "08_horror_voices_and_whispers",
+   "name": "03_voice_demon_get_out",
+   "duration_sec": 3.2,
+   "peak_dbfs": -0.8,
+   "rms_dbfs": -19.86,
+   "description": "Deep layered demonic entity voice: 'Get... out... now.' (am_puck)",
+   "loopable": false,
+   "file": "08_horror_voices_and_whispers/03_voice_demon_get_out.mp3"
+  },
+  {
+   "category": "08_horror_voices_and_whispers",
+   "name": "04_voice_whisper_hello_is_anyone_there",
+   "duration_sec": 2.95,
+   "peak_dbfs": -1.5,
+   "rms_dbfs": -16.58,
+   "description": "Tense shaky protagonist asking: 'Hello?... Is someone there?'",
+   "loopable": false,
+   "file": "08_horror_voices_and_whispers/04_voice_whisper_hello_is_anyone_there.mp3"
+  },
+  {
+   "category": "08_horror_voices_and_whispers",
+   "name": "05_voice_man_panicked_run",
+   "duration_sec": 2.3,
+   "peak_dbfs": -1.0,
+   "rms_dbfs": -15.71,
+   "description": "Urgent breathless warning: 'Run! Run right now, don't stop!'",
+   "loopable": false,
+   "file": "08_horror_voices_and_whispers/05_voice_man_panicked_run.mp3"
+  },
+  {
+   "category": "08_horror_voices_and_whispers",
+   "name": "06_voice_narrator_it_was_never_empty",
+   "duration_sec": 5.23,
+   "peak_dbfs": -1.2,
+   "rms_dbfs": -18.07,
+   "description": "Dark Scroll Kaos narrator hook: 'You locked the door... but something was already inside.'",
+   "loopable": false,
+   "file": "08_horror_voices_and_whispers/06_voice_narrator_it_was_never_empty.mp3"
+  },
+  {
+   "category": "08_horror_voices_and_whispers",
+   "name": "07_voice_oldman_dont_answer_door",
+   "duration_sec": 4.84,
+   "peak_dbfs": -1.2,
+   "rms_dbfs": -16.23,
+   "description": "Ominous old man warning: 'Whatever knocks after midnight... do not open that door.'",
+   "loopable": false,
+   "file": "08_horror_voices_and_whispers/07_voice_oldman_dont_answer_door.mp3"
+  },
+  {
+   "category": "08_horror_voices_and_whispers",
+   "name": "08_voice_oldlady_i_saw_its_face",
+   "duration_sec": 3.89,
+   "peak_dbfs": -1.2,
+   "rms_dbfs": -15.45,
+   "description": "Trembling old woman: 'I saw it standing by the window... watching us.'",
+   "loopable": false,
+   "file": "08_horror_voices_and_whispers/08_voice_oldlady_i_saw_its_face.mp3"
+  },
+  {
+   "category": "08_horror_voices_and_whispers",
+   "name": "09_voice_radio_911_distress",
+   "duration_sec": 2.91,
+   "peak_dbfs": -1.0,
+   "rms_dbfs": -17.37,
+   "description": "Static-filtered 911/walkie distress call: 'Something is inside my house! Please hurry!'",
+   "loopable": false,
+   "file": "08_horror_voices_and_whispers/09_voice_radio_911_distress.mp3"
+  },
+  {
+   "category": "08_horror_voices_and_whispers",
+   "name": "10_voice_counting_one_two_three",
+   "duration_sec": 4.73,
+   "peak_dbfs": -1.0,
+   "rms_dbfs": -19.56,
+   "description": "Child countdown ('One... two... three...') flipping to demon 'I found you.'",
+   "loopable": false,
+   "file": "08_horror_voices_and_whispers/10_voice_counting_one_two_three.mp3"
+  },
+  {
+   "category": "08_horror_voices_and_whispers",
+   "name": "11_voice_ghost_help_me_echo",
+   "duration_sec": 2.93,
+   "peak_dbfs": -1.2,
+   "rms_dbfs": -16.86,
+   "description": "Spectral panning pleading voice: 'Help me... please help me...'",
+   "loopable": false,
+   "file": "08_horror_voices_and_whispers/11_voice_ghost_help_me_echo.mp3"
+  },
+  {
+   "category": "08_horror_voices_and_whispers",
+   "name": "12_voice_demon_you_cant_escape",
+   "duration_sec": 3.95,
+   "peak_dbfs": -1.0,
+   "rms_dbfs": -16.92,
+   "description": "Twin entity + binaural whispers: 'There is nowhere to hide... we see you.'",
+   "loopable": false,
+   "file": "08_horror_voices_and_whispers/12_voice_demon_you_cant_escape.mp3"
+  },
+  {
+   "category": "08_horror_voices_and_whispers",
+   "name": "13_voice_creepy_child_giggle",
+   "duration_sec": 2.8,
+   "peak_dbfs": -1.2,
+   "rms_dbfs": -15.07,
+   "description": "Fragmented creepy childlike giggle echoing across dark hall",
+   "loopable": false,
+   "file": "08_horror_voices_and_whispers/13_voice_creepy_child_giggle.mp3"
+  },
+  {
+   "category": "08_horror_voices_and_whispers",
+   "name": "14_voice_manic_sinister_laugh",
+   "duration_sec": 3.2,
+   "peak_dbfs": -1.0,
+   "rms_dbfs": -15.02,
+   "description": "Low ominous entity chuckle rising into unsettling sinister laugh",
+   "loopable": false,
+   "file": "08_horror_voices_and_whispers/14_voice_manic_sinister_laugh.mp3"
+  },
+  {
+   "category": "08_horror_voices_and_whispers",
+   "name": "15_voice_eerie_humming_lullaby",
+   "duration_sec": 8.0,
+   "peak_dbfs": -1.8,
+   "rms_dbfs": -15.6,
+   "description": "Haunting soft minor ghost humming lullaby (loopable)",
+   "loopable": true,
+   "file": "08_horror_voices_and_whispers/15_voice_eerie_humming_lullaby.mp3"
+  },
+  {
+   "category": "08_horror_voices_and_whispers",
+   "name": "16_voice_frantic_panic_breathing",
+   "duration_sec": 5.5,
+   "peak_dbfs": -1.2,
+   "rms_dbfs": -16.01,
+   "description": "Fast trembling panicked breathing with shaky fearful exhales",
+   "loopable": false,
+   "file": "08_horror_voices_and_whispers/16_voice_frantic_panic_breathing.mp3"
+  }
+ ]
+}

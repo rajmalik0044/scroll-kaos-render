@@ -1,0 +1,36 @@
+{
+ "id": "mira",
+ "name": "Mira Vale",
+ "palette": {
+  "outline": "#231a17",
+  "undershirt": "#d8cdb8",
+  "drawstring": "#f2efec",
+  "skin": "#d2a583",
+  "skinShadow": "#be9576",
+  "blush": "#d89074",
+  "hair": "#2a1d18",
+  "eyeIris": "#3a2a1c"
+ },
+ "head": {
+  "hair": {
+   "style": "long",
+   "color": "#2a1d18"
+  },
+  "lashes": 1,
+  "browColor": "#251915"
+ },
+ "top": {
+  "type": "sweater",
+  "color": "#6a4a46"
+ },
+ "bottom": {
+  "type": "slacks",
+  "color": "#39342e",
+  "backPockets": false
+ },
+ "shoes": {
+  "type": "flat",
+  "color": "#241c18"
+ },
+ "acc": {}
+}

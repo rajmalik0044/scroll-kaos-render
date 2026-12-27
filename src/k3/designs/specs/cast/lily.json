@@ -1,0 +1,36 @@
+{
+ "id": "lily",
+ "name": "Lily",
+ "palette": {
+  "outline": "#231a17",
+  "undershirt": "#f0eeec",
+  "drawstring": "#f2efec",
+  "skin": "#d8ad8a",
+  "skinShadow": "#c49c7d",
+  "blush": "#dc9579",
+  "hair": "#6b4426",
+  "eyeIris": "#3f2a1a"
+ },
+ "head": {
+  "hair": {
+   "style": "ponytail",
+   "color": "#6b4426"
+  },
+  "lashes": 1,
+  "browColor": "#603d21"
+ },
+ "top": {
+  "type": "sweater",
+  "color": "#6a5a72"
+ },
+ "bottom": {
+  "type": "slacks",
+  "color": "#6a5a72",
+  "backPockets": false
+ },
+ "shoes": {
+  "type": "sneaker",
+  "color": "#2a2420"
+ },
+ "acc": {}
+}

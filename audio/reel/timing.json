@@ -1,0 +1,293 @@
+{
+ "duration": 164.01458333333332,
+ "units": [
+  {
+   "i": 0,
+   "beat": 0,
+   "chapter": "Intro",
+   "text": "At two forty-five in the afternoon, the front door creaked open.",
+   "who": "nar",
+   "start": 0.0,
+   "end": 3.479
+  },
+  {
+   "i": 1,
+   "beat": 1,
+   "chapter": null,
+   "text": "A figure soaked in blood dragged one foot across the porch.",
+   "who": "nar",
+   "start": 3.839,
+   "end": 6.849
+  },
+  {
+   "i": 2,
+   "beat": 2,
+   "chapter": null,
+   "text": "Two strangers outside froze on the steps in broad daylight.",
+   "who": "nar",
+   "start": 7.209,
+   "end": 10.503
+  },
+  {
+   "i": 3,
+   "beat": 3,
+   "chapter": null,
+   "text": "How did a zombie end up answering a quiet suburban door?",
+   "who": "nar",
+   "start": 10.863,
+   "end": 13.946
+  },
+  {
+   "i": 4,
+   "beat": 4,
+   "chapter": null,
+   "text": "Let us go back to the beginning.",
+   "who": "nar",
+   "start": 14.306,
+   "end": 15.837
+  },
+  {
+   "i": 5,
+   "beat": 5,
+   "chapter": null,
+   "text": "Back in twenty eleven, I was majoring in theatre arts at my local college.",
+   "who": "nar",
+   "start": 16.197,
+   "end": 20.197
+  },
+  {
+   "i": 6,
+   "beat": 6,
+   "chapter": null,
+   "text": "Theatrical makeup was the only class I had every Friday afternoon.",
+   "who": "nar",
+   "start": 20.557,
+   "end": 24.296
+  },
+  {
+   "i": 7,
+   "beat": 7,
+   "chapter": null,
+   "text": "Almost every week, I drove straight home wearing whatever creature or injury we had practiced so I could show my dad.",
+   "who": "nar",
+   "start": 24.656,
+   "end": 30.683
+  },
+  {
+   "i": 8,
+   "beat": 8,
+   "chapter": null,
+   "text": "That Friday landed right in the middle of Halloween week, and the whole studio smelled like greasepaint and latex.",
+   "who": "nar",
+   "start": 31.043,
+   "end": 36.8
+  },
+  {
+   "i": 9,
+   "beat": 9,
+   "chapter": null,
+   "text": "Our teacher placed bottles of bright red stage blood along every table and told us we were practicing gore makeup.",
+   "who": "nar",
+   "start": 37.16,
+   "end": 42.66
+  },
+  {
+   "i": 10,
+   "beat": 10,
+   "chapter": null,
+   "text": "While the other students settled for a tiny scrape, a faded bruise, or a small cut on the arm, I went completely overboard.",
+   "who": "nar",
+   "start": 43.02,
+   "end": 49.651
+  },
+  {
+   "i": 11,
+   "beat": 11,
+   "chapter": null,
+   "text": "I poured dark Fleet Street stage blood across my collar, sleeves, hands, and face until nothing looked normal anymore.",
+   "who": "nar",
+   "start": 50.011,
+   "end": 56.693
+  },
+  {
+   "i": 12,
+   "beat": 12,
+   "chapter": null,
+   "text": "When I checked myself in the mirror under those bright studio lights, I looked like a monster that had crawled out of a wreck.",
+   "who": "nar",
+   "start": 57.053,
+   "end": 62.562
+  },
+  {
+   "i": 13,
+   "beat": 13,
+   "chapter": null,
+   "text": "Halfway down the campus road, red and blue flashing lights lit up my rear window.",
+   "who": "nar",
+   "start": 62.922,
+   "end": 67.523
+  },
+  {
+   "i": 14,
+   "beat": 14,
+   "chapter": null,
+   "text": "A very concerned campus police officer pulled my car over to the curb and tapped cautiously on the window.",
+   "who": "nar",
+   "start": 67.883,
+   "end": 73.014
+  },
+  {
+   "i": 15,
+   "beat": 15,
+   "chapter": null,
+   "text": "Once he realized it was theatrical Halloween makeup and not an actual emergency, he shook his head and waved me on.",
+   "who": "nar",
+   "start": 73.374,
+   "end": 79.471
+  },
+  {
+   "i": 16,
+   "beat": 16,
+   "chapter": null,
+   "text": "I walked into the house covered in fake blood from head to toe, honestly loving every second of the look.",
+   "who": "nar",
+   "start": 79.831,
+   "end": 85.053
+  },
+  {
+   "i": 17,
+   "beat": 17,
+   "chapter": null,
+   "text": "My dad took one look at me standing in the hall and started laughing.",
+   "who": "nar",
+   "start": 85.413,
+   "end": 88.763
+  },
+  {
+   "i": 18,
+   "beat": 18,
+   "chapter": null,
+   "text": "He told me to leave the stage blood on until two forty-five so my niece and nephews could see it right after school.",
+   "who": "nar",
+   "start": 89.123,
+   "end": 94.564
+  },
+  {
+   "i": 19,
+   "beat": 19,
+   "chapter": null,
+   "text": "Since the kids already knew about my Friday theatre class, I knew the costume would not scare them at all.",
+   "who": "nar",
+   "start": 94.924,
+   "end": 100.082
+  },
+  {
+   "i": 20,
+   "beat": 20,
+   "chapter": null,
+   "text": "Instead, I planned to shuffle out like a zombie and make them burst out laughing.",
+   "who": "nar",
+   "start": 100.442,
+   "end": 104.471
+  },
+  {
+   "i": 21,
+   "beat": 21,
+   "chapter": null,
+   "text": "Right around two forty-five on the hall clock, three firm knocks echoed against the front door.",
+   "who": "nar",
+   "start": 104.831,
+   "end": 109.615
+  },
+  {
+   "i": 22,
+   "beat": 22,
+   "chapter": null,
+   "text": "I never bothered to glance through the front window to check who was standing on the porch.",
+   "who": "nar",
+   "start": 109.975,
+   "end": 113.709
+  },
+  {
+   "i": 23,
+   "beat": 23,
+   "chapter": null,
+   "text": "I slumped my shoulders, dragged one foot slowly across the floorboards, gripped the brass handle, and pulled the door open while groaning for brains.",
+   "who": "nar",
+   "start": 114.069,
+   "end": 121.489
+  },
+  {
+   "i": 24,
+   "beat": 24,
+   "chapter": null,
+   "text": "Standing on the porch were two suited solicitors holding pamphlet bags, staring straight into my crimson face.",
+   "who": "nar",
+   "start": 121.849,
+   "end": 127.747
+  },
+  {
+   "i": 25,
+   "beat": 25,
+   "chapter": null,
+   "text": "Both visitors went completely pale, dropped their polite smiles, and bolted straight down the steps toward their bikes.",
+   "who": "nar",
+   "start": 128.107,
+   "end": 134.177
+  },
+  {
+   "i": 26,
+   "beat": 26,
+   "chapter": null,
+   "text": "I stood frozen in the doorway still processing what had happened as they peeled furiously around the street corner.",
+   "who": "nar",
+   "start": 134.537,
+   "end": 139.733
+  },
+  {
+   "i": 27,
+   "beat": 27,
+   "chapter": null,
+   "text": "A second later, my brother pulled up to the curb with my niece and nephews right on schedule.",
+   "who": "nar",
+   "start": 140.093,
+   "end": 144.782
+  },
+  {
+   "i": 28,
+   "beat": 28,
+   "chapter": null,
+   "text": "To this day, my dad says those two visitors cross to the other side of the street whenever they pass our house.",
+   "who": "nar",
+   "start": 145.142,
+   "end": 150.653
+  },
+  {
+   "i": 29,
+   "beat": 29,
+   "chapter": null,
+   "text": "He even overheard one of them warn the other to stay away from the home of the devil.",
+   "who": "nar",
+   "start": 151.013,
+   "end": 155.135
+  },
+  {
+   "i": 30,
+   "beat": 30,
+   "chapter": null,
+   "text": "This story was inspired by a true twenty eleven Halloween theatre makeup memory.",
+   "who": "nar",
+   "start": 155.495,
+   "end": 159.756
+  },
+  {
+   "i": 31,
+   "beat": 31,
+   "chapter": null,
+   "text": "Would you have checked the window before opening that door?",
+   "who": "nar",
+   "start": 160.116,
+   "end": 162.815
+  }
+ ]
+}

@@ -1,0 +1,275 @@
+{
+ "duration": 120.58433333333333,
+ "units": [
+  {
+   "i": 0,
+   "beat": 0,
+   "chapter": "Intro",
+   "text": "At two forty-five in the afternoon, the front door creaked open.",
+   "who": "nar",
+   "start": 0.0,
+   "end": 3.479
+  },
+  {
+   "i": 1,
+   "beat": 1,
+   "chapter": null,
+   "text": "A figure soaked in blood dragged slowly across the floorboards.",
+   "who": "nar",
+   "start": 3.839,
+   "end": 6.988
+  },
+  {
+   "i": 2,
+   "beat": 2,
+   "chapter": null,
+   "text": "Two strangers on the porch froze, their faces turning pale.",
+   "who": "nar",
+   "start": 7.348,
+   "end": 10.81
+  },
+  {
+   "i": 3,
+   "beat": 3,
+   "chapter": null,
+   "text": "How did a zombie end up answering a quiet suburban door?",
+   "who": "nar",
+   "start": 11.17,
+   "end": 14.253
+  },
+  {
+   "i": 4,
+   "beat": 4,
+   "chapter": null,
+   "text": "Let us go back to the beginning.",
+   "who": "nar",
+   "start": 14.613,
+   "end": 16.144
+  },
+  {
+   "i": 5,
+   "beat": 5,
+   "chapter": "Theatre Class",
+   "text": "Back in twenty eleven, I was majoring in theatre arts at my local college.",
+   "who": "nar",
+   "start": 16.564,
+   "end": 20.564
+  },
+  {
+   "i": 6,
+   "beat": 6,
+   "chapter": null,
+   "text": "My only Friday class was theatrical makeup, and every week I drove home still wearing whatever we had practiced.",
+   "who": "nar",
+   "start": 20.924,
+   "end": 26.934
+  },
+  {
+   "i": 7,
+   "beat": 7,
+   "chapter": null,
+   "text": "That Friday was the week before Halloween.",
+   "who": "nar",
+   "start": 27.294,
+   "end": 29.693
+  },
+  {
+   "i": 8,
+   "beat": 8,
+   "chapter": null,
+   "text": "Our teacher set bottles of red stage blood across every table.",
+   "who": "nar",
+   "start": 30.053,
+   "end": 33.508
+  },
+  {
+   "i": 9,
+   "beat": 9,
+   "chapter": null,
+   "text": "\"Today, we practice bloodies. Keep it realistic, and keep it clean.\"",
+   "who": "teacher",
+   "start": 33.868,
+   "end": 38.856
+  },
+  {
+   "i": 10,
+   "beat": 10,
+   "chapter": "Too Much Blood",
+   "text": "While everyone else painted small bruises and scrapes, I went wild with the Fleet Street bottle.",
+   "who": "nar",
+   "start": 39.276,
+   "end": 44.161
+  },
+  {
+   "i": 11,
+   "beat": 11,
+   "chapter": null,
+   "text": "By the time I checked the mirror, I looked like I had crawled out of a wreck.",
+   "who": "nar",
+   "start": 44.521,
+   "end": 48.028
+  },
+  {
+   "i": 12,
+   "beat": 12,
+   "chapter": "Pulled Over",
+   "text": "On the drive home, flashing lights lit up my rear window.",
+   "who": "nar",
+   "start": 48.448,
+   "end": 51.649
+  },
+  {
+   "i": 13,
+   "beat": 13,
+   "chapter": null,
+   "text": "A campus officer tapped on my car window.",
+   "who": "nar",
+   "start": 52.009,
+   "end": 54.243
+  },
+  {
+   "i": 14,
+   "beat": 14,
+   "chapter": null,
+   "text": "\"Step slow, son. Are you hurt, or is that Halloween makeup?\"",
+   "who": "cop",
+   "start": 54.603,
+   "end": 58.949
+  },
+  {
+   "i": 15,
+   "beat": 15,
+   "chapter": "Wait For The Kids",
+   "text": "I made it home covered in fake blood and loving every second.",
+   "who": "nar",
+   "start": 59.369,
+   "end": 62.655
+  },
+  {
+   "i": 16,
+   "beat": 16,
+   "chapter": null,
+   "text": "Dad took one look at me in the hall.",
+   "who": "nar",
+   "start": 63.015,
+   "end": 64.76
+  },
+  {
+   "i": 17,
+   "beat": 17,
+   "chapter": null,
+   "text": "\"Leave it on until two forty-five. Wait until your niece and nephews see you.\"",
+   "who": "father",
+   "start": 65.12,
+   "end": 70.235
+  },
+  {
+   "i": 18,
+   "beat": 18,
+   "chapter": null,
+   "text": "They knew about my Friday class, so I figured a harmless zombie prank would make them laugh.",
+   "who": "nar",
+   "start": 70.595,
+   "end": 75.178
+  },
+  {
+   "i": 19,
+   "beat": 19,
+   "chapter": null,
+   "text": "When the clock hit two forty-five, three sharp knocks echoed through the house.",
+   "who": "nar",
+   "start": 75.538,
+   "end": 79.511
+  },
+  {
+   "i": 20,
+   "beat": 20,
+   "chapter": "The Knock",
+   "text": "I did not check the window first.",
+   "who": "nar",
+   "start": 79.931,
+   "end": 81.685
+  },
+  {
+   "i": 21,
+   "beat": 21,
+   "chapter": null,
+   "text": "I slumped into character, reached for the cold brass handle, and pulled the door open slowly.",
+   "who": "nar",
+   "start": 82.045,
+   "end": 86.936
+  },
+  {
+   "i": 22,
+   "beat": 22,
+   "chapter": null,
+   "text": "\"Brains.\"",
+   "who": "man",
+   "start": 87.296,
+   "end": 87.836
+  },
+  {
+   "i": 23,
+   "beat": 23,
+   "chapter": null,
+   "text": "Standing on the porch were two suited solicitors clutching pamphlet bags, staring straight at my crimson shirt.",
+   "who": "nar",
+   "start": 88.196,
+   "end": 94.064
+  },
+  {
+   "i": 24,
+   "beat": 24,
+   "chapter": null,
+   "text": "They went green, dropped their smiles, and sprinted straight back to their bikes.",
+   "who": "nar",
+   "start": 94.424,
+   "end": 98.669
+  },
+  {
+   "i": 25,
+   "beat": 25,
+   "chapter": "Home of the Devil",
+   "text": "Before I could even explain, they peeled around the corner just as my brother pulled in with the kids.",
+   "who": "nar",
+   "start": 99.089,
+   "end": 103.962
+  },
+  {
+   "i": 26,
+   "beat": 26,
+   "chapter": null,
+   "text": "To this day, Dad says they cross the street to avoid our porch.",
+   "who": "nar",
+   "start": 104.322,
+   "end": 107.699
+  },
+  {
+   "i": 27,
+   "beat": 27,
+   "chapter": null,
+   "text": "\"Stay away from that house. That is the home of the devil.\"",
+   "who": "solicitor",
+   "start": 108.059,
+   "end": 110.804
+  },
+  {
+   "i": 28,
+   "beat": 28,
+   "chapter": null,
+   "text": "This story was inspired by a true twenty eleven Halloween theatre makeup memory shared by a viewer.",
+   "who": "nar",
+   "start": 111.164,
+   "end": 116.325
+  },
+  {
+   "i": 29,
+   "beat": 29,
+   "chapter": null,
+   "text": "Would you have checked the window before opening that door?",
+   "who": "nar",
+   "start": 116.685,
+   "end": 119.384
+  }
+ ]
+}

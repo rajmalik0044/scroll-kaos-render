@@ -1,0 +1,14 @@
+# Scroll Kaos work folder (also used as the cloud-compile repo). Generated or heavy files stay out of git.
+node_modules/
+.cache/
+build/
+renders/
+final/
+qa/
+models/
+.cloud/
+.browser
+*.wav
+*.log
+__pycache__/
+*.pyc

@@ -1,0 +1,70 @@
+[
+  {
+    "name": "the front door and frame",
+    "words": ["door", "doors", "handle"],
+    "file": "src/DevilsDoor.tsx",
+    "component": "FrontDoor",
+    "detail": "panelled timber front door with brass handle, knocker, peephole, doorframe trim, and porch threshold swinging smoothly open"
+  },
+  {
+    "name": "the porch window and studio window",
+    "words": ["window", "windows"],
+    "file": "src/DevilsDoor.tsx",
+    "component": "HouseWindow",
+    "detail": "mullioned glass window with wooden frame, sill, warm interior glow, and gently swaying sheer curtains"
+  },
+  {
+    "name": "the stage blood bottle and theatrical stains",
+    "words": ["blood", "red", "bottle", "bottles"],
+    "file": "src/DevilsDoor.tsx",
+    "component": "StageBloodProps",
+    "detail": "Fleet Street stage-blood bottle with red label, pump cap, brush jar, and theatrical crimson stains/smears on props and doorstep (fake stage makeup, no wounds)"
+  },
+  {
+    "name": "the theatre makeup station",
+    "words": ["table", "chair", "mirror"],
+    "file": "src/DevilsDoor.tsx",
+    "component": "MakeupStation",
+    "detail": "dressing table with glowing vanity mirror bulbs, makeup stool, brush cup, palette tray, and open stage-blood kit"
+  },
+  {
+    "name": "the campus police car and hero sedan",
+    "words": ["car", "lights", "light"],
+    "file": "src/DevilsDoor.tsx",
+    "component": "RoadCars",
+    "detail": "parked student sedan and campus officer cruiser with roof red-blue lightbar, headlights, wheels, windshield, and streetlamps"
+  },
+  {
+    "name": "the hallway wall clock",
+    "words": ["clock", "2:45"],
+    "file": "src/DevilsDoor.tsx",
+    "component": "WallClock",
+    "detail": "round hallway clock reading 2:45 with brass bezel, glass cover, ticking second hand, and red minute marker"
+  },
+  {
+    "name": "the solicitors' bicycles",
+    "words": ["bike", "bikes"],
+    "file": "src/DevilsDoor.tsx",
+    "component": "SolicitorBike",
+    "detail": "two-wheeled bicycle with steel frame, handlebars, saddle, spinning spokes, and front wire basket"
+  },
+  {
+    "name": "the pamphlet satchels and booklets",
+    "words": ["bag", "bags"],
+    "file": "src/DevilsDoor.tsx",
+    "component": "PamphletBag",
+    "detail": "dark leather shoulder satchel with brass buckle, strap, and stacked paper pamphlet booklets tucked inside"
+  },
+  {
+    "name": "the suburban house, porch, hallway, and street",
+    "words": ["house", "home", "hall", "floorboards", "street", "porch", "road"],
+    "file": "src/DevilsDoor.tsx",
+    "component": "SuburbanFront",
+    "detail": "layered clapboard house facade with steps, railing, porch lantern, yard fence, autumn trees, oak floorboards inside, asphalt street, and distant silhouettes"
+  },
+  {
+    "name": "cross and well (non-object words in script)",
+    "words": ["cross", "well"],
+    "skip": "verb ('cross the street') and comment phrasing, not physical props"
+  }
+]

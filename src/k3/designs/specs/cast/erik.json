@@ -1,0 +1,35 @@
+{
+ "id": "erik",
+ "name": "Erik Kennedy",
+ "palette": {
+  "outline": "#231a17",
+  "undershirt": "#f0eeec",
+  "drawstring": "#f2efec",
+  "skin": "#d2a179",
+  "skinShadow": "#be916d",
+  "blush": "#d88e6e",
+  "hair": "#4e3522",
+  "eyeIris": "#3d2a18"
+ },
+ "head": {
+  "hair": {
+   "style": "scallop",
+   "color": "#4e3522"
+  },
+  "browColor": "#462f1e"
+ },
+ "top": {
+  "type": "tee",
+  "color": "#6d6450"
+ },
+ "bottom": {
+  "type": "slacks",
+  "color": "#4a4336",
+  "backPockets": false
+ },
+ "shoes": {
+  "type": "sneaker",
+  "color": "#2a2018"
+ },
+ "acc": {}
+}

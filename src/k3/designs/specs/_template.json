@@ -1,0 +1,39 @@
+{
+ "_how": "TEMPLATE for a NEW character. Copy this file to specs/cast/<id>.json, change only the values, add the import + key in registry.ts, and add a CAST3 entry with design: '<id>'. Every value below is one of the listed choices. See references/character-template.md.",
+ "id": "newcharacter",
+ "name": "New Character",
+ "palette": {
+  "outline": "#231a17",
+  "undershirt": "#f0eeec",
+  "drawstring": "#f2efec",
+  "skin": "#df9e71",
+  "skinShadow": "#b6774d",
+  "blush": "#d46c60",
+  "hair": "#3b221b",
+  "eyeIris": "#562818"
+ },
+ "head": {
+  "_hairStyles": "scallop (boy's messy fringe, Leo) | neat (short side part, Reyes) | curly (Marcus) | bob (Ms. Hale) | ponytail (Lily) | long (to the shoulders) | bun (drawn back, knot behind) | buzz (close crop) | bald",
+  "hair": { "style": "scallop", "color": "#3b221b" },
+  "_optional": "mustache: true | lashes: 0.6-1 (women, girls) | browColor | noseColor | ears: false (hair covers them) | helmet: {color, shieldColor, shieldTop, shieldNumber} (firefighter)",
+  "browColor": "#2e1a14"
+ },
+ "top": {
+  "_types": "hoodie | sweater | tee | uniform (+ nameTag, badge, backText) | turnout (firefighter coat)",
+  "type": "hoodie",
+  "color": "#dc312f"
+ },
+ "bottom": {
+  "_types": "jeans (+ cuff colour) | slacks (+ belt, ankleSkin, backPockets: false) | turnout (+ cargo, kneePads)",
+  "type": "jeans",
+  "color": "#535d63",
+  "cuff": "#535d63"
+ },
+ "shoes": {
+  "_types": "sneaker | converse | flat | boot | fireboot ; a 'color' overrides the upper",
+  "type": "sneaker"
+ },
+ "acc": {
+  "_choices": "backpack: {color, strap, w, h, y} | lanyard: {color} | clipboard: true | scba: {tank, strap} - leave {} for none"
+ }
+}

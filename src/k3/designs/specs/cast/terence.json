@@ -1,0 +1,35 @@
+{
+ "id": "terence",
+ "name": "Terence",
+ "palette": {
+  "outline": "#231a17",
+  "undershirt": "#f0eeec",
+  "drawstring": "#f2efec",
+  "skin": "#c99a73",
+  "skinShadow": "#b68b68",
+  "blush": "#d4896a",
+  "hair": "#3a2a1e",
+  "eyeIris": "#3a2a1c"
+ },
+ "head": {
+  "hair": {
+   "style": "neat",
+   "color": "#3a2a1e"
+  },
+  "browColor": "#34251a"
+ },
+ "top": {
+  "type": "tee",
+  "color": "#62584a"
+ },
+ "bottom": {
+  "type": "slacks",
+  "color": "#413a30",
+  "backPockets": false
+ },
+ "shoes": {
+  "type": "boot",
+  "color": "#241c18"
+ },
+ "acc": {}
+}
