@@ -115,12 +115,12 @@ export const mirrorcheck: Set3 = ({ t, tag }) => {
     </>
   );
 };
-mirrorcheck.cam = (v) => cam(v, [-1.95, 1.48, -0.65], [-0.95, 1.38, -1.55], { fov: 40, box: ROOM_BOX, minD: 1.25 }, 0.65);
+mirrorcheck.cam = (v) => cam(v, [-1.85, 1.48, -0.45], [-0.95, 1.35, -1.6], { fov: 42, box: ROOM_BOX, minD: 1.45 }, 0.72);
 
 // ---- 3: Pulled over by campus police
 export const roadstop: Set3 = ({ t, v }) => (
   <>
-    <Night t={t} density={0.014} amb={0.95} ambC="#ffd2b8" moonI={1.0} rim={0.45} fill={0.4} stars={false} fog={KIT.fog} />
+    <Night t={t} density={0.005} amb={1.3} ambC="#ffd2b8" hemi={1.4} moonI={1.1} rim={0.5} fill={0.5} stars={true} fog={KIT.fog} />
     <Ground flat={20} c="#2b2d34" />
     <RoadCars t={t} cop />
     <Person s={HERO_BLOOD} at={[1.25, 0, 1.1]} rot={Math.PI / 2} t={t} pose={v?.pose || 'idle'} expr={v?.expr || 'calm'} seed={3} />
@@ -134,7 +134,7 @@ export const carlights: Set3 = ({ t, tag }) => {
   tag({ at: [-0.35, 1.65, -4.4], text: 'CAMPUS POLICE', big: true });
   return (
     <>
-      <Night t={t} density={0.014} amb={0.95} ambC="#ffd2b8" moonI={1.0} rim={0.45} fill={0.4} stars={false} fog={KIT.fog} />
+      <Night t={t} density={0.005} amb={1.3} ambC="#ffd2b8" hemi={1.4} moonI={1.1} rim={0.5} fill={0.5} stars={true} fog={KIT.fog} />
       <RoadCars t={t} cop />
       <Person s={COP} at={[2.0, 0, -2.5]} rot={0.15} t={t} pose="walk" travel={false} expr="determined" seed={11} />
     </>
@@ -179,7 +179,7 @@ export const doorgrip: Set3 = ({ t }) => (
     <Person s={HERO_BLOOD} at={[-0.35, 0, 2.85]} rot={0.35} t={t} pose="reach" expr="scream" seed={3} />
   </>
 );
-doorgrip.cam = (v) => cam(v, [1.15, 1.32, 2.1], [0.15, 1.05, 3.45], { fov: 44, box: HALL_BOX, angle: 'dutch', minD: 1.1 }, 0.55);
+doorgrip.cam = (v) => cam(v, [1.15, 1.32, 2.05], [-0.05, 1.12, 3.25], { fov: 44, box: HALL_BOX, angle: 'dutch', minD: 1.45 }, 0.75);
 
 export const dooropen: Set3 = ({ t, len, v }) => {
   const open = 0.05 + 0.78 * ss(t / Math.max(1, len));

@@ -58,7 +58,7 @@ export const rporchdoor: Set3 = ({ t, v, len }) => {
     </>
   );
 };
-rporchdoor.camR = (v) => camR(v, [1.3, 1.28, 3.9], [0, 1.18, 0.75], { fov: 54, box: [-5.8, 5.8, 0.85, 2.1, -1.2, 9.8], minD: 1.4 });
+rporchdoor.camR = (v) => camR(v, [1.5, 1.35, 4.1], [0, 1.18, 0.75], { fov: 56, box: [-5.8, 5.8, 0.85, 2.1, -1.2, 9.8], minD: 1.6 });
 
 export const rzombiedrag: Set3 = ({ t, v }) => (
   <>
@@ -75,7 +75,7 @@ export const rstudio: Set3 = ({ t, v }) => (
     <Person s={TEACHER} at={[0.35, 0, -0.5]} rot={-0.2} t={t} pose="idle" expr="calm" seed={9} />
   </>
 );
-rstudio.camR = (v) => camR(v, [1.15, 1.45, 2.75], [-0.35, 1.18, -1.25], { fov: 56, box: ROOM_BOX, minD: 1.2 });
+rstudio.camR = (v) => camR(v, [1.25, 1.48, 2.75], [-0.35, 1.18, -1.35], { fov: 56, box: ROOM_BOX, minD: 1.4 }, 0.78);
 
 export const rbloodkit: Set3 = ({ t, tag }) => {
   tag({ at: [-0.65, 1.05, -2.05], text: 'STAGE BLOOD', big: true });
@@ -87,18 +87,18 @@ export const rbloodkit: Set3 = ({ t, tag }) => {
     </>
   );
 };
-rbloodkit.camR = (v) => camR(v, [0.35, 1.38, -0.75], [-0.75, 1.08, -1.95], { fov: 52, box: ROOM_BOX, minD: 1.2 }, 0.62);
+rbloodkit.camR = (v) => camR(v, [0.45, 1.38, -0.55], [-0.75, 1.15, -1.95], { fov: 52, box: ROOM_BOX, minD: 1.4 }, 0.75);
 
 export const rroadstop: Set3 = ({ t, v }) => (
   <>
-    <Night t={t} density={0.014} amb={0.95} ambC="#ffd2b8" moonI={1.0} rim={0.45} fill={0.4} stars={false} fog={KIT.fog} />
+    <Night t={t} density={0.005} amb={1.35} ambC="#ffd2b8" hemi={1.45} moonI={1.15} rim={0.55} fill={0.55} stars={true} fog={KIT.fog} />
     <Ground flat={20} c="#2b2d34" />
     <RoadCars t={t} cop />
-    <Person s={HERO_BLOOD} at={[1.25, 0, 1.1]} rot={Math.PI / 2} t={t} pose={v?.pose || 'idle'} expr={v?.expr || 'calm'} seed={3} />
-    <Person s={COP} at={[2.0, 0, 1.1]} rot={-Math.PI / 2} t={t} pose="point" expr="shock" seed={11} />
+    <Person s={HERO_BLOOD} at={[1.45, 0, 1.45]} rot={Math.PI - 0.25} t={t} pose={v?.pose || 'idle'} expr={v?.expr || 'calm'} seed={3} />
+    <Person s={COP} at={[1.45, 0, 0.25]} rot={0.25} t={t} pose="point" expr="shock" seed={11} />
   </>
 );
-rroadstop.camR = (v) => camR(v, [4.0, 1.55, 4.1], [0.95, 1.12, 0.1], { fov: 58, box: ROAD_BOX, minD: 1.5 }, 0.72);
+rroadstop.camR = (v) => camR(v, [4.1, 1.52, 2.0], [0.35, 1.15, -0.2], { fov: 58, box: ROAD_BOX, angle: 'dutch', minD: 2.0 }, 0.88);
 
 export const rhalldad: Set3 = ({ t, v, tag }) => {
   tag({ at: [-1.5, 2.15, -1.5], text: '2:45 PM', big: true });
@@ -126,7 +126,7 @@ export const rdoorgrip: Set3 = ({ t }) => (
     <Person s={HERO_BLOOD} at={[-0.35, 0, 2.85]} rot={0.35} t={t} pose="reach" expr="scream" seed={3} />
   </>
 );
-rdoorgrip.camR = (v) => camR(v, [1.15, 1.32, 2.1], [0.15, 1.05, 3.45], { fov: 52, box: HALL_BOX, angle: 'dutch', minD: 1.1 }, 0.55);
+rdoorgrip.camR = (v) => camR(v, [1.15, 1.32, 2.05], [-0.05, 1.12, 3.25], { fov: 54, box: HALL_BOX, angle: 'dutch', minD: 1.45 }, 0.75);
 
 export const rboltaway: Set3 = ({ t }) => (
   <>

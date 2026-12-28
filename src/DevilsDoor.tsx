@@ -259,16 +259,79 @@ const carTex = (c: string) =>
     x.fillRect(0, 0, w, h);
     const q = rng(99);
     for (let y = 0; y < h; y += 32) {
-      x.fillStyle = 'rgba(255,255,255,0.08)';
+      x.fillStyle = 'rgba(255,255,255,0.12)';
       x.fillRect(0, y, w, 4);
-      x.fillStyle = 'rgba(0,0,0,0.22)';
+      x.fillStyle = 'rgba(0,0,0,0.28)';
       x.fillRect(0, y + 28, w, 4);
     }
-    for (let i = 0; i < 400; i++) {
-      x.fillStyle = q() > 0.5 ? 'rgba(255,255,255,0.07)' : 'rgba(0,0,0,0.12)';
-      x.fillRect(q() * w, q() * h, 8 + q() * 12, 2);
+    for (let i = 0; i < 450; i++) {
+      x.fillStyle = q() > 0.5 ? 'rgba(255,255,255,0.1)' : 'rgba(0,0,0,0.16)';
+      x.fillRect(q() * w, q() * h, 8 + q() * 14, 2);
     }
   }, 2, 2);
+
+let MIRROR_TEX: THREE.Texture | null = null;
+const mirrorTex = () =>
+  (MIRROR_TEX ??= canvasTex(256, 256, (x, w, h) => {
+    const g = x.createLinearGradient(0, 0, w, h);
+    g.addColorStop(0, '#50606e');
+    g.addColorStop(0.45, '#8fa2b2');
+    g.addColorStop(0.52, '#c8d6e0');
+    g.addColorStop(0.6, '#647684');
+    g.addColorStop(1, '#3a4652');
+    x.fillStyle = g;
+    x.fillRect(0, 0, w, h);
+    // diagonal reflection streaks & taped rehearsal notes at corners
+    x.strokeStyle = 'rgba(255,255,255,0.28)';
+    x.lineWidth = 4;
+    for (let k = -h; k < w + h; k += 28) {
+      x.beginPath();
+      x.moveTo(k, 0);
+      x.lineTo(k - h * 0.6, h);
+      x.stroke();
+    }
+    x.fillStyle = '#efe4cf';
+    x.fillRect(14, 18, 42, 54);
+    x.fillRect(w - 58, 22, 44, 36);
+    x.fillStyle = '#2d2420';
+    for (let r = 26; r < 66; r += 8) x.fillRect(19, r, 30, 3);
+    x.fillStyle = '#c81e24';
+    x.fillRect(28, 12, 16, 10);
+    x.fillRect(w - 42, 16, 14, 9);
+  }));
+
+let DESK_TEX: THREE.Texture | null = null;
+const deskTex = () =>
+  (DESK_TEX ??= canvasTex(256, 256, (x, w, h) => {
+    x.fillStyle = '#564136';
+    x.fillRect(0, 0, w, h);
+    const q = rng(107);
+    for (let y = 0; y < h; y += 14) {
+      x.fillStyle = q() > 0.5 ? '#4c382e' : '#634c3f';
+      x.fillRect(0, y, w, 12);
+      x.fillStyle = '#2e2019';
+      x.fillRect(0, y + 12, w, 2);
+    }
+    for (let i = 0; i < 600; i++) {
+      x.fillStyle = `rgba(30,20,15,${0.12 + q() * 0.15})`;
+      x.fillRect(q() * w, q() * h, 10 + q() * 18, 2);
+    }
+  }, 2, 2));
+
+let BRICK_CAMPUS_TEX: THREE.Texture | null = null;
+const brickCampusTex = () =>
+  (BRICK_CAMPUS_TEX ??= canvasTex(256, 256, (x, w, h) => {
+    x.fillStyle = '#36302c';
+    x.fillRect(0, 0, w, h);
+    const q = rng(113);
+    for (let r = 0; r * 16 < h; r++) {
+      const off = (r % 2) * 16;
+      for (let c = -16; c < w; c += 32) {
+        x.fillStyle = q() > 0.5 ? '#754d42' : '#85594c';
+        x.fillRect(c + off + 2, r * 16 + 2, 28, 12);
+      }
+    }
+  }, 4, 2));
 
 const TwilightDome: React.FC = () => (
   <mesh position={[0, 10, 0]} userData={{ noCam: true }}>
@@ -296,7 +359,7 @@ export const FrontDoor: React.FC<{ at?: V3; rot?: number; open?: number; lit?: n
       <mesh position={[0.48, 1.08, 0]} geometry={RBOX(0.96, 2.16, 0.06, 0.01)}><meshStandardMaterial map={doorTex()} roughness={0.85} /></mesh>
       {[-0.22, 0.22].map((px, i) =>
         [0.52, 1.48].map((py, j) => (
-          <mesh key={`${i}-${j}`} position={[0.48 + px, py, 0.036]} material={M('#4a1c18')} geometry={RBOX(0.28, 0.62, 0.02, 0.008)} />
+          <mesh key={`${i}-${j}`} position={[0.48 + px, py, 0.036]} geometry={RBOX(0.28, 0.62, 0.02, 0.008)}><meshStandardMaterial map={doorTex()} color="#b88880" roughness={0.88} /></mesh>
         )),
       )}
       <mesh position={[0.48, 1.62, 0.042]} material={M('#c8a24a', { m: 0.7, r: 0.3 })}><sphereGeometry args={[0.02, 8, 6]} /></mesh>
@@ -375,6 +438,7 @@ export const MakeupStation: React.FC<{ at?: V3; rot?: number; t: number; blood?:
 }) => (
   <group position={at} rotation={[0, rot, 0]}>
     <Table at={[0, 0, 0]} w={1.45} d={0.65} h={0.78} c="#4a3930" />
+    <mesh position={[0, 0.816, 0]} rotation={[-Math.PI / 2, 0, 0]}><planeGeometry args={[1.42, 0.62]} /><meshStandardMaterial map={deskTex()} roughness={0.92} /></mesh>
     {/* low backless dressing stool so foreground makeup shots stay open */}
     <group position={[0, 0, 0.68]}>
       <mesh position={[0, 0.46, 0]} material={M('#2e2522')} geometry={RCYL(0.2, 0.2, 0.07, 14)} />
@@ -382,12 +446,9 @@ export const MakeupStation: React.FC<{ at?: V3; rot?: number; t: number; blood?:
         <mesh key={i} position={[lx, 0.22, lz]} material={M('#3e3836')} geometry={RCYL(0.02, 0.024, 0.44, 8)} />
       ))}
     </group>
-    {/* vanity mirror frame & glowing bulbs */}
+    {/* vanity mirror frame & textured mirror glass */}
     <mesh position={[0, 1.38, -0.26]} material={M('#2e2522')} geometry={RBOX(1.16, 0.96, 0.06, 0.02)} />
-    {/* mirror reflection hint */}
-    <mesh position={[0, 1.38, -0.22]} material={M('#6c7e8c', { m: 0.7, r: 0.2 })}><planeGeometry args={[0.96, 0.76]} /></mesh>
-    <mesh position={[0, 1.36, -0.215]} material={M('#b89a86', { op: 0.28 })}><circleGeometry args={[0.18, 16]} /></mesh>
-    <mesh position={[0, 1.12, -0.215]} material={M('#6e1a20', { op: 0.35 })}><boxGeometry args={[0.32, 0.28, 0.004]} /></mesh>
+    <mesh position={[0, 1.38, -0.22]}><planeGeometry args={[0.96, 0.76]} /><meshStandardMaterial map={mirrorTex()} roughness={0.35} metalness={0.35} /></mesh>
     {[-0.42, -0.14, 0.14, 0.42].map((bx, i) => (
       <mesh key={i} position={[bx, 1.81, -0.21]} material={G('#ffd9a0', 0.95 + 0.05 * Math.sin(t * 2 + i))}>
         <sphereGeometry args={[0.032, 8, 6]} />
@@ -401,10 +462,10 @@ export const MakeupStation: React.FC<{ at?: V3; rot?: number; t: number; blood?:
       )),
     )}
     <pointLight position={[0, 1.45, 0.2]} intensity={2.4} distance={5} decay={1.6} color={KIT.warm} />
-    <group position={[0.25, 0.81, 0.05]}>
+    <group position={[0.25, 0.818, 0.05]}>
       <mesh rotation={[-Math.PI / 2, 0, 0.1]}><planeGeometry args={[0.88, 0.52]} /><meshStandardMaterial map={dropclothTex()} roughness={0.95} /></mesh>
     </group>
-    <Clutter t={t} area={[-0.62, 0.6, -0.22, 0.22]} y={0.82} n={8} seed={31} s={0.75} kinds={['jar', 'bottle', 'paper', 'cup', 'cloth']} />
+    <Clutter t={t} area={[-0.62, 0.6, -0.22, 0.22]} y={0.82} n={6} seed={31} s={0.7} kinds={['jar', 'bottle', 'cup', 'candle']} />
     {blood && <StageBloodProps at={[0.25, 0.82, 0.05]} t={t} spread={0.9} />}
   </group>
 );
@@ -448,6 +509,13 @@ export const RoadCars: React.FC<{ at?: V3; t: number; cop?: boolean }> = ({ at =
         <planeGeometry args={[28, 7.5]} />
         <meshStandardMaterial map={asphaltTex()} roughness={0.94} />
       </mesh>
+      {/* crisp white campus road shoulder stripes & crosswalk bars */}
+      {[-3.4, 2.9].map((sx, i) => (
+        <mesh key={i} position={[sx, 0.022, -1]} rotation={[-Math.PI / 2, 0, 0]} material={M('#d6d2c8')}><planeGeometry args={[0.14, 26]} /></mesh>
+      ))}
+      {[-2.2, -1.2, -0.2, 0.8, 1.8].map((cx, i) => (
+        <mesh key={i} position={[cx, 0.024, 3.6]} rotation={[-Math.PI / 2, 0, 0]} material={M('#dcd6ca')}><planeGeometry args={[0.55, 1.4]} /></mesh>
+      ))}
       <mesh position={[-6.5, 0.01, -1]} rotation={[-Math.PI / 2, 0, 0]}>
         <planeGeometry args={[12, 28]} />
         <meshStandardMaterial map={grassTex()} roughness={0.95} />
@@ -456,10 +524,17 @@ export const RoadCars: React.FC<{ at?: V3; t: number; cop?: boolean }> = ({ at =
         <planeGeometry args={[2.2, 28]} />
         <meshStandardMaterial map={concreteTex()} roughness={0.95} />
       </mesh>
-      <Fence from={[-4.2, 0, -14]} to={[-4.2, 0, 12]} n={18} h={0.95} c="#5a4d42" />
-      <Forest t={t} n={24} area={[-18, -4.8, -16, 10]} s={[1.1, 2.0]} seed={18} />
-      <Forest t={t} n={20} area={[5.2, 18, -16, 10]} s={[1.1, 2.0]} seed={29} />
-      <Grass t={t} n={60} area={[-6, -4.0, -8, 8]} c="#566840" />
+      {/* campus brick low wall & illuminated academic hall facade behind road */}
+      <mesh position={[-4.5, 0.75, -1]} geometry={RBOX(0.35, 1.5, 22, 0.02)}><meshStandardMaterial map={brickCampusTex()} roughness={0.92} /></mesh>
+      <group position={[-8.8, 0, -2.5]}>
+        <mesh position={[0, 2.4, 0]} geometry={RBOX(4.8, 4.8, 12, 0.04)}><meshStandardMaterial map={brickCampusTex()} roughness={0.92} /></mesh>
+        {[-3.2, 0.2, 3.6].map((wz, k) => (
+          <HouseWindow key={k} at={[2.45, 2.2, wz]} rot={Math.PI / 2} w={1.2} h={1.5} lit={0.9} t={t} />
+        ))}
+      </group>
+      <Forest t={t} n={18} area={[-20, -11.5, -16, 10]} s={[1.1, 2.0]} seed={18} />
+      <Forest t={t} n={18} area={[5.6, 18, -16, 10]} s={[1.1, 2.0]} seed={29} />
+      <Grass t={t} n={60} area={[-4.2, -3.5, -8, 8]} c="#5e7244" />
       <Clutter t={t} area={[-3.8, -2.2, -5, 4]} y={0.02} n={8} seed={61} kinds={['box', 'paper', 'plant']} />
       <CarBody p={[0, 0, 1.2]} bodyC="#536372" tex={sedTex} />
       {cop && <CarBody p={[-0.35, 0, -4.4]} bodyC="#222a38" tex={copTex} isCop />}
