@@ -1,41 +1,41 @@
 {
- "duration": 120.58433333333333,
+ "duration": 416.824375,
  "units": [
   {
    "i": 0,
    "beat": 0,
    "chapter": "Intro",
-   "text": "At two forty-five in the afternoon, the front door creaked open.",
+   "text": "Every night at my grandma's old house, heavy footsteps walked slowly across the upstairs floorboards.",
    "who": "nar",
    "start": 0.0,
-   "end": 3.479
+   "end": 5.112
   },
   {
    "i": 1,
    "beat": 1,
    "chapter": null,
-   "text": "A figure soaked in blood dragged slowly across the floorboards.",
+   "text": "Thump, thump, thump, pacing from one end of the narrow room to the other.",
    "who": "nar",
-   "start": 3.839,
-   "end": 6.988
+   "start": 5.492,
+   "end": 9.899
   },
   {
    "i": 2,
    "beat": 2,
    "chapter": null,
-   "text": "Two strangers on the porch froze, their faces turning pale.",
+   "text": "Yet the terrifying part was not the sound coming down the wooden stairs.",
    "who": "nar",
-   "start": 7.348,
-   "end": 10.81
+   "start": 10.279,
+   "end": 13.918
   },
   {
    "i": 3,
    "beat": 3,
    "chapter": null,
-   "text": "How did a zombie end up answering a quiet suburban door?",
+   "text": "It was knowing that nobody had slept upstairs in years.",
    "who": "nar",
-   "start": 11.17,
-   "end": 14.253
+   "start": 14.298,
+   "end": 17.127
   },
   {
    "i": 4,
@@ -43,233 +43,782 @@
    "chapter": null,
    "text": "Let us go back to the beginning.",
    "who": "nar",
-   "start": 14.613,
-   "end": 16.144
+   "start": 17.507,
+   "end": 19.038
   },
   {
    "i": 5,
    "beat": 5,
-   "chapter": "Theatre Class",
-   "text": "Back in twenty eleven, I was majoring in theatre arts at my local college.",
+   "chapter": "The Mysterious House",
+   "text": "Imagine staying at your grandma's house, where everything seems completely normal during the day.",
    "who": "nar",
-   "start": 16.564,
-   "end": 20.564
+   "start": 19.518,
+   "end": 24.318
   },
   {
    "i": 6,
    "beat": 6,
    "chapter": null,
-   "text": "My only Friday class was theatrical makeup, and every week I drove home still wearing whatever we had practiced.",
+   "text": "It was a quiet, creaky two-story farmhouse surrounded by tall autumn trees and deep shadows.",
    "who": "nar",
-   "start": 20.924,
-   "end": 26.934
+   "start": 24.698,
+   "end": 29.782
   },
   {
    "i": 7,
    "beat": 7,
    "chapter": null,
-   "text": "That Friday was the week before Halloween.",
+   "text": "Inside, the air smelled like old cedarwood, dusty wool blankets, and polished oak.",
    "who": "nar",
-   "start": 27.294,
-   "end": 29.693
+   "start": 30.162,
+   "end": 35.015
   },
   {
    "i": 8,
    "beat": 8,
    "chapter": null,
-   "text": "Our teacher set bottles of red stage blood across every table.",
+   "text": "At fourteen years old, I figured a weekend stay with my grandparents would be boring at worst.",
    "who": "nar",
-   "start": 30.053,
-   "end": 33.508
+   "start": 35.395,
+   "end": 40.154
   },
   {
    "i": 9,
    "beat": 9,
    "chapter": null,
-   "text": "\"Today, we practice bloodies. Keep it realistic, and keep it clean.\"",
-   "who": "teacher",
-   "start": 33.868,
-   "end": 38.856
+   "text": "I had no idea this story, inspired by a chilling family horror-comedy tale, would ruin my sleep forever.",
+   "who": "nar",
+   "start": 40.534,
+   "end": 46.592
   },
   {
    "i": 10,
    "beat": 10,
-   "chapter": "Too Much Blood",
-   "text": "While everyone else painted small bruises and scrapes, I went wild with the Fleet Street bottle.",
+   "chapter": null,
+   "text": "When the sun went down, the house stopped feeling cozy and started feeling crowded.",
    "who": "nar",
-   "start": 39.276,
-   "end": 44.161
+   "start": 46.972,
+   "end": 51.12
   },
   {
    "i": 11,
    "beat": 11,
    "chapter": null,
-   "text": "By the time I checked the mirror, I looked like I had crawled out of a wreck.",
+   "text": "Every hallway stretched twice as long in the dim yellow light of the wall lamps.",
    "who": "nar",
-   "start": 44.521,
-   "end": 48.028
+   "start": 51.5,
+   "end": 55.274
   },
   {
    "i": 12,
    "beat": 12,
-   "chapter": "Pulled Over",
-   "text": "On the drive home, flashing lights lit up my rear window.",
+   "chapter": null,
+   "text": "And my little guest bedroom sat directly underneath the locked upstairs floor.",
    "who": "nar",
-   "start": 48.448,
-   "end": 51.649
+   "start": 55.654,
+   "end": 59.459
   },
   {
    "i": 13,
    "beat": 13,
    "chapter": null,
-   "text": "A campus officer tapped on my car window.",
+   "text": "At night, when the wind rattled the shutters outside, the ceiling planks above my bed groaned softly.",
    "who": "nar",
-   "start": 52.009,
-   "end": 54.243
+   "start": 59.839,
+   "end": 65.19
   },
   {
    "i": 14,
    "beat": 14,
    "chapter": null,
-   "text": "\"Step slow, son. Are you hurt, or is that Halloween makeup?\"",
-   "who": "cop",
-   "start": 54.603,
-   "end": 58.949
+   "text": "But the worst thing about that house was not the wind at all.",
+   "who": "nar",
+   "start": 65.57,
+   "end": 68.208
   },
   {
    "i": 15,
    "beat": 15,
-   "chapter": "Wait For The Kids",
-   "text": "I made it home covered in fake blood and loving every second.",
+   "chapter": "The Creepy Bedroom",
+   "text": "Earlier that evening, I had walked up the stairs to peek inside the upstairs bedroom.",
    "who": "nar",
-   "start": 59.369,
-   "end": 62.655
+   "start": 68.688,
+   "end": 72.974
   },
   {
    "i": 16,
    "beat": 16,
    "chapter": null,
-   "text": "Dad took one look at me in the hall.",
+   "text": "It was a long, narrow room with dark wooden floorboards that creaked under a single step.",
    "who": "nar",
-   "start": 63.015,
-   "end": 64.76
+   "start": 73.354,
+   "end": 77.794
   },
   {
    "i": 17,
    "beat": 17,
    "chapter": null,
-   "text": "\"Leave it on until two forty-five. Wait until your niece and nephews see you.\"",
-   "who": "father",
-   "start": 65.12,
-   "end": 70.235
+   "text": "Two tall oak closets stood facing each other along the walls like silent guards.",
+   "who": "nar",
+   "start": 78.174,
+   "end": 82.346
   },
   {
    "i": 18,
    "beat": 18,
    "chapter": null,
-   "text": "They knew about my Friday class, so I figured a harmless zombie prank would make them laugh.",
+   "text": "An antique iron bed sat right in the middle, covered in a faded patchwork quilt.",
    "who": "nar",
-   "start": 70.595,
-   "end": 75.178
+   "start": 82.726,
+   "end": 87.218
   },
   {
    "i": 19,
    "beat": 19,
    "chapter": null,
-   "text": "When the clock hit two forty-five, three sharp knocks echoed through the house.",
+   "text": "At the far end of the room, a tall mullioned window let in pale blue moonlight.",
    "who": "nar",
-   "start": 75.538,
-   "end": 79.511
+   "start": 87.598,
+   "end": 91.714
   },
   {
    "i": 20,
    "beat": 20,
-   "chapter": "The Knock",
-   "text": "I did not check the window first.",
+   "chapter": null,
+   "text": "Over dinner, my grandparents told me the strangest rumor about that very room.",
    "who": "nar",
-   "start": 79.931,
-   "end": 81.685
+   "start": 92.094,
+   "end": 96.45
   },
   {
    "i": 21,
    "beat": 21,
    "chapter": null,
-   "text": "I slumped into character, reached for the cold brass handle, and pulled the door open slowly.",
+   "text": "They said the previous owner's sons used to swear they saw a giant gorilla at night.",
    "who": "nar",
-   "start": 82.045,
-   "end": 86.936
+   "start": 96.83,
+   "end": 100.851
   },
   {
    "i": 22,
    "beat": 22,
    "chapter": null,
-   "text": "\"Brains.\"",
-   "who": "man",
-   "start": 87.296,
-   "end": 87.836
+   "text": "According to them, the gorilla would open the wooden closet, stomp out into the middle of the floor, and dance around wildly before disappearing back inside.",
+   "who": "nar",
+   "start": 101.231,
+   "end": 109.197
   },
   {
    "i": 23,
    "beat": 23,
    "chapter": null,
-   "text": "Standing on the porch were two suited solicitors clutching pamphlet bags, staring straight at my crimson shirt.",
-   "who": "nar",
-   "start": 88.196,
-   "end": 94.064
+   "text": "\"Wait, a gorilla? I came here to visit my grandparents, not enter a haunted jungle!\"",
+   "who": "man",
+   "start": 109.577,
+   "end": 114.393
   },
   {
    "i": 24,
    "beat": 24,
    "chapter": null,
-   "text": "They went green, dropped their smiles, and sprinted straight back to their bikes.",
+   "text": "I pictured a goofy furry ape busting dance moves beside that dusty old bed and could not stop laughing.",
    "who": "nar",
-   "start": 94.424,
-   "end": 98.669
+   "start": 114.773,
+   "end": 119.952
   },
   {
    "i": 25,
    "beat": 25,
-   "chapter": "Home of the Devil",
-   "text": "Before I could even explain, they peeled around the corner just as my brother pulled in with the kids.",
+   "chapter": null,
+   "text": "Grandpa chuckled into his mug, though Grandma glanced nervously toward the ceiling.",
    "who": "nar",
-   "start": 99.089,
-   "end": 103.962
+   "start": 120.332,
+   "end": 124.82
   },
   {
    "i": 26,
    "beat": 26,
    "chapter": null,
-   "text": "To this day, Dad says they cross the street to avoid our porch.",
-   "who": "nar",
-   "start": 104.322,
-   "end": 107.699
+   "text": "\"Kids have wild imaginations, son. Nobody has used that bedroom since we moved in.\"",
+   "who": "teacher",
+   "start": 125.2,
+   "end": 130.841
   },
   {
    "i": 27,
    "beat": 27,
    "chapter": null,
-   "text": "\"Stay away from that house. That is the home of the devil.\"",
-   "who": "solicitor",
-   "start": 108.059,
-   "end": 110.804
+   "text": "Still, as my laughter faded, the hallway felt strangely cold.",
+   "who": "nar",
+   "start": 131.221,
+   "end": 135.04
   },
   {
    "i": 28,
    "beat": 28,
    "chapter": null,
-   "text": "This story was inspired by a true twenty eleven Halloween theatre makeup memory shared by a viewer.",
+   "text": "Upstairs in the dark, one of the closet doors stood ajar by barely half an inch.",
    "who": "nar",
-   "start": 111.164,
-   "end": 116.325
+   "start": 135.42,
+   "end": 139.848
   },
   {
    "i": 29,
    "beat": 29,
-   "chapter": null,
-   "text": "Would you have checked the window before opening that door?",
+   "chapter": "The First Footsteps",
+   "text": "Later that night, I turned off my bedside lamp and crawled under the heavy blanket.",
    "who": "nar",
-   "start": 116.685,
-   "end": 119.384
+   "start": 140.328,
+   "end": 144.499
+  },
+  {
+   "i": 30,
+   "beat": 30,
+   "chapter": null,
+   "text": "I lay awake in the downstairs bedroom, staring straight up at the wooden ceiling planks above me.",
+   "who": "nar",
+   "start": 144.879,
+   "end": 149.778
+  },
+  {
+   "i": 31,
+   "beat": 31,
+   "chapter": null,
+   "text": "The house was dead silent, except for the slow ticking of the hall clock.",
+   "who": "nar",
+   "start": 150.158,
+   "end": 153.944
+  },
+  {
+   "i": 32,
+   "beat": 32,
+   "chapter": null,
+   "text": "Then, right above my head, I heard something move.",
+   "who": "nar",
+   "start": 154.324,
+   "end": 157.457
+  },
+  {
+   "i": 33,
+   "beat": 33,
+   "chapter": null,
+   "text": "Thump, thump, thump.",
+   "who": "nar",
+   "start": 157.837,
+   "end": 159.878
+  },
+  {
+   "i": 34,
+   "beat": 34,
+   "chapter": null,
+   "text": "Slow, heavy footsteps were crossing the upstairs floorboards directly over my bed.",
+   "who": "nar",
+   "start": 160.258,
+   "end": 164.836
+  },
+  {
+   "i": 35,
+   "beat": 35,
+   "chapter": null,
+   "text": "They dragged steadily from the closet side, past the middle of the room, all the way to the window.",
+   "who": "nar",
+   "start": 165.216,
+   "end": 170.022
+  },
+  {
+   "i": 36,
+   "beat": 36,
+   "chapter": null,
+   "text": "I froze under my blanket, counting every creak as the steps turned around and walked back.",
+   "who": "nar",
+   "start": 170.402,
+   "end": 175.077
+  },
+  {
+   "i": 37,
+   "beat": 37,
+   "chapter": null,
+   "text": "My heart hammered against my ribs, so I threw off the sheet and hurried down the hall to wake my grandpa.",
+   "who": "nar",
+   "start": 175.457,
+   "end": 180.635
+  },
+  {
+   "i": 38,
+   "beat": 38,
+   "chapter": null,
+   "text": "\"Grandpa, wake up! There is someone walking around upstairs right above my room!\"",
+   "who": "man",
+   "start": 181.015,
+   "end": 185.137
+  },
+  {
+   "i": 39,
+   "beat": 39,
+   "chapter": null,
+   "text": "\"Go back to sleep, kiddo. It is just an old wooden house settling in the cold night air.\"",
+   "who": "teacher",
+   "start": 185.517,
+   "end": 190.877
+  },
+  {
+   "i": 40,
+   "beat": 40,
+   "chapter": "Something Comes Downstairs",
+   "text": "Feeling a little foolish, I walked slowly back to my bedroom and climbed into bed.",
+   "who": "nar",
+   "start": 191.357,
+   "end": 195.646
+  },
+  {
+   "i": 41,
+   "beat": 41,
+   "chapter": null,
+   "text": "I pulled the pillow tight around my ears and forced my eyes shut.",
+   "who": "nar",
+   "start": 196.026,
+   "end": 199.236
+  },
+  {
+   "i": 42,
+   "beat": 42,
+   "chapter": null,
+   "text": "For two whole minutes, there was nothing but quiet darkness.",
+   "who": "nar",
+   "start": 199.616,
+   "end": 202.761
+  },
+  {
+   "i": 43,
+   "beat": 43,
+   "chapter": null,
+   "text": "Then, suddenly, the heavy footsteps started up again.",
+   "who": "nar",
+   "start": 203.141,
+   "end": 206.527
+  },
+  {
+   "i": 44,
+   "beat": 44,
+   "chapter": null,
+   "text": "Only this time, they did not stay inside the upstairs bedroom.",
+   "who": "nar",
+   "start": 206.907,
+   "end": 210.359
+  },
+  {
+   "i": 45,
+   "beat": 45,
+   "chapter": null,
+   "text": "The floorboards outside the room groaned as something stepped onto the top of the empty wooden staircase.",
+   "who": "nar",
+   "start": 210.739,
+   "end": 215.448
+  },
+  {
+   "i": 46,
+   "beat": 46,
+   "chapter": null,
+   "text": "I sat bolt upright, staring through my cracked door toward the pitch-black stairs.",
+   "who": "nar",
+   "start": 215.828,
+   "end": 220.039
+  },
+  {
+   "i": 47,
+   "beat": 47,
+   "chapter": null,
+   "text": "One, two, three, four, five.",
+   "who": "nar",
+   "start": 220.419,
+   "end": 223.837
+  },
+  {
+   "i": 48,
+   "beat": 48,
+   "chapter": null,
+   "text": "Then came complete, suffocating silence on the middle landing.",
+   "who": "nar",
+   "start": 224.217,
+   "end": 227.703
+  },
+  {
+   "i": 49,
+   "beat": 49,
+   "chapter": null,
+   "text": "I held my breath, praying the old house had finally stopped creaking.",
+   "who": "nar",
+   "start": 228.083,
+   "end": 231.603
+  },
+  {
+   "i": 50,
+   "beat": 50,
+   "chapter": null,
+   "text": "Then the second flight of steps answered back.",
+   "who": "nar",
+   "start": 231.983,
+   "end": 234.274
+  },
+  {
+   "i": 51,
+   "beat": 51,
+   "chapter": null,
+   "text": "Six, seven, eight, nine, ten.",
+   "who": "nar",
+   "start": 234.654,
+   "end": 238.091
+  },
+  {
+   "i": 52,
+   "beat": 52,
+   "chapter": null,
+   "text": "Whatever had been walking upstairs was now standing on my floor.",
+   "who": "nar",
+   "start": 238.471,
+   "end": 241.707
+  },
+  {
+   "i": 53,
+   "beat": 53,
+   "chapter": "The Scratching",
+   "text": "I vanished under my blanket as fast as humanly possible, pulling it tightly over my head.",
+   "who": "nar",
+   "start": 242.187,
+   "end": 247.03
+  },
+  {
+   "i": 54,
+   "beat": 54,
+   "chapter": null,
+   "text": "Suddenly, a sharp sound sliced right through the quiet bedroom.",
+   "who": "nar",
+   "start": 247.41,
+   "end": 250.851
+  },
+  {
+   "i": 55,
+   "beat": 55,
+   "chapter": null,
+   "text": "Scritch, scratch, scritch.",
+   "who": "nar",
+   "start": 251.231,
+   "end": 253.497
+  },
+  {
+   "i": 56,
+   "beat": 56,
+   "chapter": null,
+   "text": "Through a narrow gap in the blanket, I saw where it was coming from.",
+   "who": "nar",
+   "start": 253.877,
+   "end": 257.234
+  },
+  {
+   "i": 57,
+   "beat": 57,
+   "chapter": null,
+   "text": "In the shadowed corner of my room stood Grandpa's tall wooden gun cabinet.",
+   "who": "nar",
+   "start": 257.614,
+   "end": 261.234
+  },
+  {
+   "i": 58,
+   "beat": 58,
+   "chapter": null,
+   "text": "Long, slow claws seemed to drag steadily down the front glass and varnished oak.",
+   "who": "nar",
+   "start": 261.614,
+   "end": 266.193
+  },
+  {
+   "i": 59,
+   "beat": 59,
+   "chapter": null,
+   "text": "The cabinet door rattled softly against its brass lock in the moonlight.",
+   "who": "nar",
+   "start": 266.573,
+   "end": 270.078
+  },
+  {
+   "i": 60,
+   "beat": 60,
+   "chapter": null,
+   "text": "I opened my mouth to scream for help, but pure terror locked my throat and nothing came out.",
+   "who": "nar",
+   "start": 270.458,
+   "end": 275.156
+  },
+  {
+   "i": 61,
+   "beat": 61,
+   "chapter": null,
+   "text": "The scratching grew faster and louder right beside my bed.",
+   "who": "nar",
+   "start": 275.536,
+   "end": 278.675
+  },
+  {
+   "i": 62,
+   "beat": 62,
+   "chapter": null,
+   "text": "Finally, I found my breath and screamed as loud as my lungs could manage!",
+   "who": "nar",
+   "start": 279.055,
+   "end": 283.178
+  },
+  {
+   "i": 63,
+   "beat": 63,
+   "chapter": null,
+   "text": "\"Grandpa! Help! Something is inside my room!\"",
+   "who": "man",
+   "start": 283.558,
+   "end": 286.533
+  },
+  {
+   "i": 64,
+   "beat": 64,
+   "chapter": null,
+   "text": "\"Hold on, I am coming! What on earth happened in here?\"",
+   "who": "teacher",
+   "start": 286.913,
+   "end": 290.651
+  },
+  {
+   "i": 65,
+   "beat": 65,
+   "chapter": "The Funny Escape",
+   "text": "Grandpa swept his flashlight into every dark corner, around the gun cabinet, and out into the empty hall.",
+   "who": "nar",
+   "start": 291.131,
+   "end": 296.966
+  },
+  {
+   "i": 66,
+   "beat": 66,
+   "chapter": null,
+   "text": "Naturally, there was nothing there, and the cabinet lock was still completely shut.",
+   "who": "nar",
+   "start": 297.346,
+   "end": 301.628
+  },
+  {
+   "i": 67,
+   "beat": 67,
+   "chapter": null,
+   "text": "Grandpa patted my shoulder and headed back to sleep, leaving me wide awake with zero trust in my ceiling.",
+   "who": "nar",
+   "start": 302.008,
+   "end": 307.574
+  },
+  {
+   "i": 68,
+   "beat": 68,
+   "chapter": null,
+   "text": "So I did what any totally normal, brave fourteen-year-old would do in that situation.",
+   "who": "nar",
+   "start": 307.954,
+   "end": 312.664
+  },
+  {
+   "i": 69,
+   "beat": 69,
+   "chapter": null,
+   "text": "I grabbed the extra bedsheet, draped it straight down the side of my mattress like a curtain, and crawled underneath my bed.",
+   "who": "nar",
+   "start": 313.044,
+   "end": 319.169
+  },
+  {
+   "i": 70,
+   "beat": 70,
+   "chapter": null,
+   "text": "I wrapped myself tightly inside a blanket burrito on the floorboards.",
+   "who": "nar",
+   "start": 319.549,
+   "end": 323.064
+  },
+  {
+   "i": 71,
+   "beat": 71,
+   "chapter": null,
+   "text": "Then I jammed my headphones over both ears, turned the volume up, and faced the wall with my back to the door.",
+   "who": "nar",
+   "start": 323.444,
+   "end": 328.891
+  },
+  {
+   "i": 72,
+   "beat": 72,
+   "chapter": null,
+   "text": "\"If a ghost comes in here now, I am officially unavailable!\"",
+   "who": "man",
+   "start": 329.271,
+   "end": 332.204
+  },
+  {
+   "i": 73,
+   "beat": 73,
+   "chapter": null,
+   "text": "Honestly, even if a dancing gorilla wandered through that doorway, I had zero interest in meeting it.",
+   "who": "nar",
+   "start": 332.584,
+   "end": 337.924
+  },
+  {
+   "i": 74,
+   "beat": 74,
+   "chapter": null,
+   "text": "Hidden behind my bedsheet fortress, I somehow fell fast asleep until sunrise.",
+   "who": "nar",
+   "start": 338.304,
+   "end": 342.884
+  },
+  {
+   "i": 75,
+   "beat": 75,
+   "chapter": "The Final Twist",
+   "text": "The next morning, warm sunlight poured into the living room as Grandma set down two mugs of tea.",
+   "who": "nar",
+   "start": 343.364,
+   "end": 348.511
+  },
+  {
+   "i": 76,
+   "beat": 76,
+   "chapter": null,
+   "text": "In bright daylight, my midnight panic underneath the bed felt almost embarrassing.",
+   "who": "nar",
+   "start": 348.891,
+   "end": 353.453
+  },
+  {
+   "i": 77,
+   "beat": 77,
+   "chapter": null,
+   "text": "Over breakfast, Grandpa chuckled and told Grandma all about my screaming and the scratching cabinet.",
+   "who": "nar",
+   "start": 353.833,
+   "end": 359.016
+  },
+  {
+   "i": 78,
+   "beat": 78,
+   "chapter": null,
+   "text": "Grandma laughed softly and shook her head, smiling across the coffee table.",
+   "who": "nar",
+   "start": 359.396,
+   "end": 363.406
+  },
+  {
+   "i": 79,
+   "beat": 79,
+   "chapter": null,
+   "text": "\"Oh, that is silly! Your cousin woke me up the last time she stayed here. She heard footsteps upstairs too.\"",
+   "who": "mother",
+   "start": 363.786,
+   "end": 371.854
+  },
+  {
+   "i": 80,
+   "beat": 80,
+   "chapter": null,
+   "text": "My smile vanished instantly, and my teacup froze halfway to my mouth.",
+   "who": "nar",
+   "start": 372.234,
+   "end": 376.294
+  },
+  {
+   "i": 81,
+   "beat": 81,
+   "chapter": null,
+   "text": "Wait a second, because nobody had ever mentioned that to me before.",
+   "who": "nar",
+   "start": 376.674,
+   "end": 380.246
+  },
+  {
+   "i": 82,
+   "beat": 82,
+   "chapter": null,
+   "text": "\"Wait... my cousin heard them too?\"",
+   "who": "man",
+   "start": 380.626,
+   "end": 382.339
+  },
+  {
+   "i": 83,
+   "beat": 83,
+   "chapter": "Who Was Walking?",
+   "text": "Nobody in the family ever talked about that upstairs bedroom again.",
+   "who": "nar",
+   "start": 382.819,
+   "end": 386.272
+  },
+  {
+   "i": 84,
+   "beat": 84,
+   "chapter": null,
+   "text": "Yet every time I picture my grandma's quiet house at night, I climb back up those creaking stairs in my mind.",
+   "who": "nar",
+   "start": 386.652,
+   "end": 392.305
+  },
+  {
+   "i": 85,
+   "beat": 85,
+   "chapter": null,
+   "text": "Down the long, narrow hallway, toward the moonlit bedroom with the iron bed and the two tall oak closets.",
+   "who": "nar",
+   "start": 392.685,
+   "end": 398.483
+  },
+  {
+   "i": 86,
+   "beat": 86,
+   "chapter": null,
+   "text": "Slowly, one wooden closet door begins to open in the dark.",
+   "who": "nar",
+   "start": 398.863,
+   "end": 402.492
+  },
+  {
+   "i": 87,
+   "beat": 87,
+   "chapter": null,
+   "text": "Inside the narrow gap, a tall, unblinking shadow waits quietly in the dust.",
+   "who": "nar",
+   "start": 402.872,
+   "end": 407.43
+  },
+  {
+   "i": 88,
+   "beat": 88,
+   "chapter": null,
+   "text": "There is still one thing I wonder every single night.",
+   "who": "nar",
+   "start": 407.81,
+   "end": 410.527
+  },
+  {
+   "i": 89,
+   "beat": 89,
+   "chapter": null,
+   "text": "If nobody was sleeping upstairs, who was walking?",
+   "who": "nar",
+   "start": 410.907,
+   "end": 413.786
+  },
+  {
+   "i": 90,
+   "beat": 90,
+   "chapter": null,
+   "text": "Would you sleep in this house?",
+   "who": "nar",
+   "start": 414.166,
+   "end": 415.624
   }
  ]
 }

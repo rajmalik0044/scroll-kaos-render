@@ -1,48 +1,47 @@
 # Reel / Short script (9:16): ONE voice (narrator only) for Instagram Voice translation.
-# One spoken unit per beat for clean sentence sync; full retelling targeting ~162-172 s (under 3:00).
+# Long video is ~7 minutes -> 2 Reel parts under 3:00 each (~155s + ~155s = ~310s total).
+# Part 1 ends on a cliffhanger right outside the bedroom door; Part 2 opens with a one-line recap and ends on QUESTION.
 
 BEATS = [
-    # 0-4: TEASER (~18 s)
-    ("Intro", "At two forty-five in the afternoon, the front door creaked open."),
-    (None, "A figure soaked in blood dragged one foot across the porch."),
-    (None, "Two strangers outside froze on the steps in broad daylight."),
-    (None, "How did a zombie end up answering a quiet suburban door?"),
+    # 0-4: TEASER (~17 s, fast <= 2.2 s cuts)
+    ("Intro", "Every night at my grandma's old house, heavy footsteps walked across the upstairs floorboards."),
+    (None, "Thump, thump, thump, slowly crossing the narrow room above my bed."),
+    (None, "Yet the scariest part was not hearing them climb down the stairs."),
+    (None, "It was knowing that nobody had slept upstairs in years."),
     (None, "Let us go back to the beginning."),
-    # 5-10: College & Friday Makeup Class
-    (None, "Back in twenty eleven, I was majoring in theatre arts at my local college."),
-    (None, "Theatrical makeup was the only class I had every Friday afternoon."),
-    (None, "Almost every week, I drove straight home wearing whatever creature or injury we had practiced so I could show my dad."),
-    (None, "That Friday landed right in the middle of Halloween week, and the whole studio smelled like greasepaint and latex."),
-    (None, "Our teacher placed bottles of bright red stage blood along every table and told us we were practicing gore makeup."),
-    # 10-12: Going Wild With Fleet Street Stage Blood
-    (None, "While the other students settled for a tiny scrape, a faded bruise, or a small cut on the arm, I went completely overboard."),
-    (None, "I poured dark Fleet Street stage blood across my collar, sleeves, hands, and face until nothing looked normal anymore."),
-    (None, "When I checked myself in the mirror under those bright studio lights, I looked like a monster that had crawled out of a wreck."),
-    # 13-16: Campus Police Stop
-    (None, "Halfway down the campus road, red and blue flashing lights lit up my rear window."),
-    (None, "A very concerned campus police officer pulled my car over to the curb and tapped cautiously on the window."),
-    (None, "Once he realized it was theatrical Halloween makeup and not an actual emergency, he shook his head and waved me on."),
-    # 18-23: Home With Dad Until 2:45
-    (None, "I walked into the house covered in fake blood from head to toe, honestly loving every second of the look."),
-    (None, "My dad took one look at me standing in the hall and started laughing."),
-    (None, "He told me to leave the stage blood on until two forty-five so my niece and nephews could see it right after school."),
-    (None, "Since the kids already knew about my Friday theatre class, I knew the costume would not scare them at all."),
-    (None, "Instead, I planned to shuffle out like a zombie and make them burst out laughing."),
-    # 23-28: The 2:45 Knock & Wrong Guests
-    (None, "Right around two forty-five on the hall clock, three firm knocks echoed against the front door."),
-    (None, "I never bothered to glance through the front window to check who was standing on the porch."),
-    (None, "I slumped my shoulders, dragged one foot slowly across the floorboards, gripped the brass handle, and pulled the door open while groaning for brains."),
-    (None, "Standing on the porch were two suited solicitors holding pamphlet bags, staring straight into my crimson face."),
-    # 28-32: Bolting To Bikes & Home of the Devil
-    (None, "Both visitors went completely pale, dropped their polite smiles, and bolted straight down the steps toward their bikes."),
-    (None, "I stood frozen in the doorway still processing what had happened as they peeled furiously around the street corner."),
-    (None, "A second later, my brother pulled up to the curb with my niece and nephews right on schedule."),
-    (None, "To this day, my dad says those two visitors cross to the other side of the street whenever they pass our house."),
-    (None, "He even overheard one of them warn the other to stay away from the home of the devil."),
-    # 33: Credit + Closing Question
-    (None, "This story was inspired by a true twenty eleven Halloween theatre makeup memory."),
-    (None, "Would you have checked the window before opening that door?"),
+
+    # 5-14: Part 1 - The Mysterious House, Gorilla Legend, First Footsteps, Coming Downstairs
+    ("The Mysterious House", "Imagine staying at your grandma's creaky old farmhouse, where everything feels normal until midnight."),
+    (None, "My guest bedroom sat directly underneath a long, narrow upstairs bedroom with two tall wooden closets, one bed, and a window at the end."),
+    (None, "My grandparents joked that the previous owner's sons swore a giant gorilla used to climb out of that closet, dance wildly around the room, and vanish back inside."),
+    (None, "A gorilla when I came here to visit my grandparents, not move into a haunted jungle!"),
+    (None, "Still, when night fell, that upstairs ceiling felt awfully heavy above my head."),
+    (None, "Lying awake in the dark, I suddenly heard it: thump, thump, thump."),
+    (None, "Heavy footsteps dragged slowly from one end of the upstairs room to the other."),
+    (None, "I rushed out to wake my grandpa, but he yawned and told me it was just an old house cooling down."),
+    (None, "So I went back to bed and pulled the blanket tight around my ears."),
+    (None, "Minutes later, the footsteps started again, heading straight out onto the dark wooden staircase."),
+    (None, "One, two, three, four, five, then dead silence on the middle landing."),
+    (None, "I held my breath until the lower steps groaned: six, seven, eight, nine, ten."),
+    (None, "Whatever was upstairs was now standing on my floor, right outside my bedroom door."),
+
+    # 18-32: Part 2 - Recap, Scratching Gun Cabinet, Funny Escape, Morning Twist, Final Closet Shadow
+    ("Part 2", "Last time, heavy footsteps came down the empty stairs and stopped right outside my bedroom door."),
+    (None, "I hid completely under my blanket as a sharp scratching noise sliced through the dark room."),
+    (None, "Peeking out, I spotted Grandpa's old wooden gun cabinet standing in the shadowy corner."),
+    (None, "Something unseen was dragging claws slowly down the front wood and glass."),
+    (None, "I tried to scream, but terror locked my throat until I finally yelled at the top of my lungs!"),
+    (None, "Grandpa rushed into the room with a flashlight, yet every corner was empty and the cabinet was still locked."),
+    (None, "So I did what any brave teenager would do: I hung a bedsheet down the side of my bed like a fort and slept underneath it."),
+    (None, "Wrapped inside a blanket burrito with my headphones on, even a ghost could not bother me there."),
+    (None, "The next morning in the sunny living room, Grandpa laughed and told Grandma what happened."),
+    (None, "Grandma smiled and said, oh that is silly, your cousin woke me up hearing footsteps upstairs too!"),
+    (None, "My blood ran cold: wait, my cousin heard them too?"),
+    (None, "Upstairs in that dark, narrow bedroom, one wooden closet door slowly cracks open in the shadows."),
+    (None, "Inspired by a chilling family horror-comedy tale, told in our own words."),
+    (None, "If nobody was sleeping upstairs, who was walking?"),
+    (None, "Would you sleep in this house?"),
 ]
 
 TEASER_LAST_BEAT = 4
-QUESTION = "Would you have checked the window before opening that door?"
+QUESTION = "Would you sleep in this house?"

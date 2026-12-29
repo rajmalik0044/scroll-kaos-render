@@ -1,90 +1,116 @@
 {
-  "title": "The Home of the Devil",
-  "question": "Would you have checked the window before opening that door?",
+  "title": "My Grandma's House Has Something TERRIFYING Upstairs!",
+  "question": "Would you sleep in this house?",
   "titles": {
     "A": {
-      "angle": "the punchline hook + Halloween prank",
-      "text": "They Called My House The Home of the Devil"
+      "angle": "the core mystery + scary hook",
+      "text": "My Grandma's House Has Something TERRIFYING Upstairs!"
     },
     "B": {
-      "angle": "a time and place fact",
-      "text": "2:45 PM, October 2011: The Wrong Doorbell"
+      "angle": "the midnight footsteps + staircase hook",
+      "text": "Something Came Down My Grandma's Stairs at Night"
     },
     "C": {
-      "angle": "a short warning",
-      "text": "Always Check the Window Before Opening the Door"
+      "angle": "the final twist + short warning",
+      "text": "Never Sleep Underneath That Upstairs Room..."
     }
   },
-  "hindi_title": "शैतान का घर | एक हैलोवीन मेकअप प्रैंक जो उल्टा पड़ गया",
+  "hindi_title": "मेरी दादी के घर के ऊपर कोई डरावनी चीज़ चलती है!",
   "thumbs": {
-    "A": "Open suburban front door left-center, figure reaching out, two shocked suited visitors recoiling right, title top left",
-    "B": "Campus police cruiser flashing behind student sedan left, officer pointing right, title bottom left",
-    "C": "Vanity mirror bulbs framing seated theatre student center, title centered at top"
+    "A": "Low angle staircase bottom left terrified boy, tall dark shadow at top landing right, title top left",
+    "B": "Open oak closet doorway left, tall clawed shadow reaching out, recoiling boy right, title bottom left",
+    "C": "Boy hiding under bedsheet fort with headphones left, clawed walnut gun cabinet right, title centered top"
   },
   "description": [
-    "At 2:45 in the afternoon, the front door creaked open—and a figure covered in dark red stage blood dragged one foot toward two stunned visitors on the porch.",
-    "Back in October 2011, a college theatre student went a little too wild in Friday makeup class during Halloween week. After getting pulled over by campus police and keeping the fake blood on for his niece and nephews, he answered a knock at the door without checking the window first.",
-    "A Scroll Kaos 3D horror-comedy story, told in the first person. Watch until the very end."
+    "Every night at my grandma's old house, heavy footsteps walked slowly across the upstairs floorboards—even though nobody had slept upstairs in years.",
+    "At fourteen years old, I figured a weekend stay in a creaky two-story farmhouse would be boring at worst. My grandparents even joked about an old rumor of a dancing gorilla in the upstairs closets. Then midnight hit, the footsteps came down the empty wooden stairs one flight at a time, and something started scratching Grandpa's gun cabinet.",
+    "A Scroll Kaos 3D horror-comedy story, told in the first person. Watch until the very end for the twist."
   ],
-  "credit_long": "Inspired by a true October 2011 Halloween theatrical makeup story shared by a viewer. This is a non-graphic retelling in our own words, with original 3D artwork.",
-  "hashtags_long": "#horrorstories #halloweenstory #scarystories #storytime",
-  "tags_story": "the home of the devil, halloween makeup prank, stage blood story, zombie door prank, theatrical makeup story, funny horror story, halloween prank gone wrong, college theatre story, porch prank, animated horror story, paper cutout horror, yamishibai style",
-  "short_title": "They Called Our House The Home of the Devil #shorts",
-  "short_hook": "2:45 PM, covered in Halloween stage blood, and I opened the door like a zombie without checking the window first.",
-  "short_credit": "Inspired by a true 2011 Halloween theatre makeup story. AI narration, original 3D animation.",
-  "short_hashtags": "#shorts #horrorstories #halloweenstory #storytime",
+  "credit_long": "Inspired by a user-submitted horror-comedy story about a haunted grandmother's house. This is a non-graphic retelling in our own words, with original 3D artwork.",
+  "hashtags_long": "#horrorstories #hauntedhouse #scarystories #horrorcomedy",
+  "tags_story": "my grandmas house, grandmas house upstairs, footsteps upstairs, haunted house story, horror comedy story, scary stories animated, creepy bedroom, gun cabinet scratching, dancing gorilla story, creepy closet, 3d animated horror, sleepover horror story, family horror twist, animated horror story, paper cutout horror, yamishibai style",
+  "short_title": "Something Came Down My Grandma's Stairs... #shorts",
+  "short_hook": "Every night at my grandma's house, heavy footsteps walked upstairs—even though nobody lived up there.",
+  "short_credit": "Inspired by a user-submitted horror-comedy story. AI narration, original 3D animation.",
+  "short_hashtags": "#shorts #horrorstories #hauntedhouse #scarystories",
+  "reel_parts": [
+    {
+      "title": "The Footsteps Coming Down Grandma's Stairs | Part 1",
+      "description": [
+        "Part 1 of 2: A fourteen-year-old stays at his grandma's creaky farmhouse directly below an unused upstairs room with two oak closets—and hears heavy footsteps pacing above before coming straight down the stairs."
+      ],
+      "ig_caption": [
+        "Part 1 of 2: My grandparents joked about a dancing gorilla in the upstairs closet. 🦍👻",
+        "Then midnight hit—and heavy footsteps walked slowly down the empty wooden stairs toward my door."
+      ],
+      "thumb": "Boy staring up at the pale blue glowing upstairs window of an old haunted farmhouse",
+      "next_hook": "Watch Part 2 to hear what started scratching outside his blanket."
+    },
+    {
+      "title": "Something Scratched the Gun Cabinet | Part 2",
+      "description": [
+        "Part 2 of 2: Something scratches down Grandpa's wooden gun cabinet in the dark, leading to a hilarious under-the-bed escape—and a morning twist that ruins sleep forever."
+      ],
+      "ig_caption": [
+        "Part 2 of 2: I hid under a bedsheet fort with my headphones on after something clawed at Grandpa's gun cabinet. 🎧😱",
+        "Then the next morning, Grandma dropped a line I will never forget."
+      ],
+      "thumb": "Scratching claw marks glowing down a locked wooden gun cabinet while the boy hides",
+      "recap": "Last time, heavy footsteps came down the empty wooden stairs and stopped right outside his bedroom door."
+    }
+  ],
   "ig_caption": [
-    "At 2:45 PM, I dragged one foot to the front door covered in Halloween stage blood and groaned at two visitors. 🎃🚪",
-    "I thought it was my niece and nephews. It was not.",
-    "To this day, they cross the street to avoid our porch."
+    "Every night at my grandma's old house, heavy footsteps walked across the upstairs floorboards. 🏚️👣",
+    "One night they came down the stairs—and stopped right beside Grandpa's gun cabinet.",
+    "Wait until you hear what my grandma told me the next morning."
   ],
-  "ig_credit": "Inspired by a true 2011 Halloween theatre makeup memory. AI narration, original 3D animation by Scroll Kaos.",
-  "ig_hashtags": "#horrorstories #scarystories #halloween #halloweenmakeup #storytime #funnyhorror #prankgonewrong #animation #3danimation #horrorreels #scaryreels #latenightstories #scrollkaos",
+  "ig_credit": "Inspired by a chilling family horror-comedy story. AI narration, original 3D animation by Scroll Kaos.",
+  "ig_hashtags": "#horrorstories #scarystories #hauntedhouse #horrorcomedy #ghoststory #storytime #3danimation #horrorreels #scaryreels #creepy #latenightstories #animatedhorror #scrollkaos",
   "hindi_caption": [
-    "दोपहर पौने तीन बजे, हैलोवीन के नकली खून में सने हुए मैंने ज़ॉम्बी बनकर दरवाज़ा खोला। 🎃🚪",
-    "मुझे लगा बाहर मेरे भांजे-भतीजे हैं। लेकिन वे नहीं थे।",
-    "आज भी वे लोग हमारे घर के सामने से सड़क पार कर जाते हैं।",
+    "हर रात दादी के पुराने घर की ऊपरी मंज़िल पर भारी कदमों की आवाज़ आती थी—जबकि वहाँ सालों से कोई नहीं सोता था। 🏚️👣",
+    "एक रात वे कदम सीढ़ियों से नीचे उतर आए और बंदूक वाली अलमारी पर खुरचने लगे।",
+    "अगली सुबह दादी ने जो कहा, उसे सुनकर मेरे होश उड़ गए।",
     "",
-    "2011 की एक सच्ची हैलोवीन मेकअप कहानी से प्रेरित। AI आवाज़, ओरिजिनल 3D एनिमेशन।",
+    "एक रोंगटे खड़े कर देने वाली हॉरर-कॉमेडी कहानी से प्रेरित। AI आवाज़, ओरिजिनल 3D एनिमेशन।",
     "",
-    "क्या आप दरवाज़ा खोलने से पहले खिड़की से झाँककर देखते?"
+    "क्या आप इस घर में सो पाएंगे?"
   ],
   "facebook": [
-    "In October 2011, a college theatre student went overboard with stage blood in Halloween makeup class, got pulled over on the way home, and then opened the front door like a zombie without checking who knocked."
+    "At 14 years old, staying at grandma's creaky farmhouse sounded harmless—until heavy footsteps paced above his bed, walked step-by-step down the dark staircase, and started scratching Grandpa's gun cabinet."
   ],
-  "facebook_credit": "Our new 3D horror-comedy story, inspired by a true 2011 Halloween makeup memory. AI narration, original animation.",
+  "facebook_credit": "Our new 3D horror-comedy story, inspired by a chilling family tale. AI narration, original animation.",
   "threads": [
-    "Covered in Halloween stage blood at 2:45 PM.",
-    "I answered the door like a zombie without checking the window first.",
-    "New Scroll Kaos story, inspired by a true 2011 theatre makeup memory."
+    "One, two, three, four, five... silence.",
+    "Six, seven, eight, nine, ten. Whatever was upstairs was now on my floor.",
+    "New Scroll Kaos horror-comedy story about a haunted grandma's house."
   ],
-  "pinterest_title": "The Home of the Devil - Paper-Cutout Horror Story",
-  "pinterest_description": "A 2011 Halloween theatrical makeup class, a campus police stop, and the afternoon door prank that left two visitors calling a suburban house the home of the devil. Original 3D animation by Scroll Kaos. AI narration.",
+  "pinterest_title": "My Grandma's House Has Something Terrifying Upstairs - Paper-Cutout Horror Story",
+  "pinterest_description": "Heavy footsteps pacing an empty upstairs bedroom, a funny dancing gorilla rumor, a clawed wooden gun cabinet, and a shocking morning twist. Original 3D horror-comedy animation by Scroll Kaos. AI narration.",
   "community": {
     "teaser": [
-      "2:45 PM. October 2011. Three knocks on the front door.",
-      "I walked out in full Halloween stage blood without checking the window first.",
-      "Tomorrow's story is about who was actually standing on the porch."
+      "Thump... thump... thump. Someone was walking upstairs at grandma's house.",
+      "The terrifying part? Nobody had slept in that room for years.",
+      "Tomorrow's horror-comedy story climbs those stairs—and comes back down."
     ],
-    "long_first_line": "New story is live: \"The Home of the Devil\" 🎃🚪",
-    "long_second_line": "Too much Fleet Street stage blood, one zombie walk, and the neighbors who still cross the street.",
-    "short_line": "I forgot to check the window before opening the door in full Halloween gore makeup.",
+    "long_first_line": "New story is live: \"My Grandma's House Has Something TERRIFYING Upstairs!\" 🏚️👣",
+    "long_second_line": "Heavy upstairs footsteps, a dancing gorilla rumor, a scratched gun cabinet, and a bedsheet fortress.",
+    "short_line": "The footsteps came down the stairs one flight at a time—and stopped outside my door.",
     "poll_options": [
-      "Going wild with the Fleet Street stage blood",
-      "Getting pulled over by the campus officer",
-      "Groaning 'Brains' at the front door",
-      "Watching them bolt back to their bikes"
+      "The dancing gorilla rumor in the closet",
+      "Counting the footsteps down the empty stairs",
+      "Scratching on Grandpa's wooden gun cabinet",
+      "Grandma revealing my cousin heard them too"
     ]
   },
   "flags": {
     "top": [
-      "- **Story rights:** based on a user-submitted personal Halloween memory (2011 theatre arts class). No outside webpage or copyrighted text was copied."
+      "- **Story rights:** based on an original story prompt supplied by the user. No outside copyrighted text or third-party webpage was copied."
     ],
-    "age_restriction": "- Age-restriction risk: theatrical fake stage blood is shown on clothes, props, and floor stains in the video (no open wounds, organs, or real violence; no blood on thumbnails). YouTube may still limit ads or restrict depending on automated review (UNVERIFIED).",
+    "age_restriction": "- Age-restriction risk: mild horror suspense and a locked wooden gun cabinet scratched from the outside (no weapons held or fired, no gore, no blood). Should be safe for general audiences (UNVERIFIED).",
     "bottom": [
-      "- Non-graphic adaptation: stage blood is represented only as fake makeup stains and props (policy 2E), with zero real injuries or gore.",
-      "- Photosensitive safety: police car red/blue lights alternate smoothly without rapid strobe flashes.",
-      "- Reel shortening: the Reel uses narrator-only speech for Instagram Voice translation and trims the classroom setup and officer dialogue into one brisk retelling."
+      "- Non-graphic adaptation: zero blood, gore, or violence; the antique gun cabinet stays locked as a background prop.",
+      "- Photosensitive safety: no strobe or fast flashing lights; the final reveal uses one smooth brightness swell.",
+      "- Multilingual format note: per Scroll Kaos channel policy, Hindi is delivered as natural Hindi subtitles (Hindi.srt) plus Hindi title/caption rather than a separate Hindi-dubbed video; the Reel is narrator-only (2 parts under 3:00 each) for Instagram Voice translation."
     ]
   }
 }

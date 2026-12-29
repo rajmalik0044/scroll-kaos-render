@@ -1,21 +1,33 @@
 {
  "name": "reel",
  "fps": 30,
- "total_s": 164.015,
- "n": 1,
+ "total_s": 164.933,
+ "n": 2,
  "max_part_s": 180.0,
  "parts": [
   {
    "i": 1,
-   "of": 1,
+   "of": 2,
    "s": 0.0,
-   "e": 164.015,
-   "secs": 164.015,
+   "e": 91.247,
+   "secs": 91.247,
    "cut_reason": "start",
    "score": 0.0,
    "unit": 0,
    "a": 0,
-   "b": 4920
+   "b": 2737
+  },
+  {
+   "i": 2,
+   "of": 2,
+   "s": 91.247,
+   "e": 164.933,
+   "secs": 73.686,
+   "cut_reason": "chapter 'Part 2' starts, 0.48s pause, suspense word at the end, the place changes",
+   "score": 9.52,
+   "unit": 18,
+   "a": 2737,
+   "b": 4948
   }
  ]
 }

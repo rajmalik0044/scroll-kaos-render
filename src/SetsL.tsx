@@ -3,33 +3,32 @@ import { Set3, SetP } from './Stage3';
 import { CamSpec, onSpeaker } from './k3/Cam';
 import { V3, ss } from './k3/core';
 import { Person, headTop } from './k3/Person';
-import { Night, Ground } from './k3/World';
+import { MonsterIntro, introCam, IntroBeat, flashK } from './k3/Intro';
+import { Creature } from './k3/Creature';
+import { SoundTag, Pulse } from './k3/Kit3';
 import { endOverlay } from './k3/EndScreen3';
 import {
-  KIT,
   QUESTION,
   HERO,
-  HERO_BLOOD,
-  TEACHER,
-  COP,
-  DAD,
-  SOLICITOR_A,
-  SOLICITOR_B,
-  CLASSMATE,
-  KID_A,
-  KID_B,
-  ROOM_BOX,
-  HALL_BOX,
-  PORCH_BOX,
-  ROAD_BOX,
-  StudioRoom,
-  HallInterior,
-  SuburbanFront,
-  RoadCars,
-  StageBloodProps,
-  PamphletBag,
-  SolicitorBike,
-} from './DevilsDoor';
+  HERO_PJ,
+  GRANDPA,
+  GRANDMA,
+  COUSIN,
+  UPSTAIRS_THING,
+  UPSTAIRS_BOX,
+  BEDROOM_BOX,
+  STAIRS_BOX,
+  LIVING_BOX,
+  EXT_BOX,
+  HouseExterior,
+  UpstairsBedroom,
+  DownstairsBedroom,
+  StaircaseHall,
+  MorningLivingRoom,
+  GorillaModel,
+  GunCabinet,
+  BoyHeadphones,
+} from './GrandmaHouse';
 
 const FR: Record<string, number> = { wide: 1, waist: 0.62, bust: 0.42, close: 0.3, detail: 0.22 };
 const near = (v: any, p: V3, l: V3, k0 = 1): V3 => {
@@ -43,222 +42,237 @@ const cam = (v: any, p: V3, l: V3, o: Partial<CamSpec> = {}, k0 = 1): CamSpec =>
   fov: 42,
   dir: v?.dir ?? 1,
   breath: 1,
-  box: PORCH_BOX,
+  box: BEDROOM_BOX,
   ...o,
   move: v?.cm ? MOVE[v.cm] ?? v.cm : o.move,
 });
 
-// ---- 0: Teaser / Porch reveal (door creaking open at 2:45 PM, zombie drag, shocked solicitors)
-export const porchdoor: Set3 = ({ t, v, len }) => {
-  const open = v?.open !== undefined ? Number(v.open) : 0.15 + 0.65 * ss(t / Math.max(1, len));
+// ---- 1. Exterior of Grandma's Two-Story Farmhouse
+export const houseext: Set3 = ({ t, v, tag }) => {
+  if (v?.tag) tag({ at: [0, 3.9, -0.9], text: v.tagText || 'UPSTAIRS WINDOW', big: true });
   return (
     <>
-      <SuburbanFront t={t} doorOpen={open} blood />
-      <Person s={HERO_BLOOD} at={[0, 0.32, 0.22]} rot={0} t={t} pose={v?.pose || 'walk'} expr={v?.expr || 'scream'} speed={0.45} travel={false} voice="man" v={v} />
-      <Person s={SOLICITOR_A} at={[-0.7, 0.32, 1.35]} rot={Math.PI - 0.35} t={t} pose="recoil" expr="shock" seed={4} />
-      <Person s={SOLICITOR_B} at={[0.75, 0.32, 1.4]} rot={Math.PI + 0.35} t={t} pose="cover" expr="fear" seed={7} />
-      <PamphletBag at={[-0.95, 0.32, 1.3]} rot={0.4} />
+      <HouseExterior t={t} upstairsLit={v?.lit !== false} />
+      {v?.hero !== false && <Person s={HERO} at={[-0.6, 0, 3.1]} rot={Math.PI - 0.3} t={t} pose={v?.pose || 'idle'} expr={v?.expr || 'unease' in {} ? 'fear' : v?.expr || 'calm'} seed={3} />}
     </>
   );
 };
-porchdoor.cam = (v) =>
-  onSpeaker(cam(v, [1.55, 1.48, 3.85], [0, 1.25, 0.55], { fov: 44, box: PORCH_BOX }), { man: headTop(HERO_BLOOD, [0, 0.32, 0.22]) }, v);
+houseext.cam = (v) => cam(v, [2.8, 2.2, 9.6], [0, 2.2, 0.2], { fov: 46, box: EXT_BOX }, 1);
 
-export const zombiedrag: Set3 = ({ t, v }) => (
-  <>
-    <SuburbanFront t={t} doorOpen={0.85} blood />
-    <Person s={HERO_BLOOD} at={[0, 0.32, 0.45]} rot={0} t={t} pose={v?.pose || 'reach'} expr={v?.expr || 'scream'} seed={3} />
-  </>
-);
-zombiedrag.cam = (v) => cam(v, [1.25, 1.18, 2.6], [0, 1.32, 0.45], { angle: 'low', fov: 44, box: PORCH_BOX, minD: 1.35 }, 0.65);
-
-export const porchshock: Set3 = ({ t, v, tag }) => {
-  if (v?.tag) tag({ at: [-0.65, 2.05, 1.35], text: '2:45 PM', big: true });
+// ---- 2. Long Narrow Upstairs Bedroom (two oak closets, bed, end window)
+export const upstairsroom: Set3 = ({ t, len, v, tag }) => {
+  const open = v?.open !== undefined ? Number(v.open) : v?.act === 'closet:open' ? 0.1 + 0.65 * ss(t / Math.max(1, len)) : 0.08;
+  if (v?.tag) tag({ at: [v?.tagX ?? -1.9, 1.8, -0.55], text: v.tagText || 'OAK CLOSETS', big: true });
   return (
     <>
-      <SuburbanFront t={t} doorOpen={0.85} blood />
-      <Person s={SOLICITOR_A} at={[-0.65, 0.32, 1.35]} rot={0.25} t={t} pose="recoil" expr="shock" seed={5} />
-      <Person s={SOLICITOR_B} at={[0.7, 0.32, 1.38]} rot={-0.25} t={t} pose="cover" expr="fear" seed={8} />
-      <PamphletBag at={[0.92, 0.32, 1.3]} rot={-0.3} />
+      <UpstairsBedroom t={t} leftOpen={open} rightOpen={v?.rightOpen ?? 0.04} lamp={v?.lamp ?? 0} />
+      {v?.boy && <Person s={HERO} at={[0.25, 0, 1.75]} rot={Math.PI + 0.15} t={t} pose={v?.pose || 'look'} expr={v?.expr || 'fear'} seed={3} />}
+      {v?.shadow && <Creature c={UPSTAIRS_THING} at={[-2.1, 0, -0.55]} rot={Math.PI / 2} t={t} pose={v?.cpose || 'stand'} seed={7} />}
+      {v?.thump && <SoundTag at={[0, 0.7, -0.4]} text="THUMP... THUMP" t={t} />}
     </>
   );
 };
-porchshock.cam = (v) => cam(v, [0.25, 1.48, 3.55], [0, 1.32, 1.35], { fov: 42, box: PORCH_BOX }, 0.62);
+upstairsroom.cam = (v) => cam(v, [0.45, 1.55, 2.75], [0, 1.25, -1.35], { fov: 46, box: UPSTAIRS_BOX }, 0.9);
 
-// ---- 2: Theatre makeup class (October 2011)
-export const studio: Set3 = ({ t, v }) => (
-  <>
-    <StudioRoom t={t} blood />
-    <Person s={HERO} at={[-0.9, 0, -1.35]} rot={Math.PI} t={t} pose={v?.pose || 'sit'} busy="work" expr={v?.expr || 'smile'} seed={2} />
-    <Person s={CLASSMATE} at={[1.6, 0, -1.35]} rot={Math.PI} t={t} pose="sit" busy="work" expr="calm" seed={6} />
-    <Person s={TEACHER} at={[0.35, 0, -0.5]} rot={-0.2} t={t} pose="idle" expr="calm" voice="teacher" v={v} seed={9} />
-  </>
-);
-studio.cam = (v) =>
-  onSpeaker(cam(v, [2.2, 1.65, 2.9], [0, 1.2, -1.3], { fov: 46, box: ROOM_BOX }), { teacher: headTop(TEACHER, [0.35, 0, -0.5]) }, v);
-
-export const bloodkit: Set3 = ({ t, v }) => (
-  <>
-    <StudioRoom t={t} blood />
-    <StageBloodProps at={[-0.65, 0.82, -2.05]} t={t} spread={1.2} />
-    <Person s={HERO} at={[-1.35, 0, -1.5]} rot={Math.PI * 0.72} t={t} pose={v?.pose || 'sit'} busy="work" expr={v?.expr || 'determined'} seed={2} />
-  </>
-);
-bloodkit.cam = (v) => cam(v, [0.15, 1.35, -1.1], [-0.75, 1.0, -2.0], { fov: 38, box: ROOM_BOX }, 0.35);
-
-export const mirrorcheck: Set3 = ({ t, tag }) => {
-  tag({ at: [-0.9, 1.75, -1.45], text: 'STAGE BLOOD', big: true });
+// ---- 3. Comedy Flashback: The Dancing Gorilla in the Upstairs Bedroom
+export const gorillaroom: Set3 = ({ t, v, tag }) => {
+  if (v?.tag) tag({ at: [0.35, 1.9, -0.1], text: 'A GORILLA?!', big: true });
   return (
     <>
-      <StudioRoom t={t} blood />
-      <Person s={HERO_BLOOD} at={[-0.9, 0, -1.45]} rot={Math.PI * 0.25} t={t} pose="idle" expr="smile" seed={3} />
+      <UpstairsBedroom t={t} leftOpen={0.95} rightOpen={0.12} lamp={0.5} />
+      <GorillaModel at={[0.35, 0, -0.1]} rot={0.25} t={t} />
+      {v?.boy && <Person s={HERO} at={[-1.0, 0, 1.65]} rot={Math.PI - 0.55} t={t} pose={v?.pose || 'cheer'} expr={v?.expr || 'smile'} voice="man" v={v} seed={3} />}
     </>
   );
 };
-mirrorcheck.cam = (v) => cam(v, [-1.85, 1.48, -0.45], [-0.95, 1.35, -1.6], { fov: 42, box: ROOM_BOX, minD: 1.45 }, 0.72);
+gorillaroom.cam = (v) =>
+  onSpeaker(cam(v, [1.85, 1.45, 2.55], [0.1, 1.15, -0.2], { fov: 46, box: UPSTAIRS_BOX }, 0.85), { man: headTop(HERO, [-1.0, 0, 1.65]) }, v);
 
-// ---- 3: Pulled over by campus police
-export const roadstop: Set3 = ({ t, v }) => (
-  <>
-    <Night t={t} density={0.005} amb={1.3} ambC="#ffd2b8" hemi={1.4} moonI={1.1} rim={0.5} fill={0.5} stars={true} fog={KIT.fog} />
-    <Ground flat={20} c="#2b2d34" />
-    <RoadCars t={t} cop />
-    <Person s={HERO_BLOOD} at={[1.25, 0, 1.1]} rot={Math.PI / 2} t={t} pose={v?.pose || 'idle'} expr={v?.expr || 'calm'} seed={3} />
-    <Person s={COP} at={[2.05, 0, 1.1]} rot={-Math.PI / 2} t={t} pose="point" expr="shock" voice="cop" v={v} seed={11} />
-  </>
-);
-roadstop.cam = (v) =>
-  onSpeaker(cam(v, [4.6, 1.65, 3.8], [1.4, 1.25, 0.8], { fov: 44, box: ROAD_BOX }), { cop: headTop(COP, [2.05, 0, 1.1]) }, v);
-
-export const carlights: Set3 = ({ t, tag }) => {
-  tag({ at: [-0.35, 1.65, -4.4], text: 'CAMPUS POLICE', big: true });
+// ---- 4. Downstairs Guest Bedroom Directly Underneath
+export const boybed: Set3 = ({ t, v, tag }) => {
+  if (v?.tag) tag({ at: [-0.9, 2.5, 0.15], text: v.tagText || 'THUMP... THUMP', big: true });
+  const inBed = v?.inBed !== false;
   return (
     <>
-      <Night t={t} density={0.005} amb={1.3} ambC="#ffd2b8" hemi={1.4} moonI={1.1} rim={0.5} fill={0.5} stars={true} fog={KIT.fog} />
-      <RoadCars t={t} cop />
-      <Person s={COP} at={[2.0, 0, -2.5]} rot={0.15} t={t} pose="walk" travel={false} expr="determined" seed={11} />
+      <DownstairsBedroom t={t} lamp={v?.lamp ?? 0.25} doorOpen={v?.door ?? 0.08} scratch={v?.scratch ?? 0} bump={inBed ? 1 : 0} />
+      <Person
+        s={HERO_PJ}
+        at={inBed ? [-1.15, 0.56, -0.05] : [0.25, 0, 1.35]}
+        rot={inBed ? 0.15 : Math.PI - 0.3}
+        t={t}
+        pose={v?.pose || (inBed ? 'sleep' : 'cower')}
+        expr={v?.expr || 'fear'}
+        voice="man"
+        v={v}
+        seed={3}
+      />
+      {v?.thump && <SoundTag at={[-0.6, 2.35, 0.1]} text="THUMP!" t={t} />}
     </>
   );
 };
-carlights.cam = (v) => cam(v, [3.6, 1.4, -0.5], [0.2, 1.1, -3.5], { fov: 44, box: ROAD_BOX });
+boybed.cam = (v) =>
+  onSpeaker(cam(v, [1.35, 1.55, 2.35], [-0.95, 1.05, 0.05], { fov: 44, box: BEDROOM_BOX }, 0.78), { man: headTop(HERO_PJ, [-1.15, 0.56, -0.05]) }, v);
 
-// ---- 4: Home with Dad & the 2:45 clock
-export const halldad: Set3 = ({ t, v }) => (
+// ---- 5. Hallway / Kitchen Conversation with Grandpa
+export const halltalk: Set3 = ({ t, v }) => (
   <>
-    <HallInterior t={t} doorOpen={0} blood />
-    <Person s={HERO_BLOOD} at={[-0.45, 0, 0.4]} rot={0.5} t={t} pose={v?.pose || 'idle'} expr={v?.expr || 'smile'} seed={3} />
-    <Person s={DAD} at={[0.5, 0, 0.8]} rot={-0.6} t={t} pose="idle" expr="smile" voice="father" v={v} seed={14} />
+    <StaircaseHall t={t} doorOpen={0.45} />
+    <Person s={HERO_PJ} at={[0.4, 0, 1.35]} rot={0.65} t={t} pose={v?.pose || 'point'} expr={v?.expr || 'fear'} voice="man" v={v} seed={3} />
+    <Person s={GRANDPA} at={[1.65, 0, 2.05]} rot={-Math.PI + 0.65} t={t} pose={v?.gpose || 'idle'} expr={v?.gexpr || 'calm'} voice="teacher" v={v} seed={9} />
   </>
 );
-halldad.cam = (v) =>
-  onSpeaker(cam(v, [0.4, 1.55, 3.4], [0, 1.35, 0.6], { fov: 44, box: HALL_BOX }), { father: headTop(DAD, [0.5, 0, 0.8]) }, v);
+halltalk.cam = (v) =>
+  onSpeaker(
+    cam(v, [-0.6, 1.52, 2.75], [1.05, 1.25, 1.7], { fov: 44, box: STAIRS_BOX }, 0.75),
+    { man: headTop(HERO_PJ, [0.4, 0, 1.35]), teacher: headTop(GRANDPA, [1.65, 0, 2.05]) },
+    v,
+  );
 
-export const clockshot: Set3 = ({ t, tag }) => {
-  tag({ at: [-1.5, 2.15, -1.5], text: '2:45 PM', big: true });
+// ---- 6. Empty Wooden Staircase in Darkness (descending steps 1-5 -> silence -> 6-10)
+export const staircase: Set3 = ({ t, v, tag }) => {
+  if (v?.tag) tag({ at: [-0.7, 1.5, -0.4], text: v.tagText || '1... 2... 3... 4... 5', big: true });
   return (
     <>
-      <HallInterior t={t} doorOpen={0} blood />
-      <Person s={HERO_BLOOD} at={[0.2, 0, 0.6]} rot={-0.4} t={t} pose="look" side={-1} expr="calm" seed={3} />
+      <StaircaseHall t={t} doorOpen={v?.door ?? 0.12} stepPulse={v?.pulse ?? 1} stepText={v?.stepText} />
+      {v?.boy && <Person s={HERO_PJ} at={[1.5, 0, 2.1]} rot={-2.3} t={t} pose="cower" expr="shock" seed={3} />}
+      {v?.pulse && <Pulse at={[-0.7, v?.lower ? 0.4 : 1.75, v?.lower ? 0.9 : -1.1]} t={t} r={0.95} />}
     </>
   );
 };
-clockshot.cam = (v) => cam(v, [0.55, 1.75, -0.75], [-1.45, 1.75, -1.5], { fov: 38, box: HALL_BOX, minD: 1.0 }, 0.45);
+staircase.cam = (v) => cam(v, [1.75, v?.lower ? 1.1 : 1.55, 2.6], [-0.7, v?.lower ? 0.75 : 1.65, -0.5], { fov: 46, box: STAIRS_BOX }, 0.95);
 
-// ---- 5: Answering the door (3+ act steps: door:approach -> door:grip -> door:open -> door:through)
-export const doorapproach: Set3 = ({ t }) => (
-  <>
-    <HallInterior t={t} doorOpen={0} blood />
-    <Person s={HERO_BLOOD} at={[0, 0, 1.95]} rot={0} t={t} pose="walk" speed={0.5} travel={false} expr="scream" seed={3} />
-  </>
-);
-doorapproach.cam = (v) => cam(v, [0.95, 1.38, 3.2], [0, 1.15, 1.95], { fov: 44, box: HALL_BOX });
-
-export const doorgrip: Set3 = ({ t }) => (
-  <>
-    <HallInterior t={t} doorOpen={0.04} blood />
-    <Person s={HERO_BLOOD} at={[-0.35, 0, 2.85]} rot={0.35} t={t} pose="reach" expr="scream" seed={3} />
-  </>
-);
-doorgrip.cam = (v) => cam(v, [1.15, 1.32, 2.05], [-0.05, 1.12, 3.25], { fov: 44, box: HALL_BOX, angle: 'dutch', minD: 1.45 }, 0.75);
-
-export const dooropen: Set3 = ({ t, len, v }) => {
-  const open = 0.05 + 0.78 * ss(t / Math.max(1, len));
+// ---- 7. Downstairs Gun Cabinet Scratching + Scream + Grandpa Rushing In
+export const guncabinet: Set3 = ({ t, len, v, tag }) => {
+  const scratch = v?.scratch !== undefined ? Number(v.scratch) : ss(t / Math.max(0.8, len));
+  if (v?.tag) tag({ at: [2.1, 1.6, -2.2], text: v.tagText || 'GUN CABINET', big: true });
   return (
     <>
-      <SuburbanFront t={t} doorOpen={open} blood />
-      <Person s={HERO_BLOOD} at={[0, 0.32, 0.22]} rot={0} t={t} pose="reach" expr="scream" voice="man" v={v} seed={3} />
-      <Person s={SOLICITOR_A} at={[-0.65, 0.32, 1.35]} rot={Math.PI - 0.2} t={t} pose="idle" expr="shock" seed={4} />
-      <Person s={SOLICITOR_B} at={[0.7, 0.32, 1.38]} rot={Math.PI + 0.2} t={t} pose="recoil" expr="fear" seed={7} />
+      <DownstairsBedroom t={t} lamp={v?.lamp ?? 0.25} doorOpen={v?.door ?? 0.65} scratch={scratch} bump={v?.grandpa ? 0 : 1} flashOn={!!v?.grandpa} />
+      {!v?.detailOnly && (
+        <Person
+          s={HERO_PJ}
+          at={v?.grandpa ? [-0.35, 0.05, 0.95] : [-1.15, 0.56, -0.05]}
+          rot={v?.grandpa ? 0.8 : 0.7}
+          t={t}
+          pose={v?.pose || 'scream'}
+          expr={v?.expr || 'shock'}
+          voice="man"
+          v={v}
+          seed={3}
+        />
+      )}
+      {v?.grandpa && (
+        <Person
+          s={GRANDPA}
+          at={[0.75, 0, 1.45]}
+          rot={Math.PI - 0.5}
+          t={t}
+          pose={v?.gpose || 'point'}
+          expr={v?.gexpr || 'shock'}
+          voice="teacher"
+          v={v}
+          seed={9}
+        />
+      )}
     </>
   );
 };
-dooropen.cam = (v) =>
-  onSpeaker(cam(v, [1.85, 1.55, 3.6], [0, 1.4, 0.45], { fov: 44, box: PORCH_BOX }), { man: headTop(HERO_BLOOD, [0, 0.32, 0.22]) }, v);
+guncabinet.cam = (v) =>
+  onSpeaker(
+    cam(v, [-0.55, 1.48, 2.25], [1.45, 1.25, -1.55], { fov: 44, box: BEDROOM_BOX }, 0.72),
+    { man: headTop(HERO_PJ, v?.grandpa ? [-0.35, 0, 0.95] : [-1.15, 0.48, 0.05]), teacher: headTop(GRANDPA, [0.75, 0, 1.45]) },
+    v,
+  );
 
-export const boltaway: Set3 = ({ t }) => (
-  <>
-    <SuburbanFront t={t} doorOpen={0.85} blood bikes={false} />
-    <Person s={HERO_BLOOD} at={[0, 0.32, 0.55]} rot={0} t={t} pose="idle" expr="shock" seed={3} />
-    <Person s={SOLICITOR_A} at={[-1.4, 0, 5.2]} rot={-Math.PI / 2} t={t} pose="run" expr="fear" speed={1.2} seed={4} />
-    <Person s={SOLICITOR_B} at={[-2.2, 0, 5.6]} rot={-Math.PI / 2} t={t} pose="run" expr="fear" speed={1.15} seed={7} />
-    <SolicitorBike at={[-3.2, 0, 5.0]} rot={Math.PI} t={t} move />
-    <SolicitorBike at={[-4.0, 0, 5.4]} rot={Math.PI} t={t} move />
-  </>
-);
-boltaway.cam = (v) => cam(v, [3.2, 1.85, 8.6], [-1.8, 1.1, 4.5], { fov: 48, box: PORCH_BOX });
-
-// ---- 6: Kids arrive & the "home of the devil" rumor
-export const kidsarrive: Set3 = ({ t }) => (
-  <>
-    <SuburbanFront t={t} doorOpen={0.8} blood />
-    <Person s={HERO_BLOOD} at={[0, 0.32, 0.55]} rot={0} t={t} pose="idle" busy="wave" expr="smile" seed={3} />
-    <Person s={KID_A} at={[-0.55, 0, 3.3]} rot={Math.PI} t={t} pose="cheer" expr="smile" seed={15} />
-    <Person s={KID_B} at={[0.55, 0, 3.5]} rot={Math.PI} t={t} pose="walk" travel={false} expr="smile" seed={16} />
-  </>
-);
-kidsarrive.cam = (v) => cam(v, [2.4, 1.45, 6.2], [0, 1.0, 2.2], { fov: 44, box: PORCH_BOX });
-
-export const devilrumor: Set3 = ({ t, v, tag }) => {
-  if (v?.tag) tag({ at: [-2.0, 2.05, 7.2], text: 'HOME OF THE DEVIL', big: true });
+// ---- 8. The Funny Escape: Under-the-Bed Bedsheet Fortress + Headphones
+export const underbed: Set3 = ({ t, v, tag }) => {
+  if (v?.tag) tag({ at: [-0.9, 0.55, 0.6], text: 'BLANKET FORT', big: true });
   return (
     <>
-      <SuburbanFront t={t} doorOpen={0.2} blood={false} />
-      <Person s={SOLICITOR_A} at={[-2.0, 0, 7.2]} rot={1.3} t={t} pose="point" expr="fear" voice="solicitor" v={v} seed={4} />
-      <Person s={SOLICITOR_B} at={[-2.8, 0, 7.4]} rot={1.2} t={t} pose="look" side={-1} expr="fear" seed={7} />
-      <PamphletBag at={[-2.1, 0.85, 7.2]} rot={0.2} />
+      <DownstairsBedroom t={t} lamp={0.5} doorOpen={v?.door ?? 0.2} sheetFort />
+      <Person
+        s={HERO_PJ}
+        at={[-0.25, 0.12, 0.35]}
+        rot={Math.PI}
+        t={t}
+        pose="sleep"
+        expr={v?.expr || 'smile'}
+        voice="man"
+        v={v}
+        seed={3}
+      />
+      <BoyHeadphones at={[-0.25, 0.22, 0.88]} rot={[Math.PI / 2, 0, 0]} t={t} s={1.65} />
+      {v?.gorilla && <GorillaModel at={[1.25, 0, 1.95]} rot={Math.PI + 0.4} t={t} />}
     </>
   );
 };
-devilrumor.cam = (v) =>
-  onSpeaker(cam(v, [0.85, 1.5, 9.0], [-2.0, 1.15, 6.2], { fov: 42, box: PORCH_BOX }), { solicitor: headTop(SOLICITOR_A, [-2.0, 0, 7.2]) }, v);
+underbed.cam = (v) =>
+  onSpeaker(cam(v, [1.55, 0.72, 2.2], [-0.45, 0.35, 0.4], { fov: 44, box: BEDROOM_BOX }, 0.72), { man: headTop(HERO_PJ, [-0.25, 0.12, 0.35]) }, v);
 
-// ---- End screen (last 10 s)
+// ---- 9. Next Morning Twist in the Living Room (Grandma + Grandpa + Shocked Boy)
+export const morningtwist: Set3 = ({ t, v, tag }) => {
+  if (v?.tag) tag({ at: [0.4, 1.65, -0.5], text: 'COUSIN HEARD THEM TOO?!', big: true });
+  return (
+    <>
+      <MorningLivingRoom t={t} />
+      <Person s={GRANDMA} at={[-0.85, 0, -0.35]} rot={0.45} t={t} pose="sit" expr={v?.gmexpr || 'smile'} voice="mother" v={v} seed={12} />
+      <Person s={GRANDPA} at={[0.95, 0, -0.25]} rot={-0.55} t={t} pose="sit" expr="smile" voice="teacher" v={v} seed={9} />
+      <Person s={HERO} at={[0.1, 0, 1.2]} rot={Math.PI - 0.15} t={t} pose={v?.pose || 'sit'} expr={v?.expr || 'shock'} voice="man" v={v} seed={3} />
+      {v?.cousinFlash && <Person s={COUSIN} at={[-1.8, 0, 0.8]} rot={0.6} t={t} pose="cower" expr="fear" seed={17} />}
+    </>
+  );
+};
+morningtwist.cam = (v) =>
+  onSpeaker(
+    cam(v, [1.65, 1.48, 2.65], [0, 1.12, 0.1], { fov: 44, box: LIVING_BOX }, 0.78),
+    {
+      mother: headTop(GRANDMA, [-0.85, 0, -0.35]),
+      teacher: headTop(GRANDPA, [0.95, 0, -0.25]),
+      man: headTop(HERO, [0.1, 0, 1.2]),
+    },
+    v,
+  );
+
+// ---- 10. MonsterIntro Finale Reveal: Upstairs Closet Door Cracks Open
+const INTRO_AT: V3 = [-0.55, 0, -0.55];
+const INTRO_ROT = 0.4;
+export const closetreveal: Set3 = ({ t, len, v }) => {
+  const beat: IntroBeat = v?.beat || 'dark';
+  const hit = beat === 'lunge' ? flashK(t, len * 0.78, 0.9) : 0;
+  return (
+    <>
+      <UpstairsBedroom t={t} leftOpen={0.45 + 0.35 * ss(t / Math.max(1, len))} rightOpen={0.05} lamp={0} />
+      <MonsterIntro c={UPSTAIRS_THING} beat={beat} t={t} len={len} at={INTRO_AT} rot={INTRO_ROT} />
+      <pointLight position={[-1.0, 1.75, 0.35]} intensity={2.2} distance={5} color="#9ec2ec" />
+      {hit > 0 && <pointLight position={[0.1, 1.3, 1.4]} intensity={14 * hit} distance={9} decay={1.2} color="#ffffff" />}
+    </>
+  );
+};
+closetreveal.cam = (v) => introCam(v?.beat || 'dark', INTRO_AT, UPSTAIRS_THING.height, INTRO_ROT);
+
+// ---- 11. 10-Second End Screen (Long video only)
 export const end: Set3 = ({ t }) => (
   <>
-    <SuburbanFront t={t} doorOpen={0.45} blood={false} />
-    <Person s={HERO} at={[0, 0.32, 0.65]} rot={0} t={t} pose="idle" expr="smile" seed={3} />
-    <Person s={DAD} at={[0.9, 0.32, 0.8]} rot={-0.4} t={t} pose="idle" expr="smile" seed={14} />
+    <UpstairsBedroom t={t} leftOpen={0.55} rightOpen={0.08} lamp={0} />
+    <Creature c={UPSTAIRS_THING} at={[-1.95, 0, -0.55]} rot={Math.PI / 2 - 0.25} t={t} pose="stand" seed={7} />
+    <Person s={HERO} at={[-0.35, 0, 1.75]} rot={Math.PI - 0.2} t={t} pose="look" expr="fear" seed={3} />
+    <GunCabinet at={[2.3, 0, 1.4]} rot={-Math.PI / 2} scratch={0.8} t={t} />
+    <pointLight position={[-1.1, 1.85, 0.4]} intensity={2.5} distance={6} color="#9ec2ec" />
   </>
 );
-end.cam = () => ({ p: [2.8, 1.9, 6.4], l: [0.2, 1.3, 1.0], fov: 44, move: 'arc', amt: 0.2, breath: 1 });
-end.overlay = endOverlay(QUESTION) as any;
+end.cam = () => ({ p: [1.5, 1.55, 3.1], l: [-0.6, 1.35, -0.6], fov: 44, move: 'orbit', amt: 0.25, box: UPSTAIRS_BOX });
+end.overlay = endOverlay(QUESTION);
 
 export const SETS: Record<string, Set3> = {
-  porchdoor,
-  zombiedrag,
-  porchshock,
-  studio,
-  bloodkit,
-  mirrorcheck,
-  roadstop,
-  carlights,
-  halldad,
-  clockshot,
-  doorapproach,
-  doorgrip,
-  dooropen,
-  boltaway,
-  kidsarrive,
-  devilrumor,
+  houseext,
+  upstairsroom,
+  gorillaroom,
+  boybed,
+  halltalk,
+  staircase,
+  guncabinet,
+  underbed,
+  morningtwist,
+  closetreveal,
   end,
 };

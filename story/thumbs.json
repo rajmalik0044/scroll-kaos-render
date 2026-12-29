@@ -1,22 +1,27 @@
 {
   "A": {
-    "layout": "open suburban front door left-center, figure reaching out, two shocked suited visitors recoiling right, title top left",
-    "background": "October afternoon suburban clapboard house porch with warm lantern glow and autumn trees",
-    "concept": "opening the front door in Halloween zombie pose on two stunned afternoon visitors with pamphlet bags"
+    "layout": "low angle staircase bottom left terrified boy, tall dark shadow at top landing right, title top left",
+    "background": "dark two-flight oak farmhouse staircase with red velvet runner and cold blue upstairs glow",
+    "concept": "footsteps descending an empty dark wooden staircase toward a hiding teenager below"
   },
   "B": {
-    "layout": "campus police cruiser flashing behind student sedan left, officer pointing right, title bottom left",
-    "background": "dusk college campus road under a warm streetlamp and plum evening fog",
-    "concept": "campus police traffic stop questioning theatrical Halloween makeup on the drive home"
+    "layout": "open oak closet doorway left, tall clawed shadow reaching out, recoiling boy right, title bottom left",
+    "background": "long narrow moonlit upstairs bedroom with timber planks and iron bed",
+    "concept": "tall dark figure emerging from the upstairs closet crack while the boy recoils"
   },
   "C": {
-    "layout": "vanity mirror bulbs framing seated theatre student center, title centered at top",
-    "background": "brick college theatre dressing studio with makeup tables and bookshelves",
-    "concept": "theatrical makeup student testing scary Halloween expression in front of lit vanity mirror"
+    "layout": "boy hiding under bedsheet fort with headphones left, clawed walnut gun cabinet right, title centered top",
+    "background": "shadowed downstairs guest bedroom lit by amber lamp and flashlight beam",
+    "concept": "teenager hiding under a bedsheet fortress beside a freshly scratched wooden gun cabinet"
   },
-  "R": {
-    "layout": "tall vertical suburban sidewalk view, doorway figure top center, fleeing visitor and bicycle bottom left, title lower third",
-    "background": "autumn suburban front yard, porch steps, sidewalk, and street at two forty-five",
-    "concept": "visitor bolting toward bicycle down suburban sidewalk away from Halloween prank doorway"
+  "R1": {
+    "layout": "vertical front yard view, boy back turned bottom left looking up, glowing upstairs gable window center, title lower third",
+    "background": "two-story weathered grandmother farmhouse at midnight surrounded by autumn trees and fog",
+    "concept": "boy staring up at the pale blue glowing upstairs window of an old haunted farmhouse"
+  },
+  "R2": {
+    "layout": "vertical bedroom corner, clawed glass gun cabinet top right, boy cowering by bedsheet fort foreground, title lower third",
+    "background": "dark downstairs bedroom corner swept by a warm flashlight beam",
+    "concept": "scratching claw marks glowing down a locked wooden gun cabinet while the boy hides"
   }
 }

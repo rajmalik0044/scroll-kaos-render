@@ -1,141 +1,142 @@
-# Scene table for the REEL (9:16, src/SetsR.tsx): 32 entries matching script_reel.BEATS.
-# Every beat has >= n scenes (0% re-shows), >= 2 of (place, cam, cast, state) differ between any two scenes (0 repeats),
-# explicit act=door:approach/grip/open/through (4 steps), and wide >= 25%, waist+bust >= 15%, close <= 25%.
+# Scene table for the REEL (9:16, src/SetsR.tsx): 33 entries matching script_reel.BEATS.
+# Two Reel parts under 3:00 each; every beat has >= n scenes, >= 2 of 4 buckets differ, 4-step act= chains, <= 4 shock cues >= 90s apart.
 def S(st, **v): return (st, v)
 
 SC = [
-    # 0-4 TEASER (1 unit per beat, fast <= 2.5 s shots)
+    # 0-4: TEASER (~17 s, fast <= 2.2 s cuts)
     [
-        S('rporchdoor', fr='wide', cm='push', pose='walk', expr='scream', open=0.25, mood='dread', scare='door', scareAt=0.3),
-        S('rzombiedrag', fr='detail', cm='creep', pose='reach', expr='scream', view='low', mood='terror'),
+        S('rupstairsroom', fr='wide', cm='creep', boy=False, shadow=True, open=0.45, view='rt0_up', mood='terror', scare='floorboard', scareAt=0.3),
+        S('rupstairsroom', fr='waist', cm='arc', boy=False, shadow=True, open=0.58, view='rt0_mid', mood='terror', last=True),
+        S('rupstairsroom', fr='bust', cm='push', boy=False, shadow=True, open=0.7, ang='low', view='rt0_shadow', mood='terror', last=True),
     ],
     [
-        S('rzombiedrag', fr='waist', cm='arc', pose='walk', expr='scream', view='side', mood='dread'),
-        S('rporchdoor', fr='bust', cm='orbit', pose='reach', expr='shock', open=0.85, mood='terror'),
+        S('rboybed', fr='waist', cm='arc', pose='cower', expr='fear', lamp=0.15, thump=True, view='rt1_bed', mood='dread'),
+        S('rupstairsroom', fr='detail', cm='tilt', boy=False, open=0.2, thump=True, view='rt1_floor', mood='dread', last=True),
+        S('rboybed', fr='close', cm='push', pose='cower', expr='shock', lamp=0.12, view='rt1_eyes', mood='dread', last=True),
     ],
     [
-        S('rporchdoor', fr='wide', cm='pull', pose='recoil', expr='shock', open=0.92, view='visitors', mood='terror'),
-        S('rboltaway', fr='waist', cm='crash', pose='cover', expr='fear', view='steps', mood='dread'),
+        S('rstaircase', fr='wide', cm='drop', pulse=1, stepText='THUMP', ang='high', view='rt2_stairs', mood='terror'),
+        S('rstaircase', fr='waist', cm='crash', lower=True, boy=True, pulse=1, ang='low', view='rt2_bot', mood='terror', last=True),
     ],
     [
-        S('rzombiedrag', fr='bust', cm='pull', pose='look', expr='shock', view='daylight', mood='dread'),
-        S('rporchdoor', fr='wide', cm='crane', pose='idle', expr='fear', open=0.7, view='porch', mood='unease'),
+        S('rupstairsroom', fr='wide', cm='pull', boy=False, open=0.1, view='rt3_empty', mood='dread'),
+        S('rhouseext', fr='bust', cm='push', hero=False, ang='low', view='rt3_win', mood='dread', last=True),
     ],
     [
-        S('rboltaway', fr='close', cm='drop', pose='idle', expr='fear', view='cut', mood='unease'),
+        S('rhouseext', fr='wide', cm='orbit', hero=True, pose='idle', expr='fear', view='rt4_cut', mood='unease', tr='cut'),
     ],
-    # 5-9 College & Friday makeup class
+
+    # 5-17: Part 1 - Farmhouse, Gorilla Legend, Footsteps, Coming Downstairs
     [
-        S('rstudio', fr='wide', cm='orbit', pose='sit', expr='smile', view='room', mood='calm'),
-        S('rstudio', fr='waist', cm='push', pose='idle', expr='calm', view='desk', mood='calm'),
-    ],
-    [
-        S('rstudio', fr='bust', cm='arc', pose='sit', expr='determined', view='friday', mood='calm'),
-        S('rbloodkit', fr='detail', cm='orbit', pose='idle', expr='calm', view='friday_kit', mood='calm'),
+        S('rhouseext', fr='wide', cm='crane', hero=True, pose='walk', expr='calm', view='rp1_ext', mood='calm'),
+        S('rhouseext', fr='waist', cm='push', hero=True, pose='look', expr='fear', tag=True, view='rp1_midnight', mood='unease'),
     ],
     [
-        S('rhalldad', fr='wide', cm='pull', pose='idle', expr='smile', view='home', mood='calm'),
-        S('rhalldad', fr='waist', cm='push', pose='look', expr='smile', view='dad', mood='calm'),
+        S('rupstairsroom', fr='wide', cm='orbit', boy=True, pose='look', expr='fear', open=0.05, act='closet:approach', tag=True, view='rp1_upstairs', mood='dread'),
+        S('rupstairsroom', fr='waist', cm='push', boy=False, open=0.22, rightOpen=0.18, act='closet:grip', view='rp1_closets', mood='dread'),
+        S('rupstairsroom', fr='detail', cm='tilt', boy=False, open=0.35, act='closet:open', view='rp1_window', mood='dread'),
     ],
     [
-        S('rstudio', fr='wide', cm='truck', pose='sit', expr='smile', view='halloween', mood='unease'),
-        S('rbloodkit', fr='detail', cm='push', pose='sit', expr='determined', view='latex', mood='unease'),
+        S('rgorillaroom', fr='wide', cm='reveal', boy=False, view='rp1_g1', mood='calm'),
+        S('rgorillaroom', fr='waist', cm='spiral', boy=False, ang='dutch', view='rp1_g2', mood='calm'),
+        S('rgorillaroom', fr='bust', cm='pull', boy=False, view='rp1_g3', mood='unease'),
     ],
     [
-        S('rbloodkit', fr='wide', cm='reveal', pose='reach', expr='calm', view='tables', mood='unease'),
-        S('rstudio', fr='waist', cm='orbit', pose='point', expr='determined', view='teacher', mood='unease'),
-    ],
-    # 10-12 Going wild with stage blood + mirror check
-    [
-        S('rbloodkit', fr='bust', cm='orbit', pose='sit', expr='smile', view='overboard', mood='dread'),
-        S('rbloodkit', fr='detail', cm='truck', pose='sit', expr='shock', view='drops', mood='dread'),
-        S('rstudio', fr='wide', cm='push', pose='idle', expr='shock', view='wild', mood='dread'),
+        S('rgorillaroom', fr='waist', cm='push', boy=True, pose='cheer', expr='smile', tag=True, view='rp1_jungle', mood='calm'),
+        S('rgorillaroom', fr='close', cm='orbit', boy=True, pose='idle', expr='smile', view='rp1_laugh', mood='calm'),
     ],
     [
-        S('rbloodkit', fr='wide', cm='arc', pose='scream', expr='shock', view='pour', mood='dread', scare='riser', scareAt=0.5),
-        S('rbloodkit', fr='waist', cm='pull', pose='look', expr='fear', view='sleeve', mood='dread'),
-        S('rstudio', fr='bust', cm='drop', pose='scream', expr='fear', view='stained', mood='dread'),
+        S('rboybed', fr='wide', cm='crane', pose='sleep', expr='fear', lamp=0.2, act='closet:peek', view='rp1_heavy', mood='dread'),
+        S('rupstairsroom', fr='waist', cm='drop', boy=False, open=0.12, view='rp1_ceiling', mood='dread', scare='door_slam', scareAt=0.5),
     ],
     [
-        S('rstudio', fr='close', cm='push', pose='scream', expr='shock', view='mirror', mood='dread'),
-        S('rbloodkit', fr='bust', cm='reveal', pose='idle', expr='smile', view='bulbs', mood='dread'),
-    ],
-    # 13-15 Campus Police Stop
-    [
-        S('rroadstop', fr='wide', cm='truck', pose='walk', expr='determined', view='flash', mood='dread'),
-        S('rroadstop', fr='waist', cm='push', pose='idle', expr='calm', view='rear', mood='dread'),
+        S('rboybed', fr='close', cm='crash', pose='cower', expr='shock', lamp=0.12, thump=True, tag=True, view='rp1_thump1', mood='terror', scare='thud', scareAt=0.4),
+        S('rboybed', fr='bust', cm='creep', pose='cower', expr='fear', lamp=0.12, view='rp1_awake', mood='terror'),
     ],
     [
-        S('rroadstop', fr='bust', cm='arc', pose='point', expr='shock', view='cop', mood='dread'),
-        S('rroadstop', fr='wide', cm='reveal', pose='raise', expr='fear', view='curb', mood='unease'),
+        S('rupstairsroom', fr='wide', cm='truck', boy=False, shadow=True, open=0.18, thump=True, view='rp1_drag1', mood='terror'),
+        S('rupstairsroom', fr='detail', cm='pan', boy=False, open=0.14, thump=True, view='rp1_drag2', mood='dread'),
     ],
     [
-        S('rroadstop', fr='waist', cm='orbit', pose='idle', expr='smile', view='waveon', mood='calm'),
-        S('rroadstop', fr='close', cm='pull', pose='look', expr='smile', view='clear', mood='calm'),
-    ],
-    # 16-20 Home with Dad until 2:45
-    [
-        S('rhalldad', fr='wide', cm='arc', pose='idle', expr='smile', view='return', mood='calm'),
-        S('rhalldad', fr='bust', cm='drop', pose='scream', expr='smile', view='costume', mood='calm'),
+        S('rhalltalk', fr='wide', cm='orbit', pose='point', expr='fear', gpose='idle', gexpr='smile', view='rp1_gp1', mood='unease'),
+        S('rhalltalk', fr='waist', cm='push', pose='idle', expr='sad', gpose='point', gexpr='calm', view='rp1_gp2', mood='calm'),
     ],
     [
-        S('rhalldad', fr='waist', cm='orbit', pose='point', expr='shock', view='laugh', mood='calm'),
+        S('rboybed', fr='wide', cm='pull', inBed=True, pose='sleep', expr='fear', lamp=0.15, act='bed:approach', view='rp1_backbed', mood='dread'),
+        S('rboybed', fr='bust', cm='push', pose='cower', expr='fear', lamp=0.1, act='bed:sit', view='rp1_ears', mood='dread'),
     ],
     [
-        S('rhalldad', fr='wide', cm='crane', pose='look', expr='smile', view='clock', mood='unease'),
-        S('rhalldad', fr='bust', cm='push', pose='idle', expr='determined', view='plan', mood='unease'),
+        S('rstaircase', fr='wide', cm='creep', pulse=1, stepText='HEADING OUT', ang='dutch', view='rp1_headout', mood='terror', scare='floorboard', scareAt=0.3),
+        S('rboybed', fr='waist', cm='crash', pose='sit', expr='shock', door=0.3, lamp=0.12, act='door:approach', view='rp1_situp', mood='terror'),
     ],
     [
-        S('rkidsdevil', fr='wide', cm='pull', pose='cheer', expr='smile', view='kids', mood='calm'),
-        S('rkidsdevil', fr='waist', cm='arc', pose='idle', expr='smile', view='class', mood='calm'),
+        S('rstaircase', fr='wide', cm='drop', pulse=1, tag=True, tagText='1... 2... 3... 4... 5', view='rp1_five', mood='terror', scare='footstep', scareAt=0.2),
+        S('rstaircase', fr='detail', cm='hold', pulse=0, tag=True, tagText='SILENCE...', view='rp1_silence', mood='terror', scare='silence', scareAt=0.8),
     ],
     [
-        S('rdoorapproach', fr='wide', cm='orbit', pose='scream', expr='smile', view='shuffle', mood='unease'),
-        S('rhalldad', fr='waist', cm='creep', pose='walk', expr='smile', view='hall_walk', mood='unease'),
-    ],
-    # 21-24 The 2:45 Knock & Zombie Opening (4 act=door steps!)
-    [
-        S('rdoorapproach', fr='waist', cm='creep', pose='walk', expr='determined', act='door:approach', view='knock', mood='dread', scare='knock', scareAt=0.4),
-        S('rdoorapproach', fr='bust', cm='push', pose='look', expr='calm', act='door:approach', view='echo', mood='dread'),
+        S('rstaircase', fr='waist', cm='crash', lower=True, pulse=1, tag=True, tagText='6... 7... 8... 9... 10', view='rp1_ten', mood='terror', scare='hit', scareAt=0.5),
+        S('rstaircase', fr='detail', cm='push', lower=True, pulse=1, stepText='6  7  8  9  10', view='rp1_lower', mood='terror'),
     ],
     [
-        S('rdoorapproach', fr='detail', cm='truck', pose='idle', expr='shock', act='door:approach', view='window', mood='dread'),
-        S('rporchdoor', fr='wide', cm='pull', pose='idle', expr='calm', act='door:approach', open=0.0, view='outside_wait', mood='dread'),
+        S('rstaircase', fr='wide', cm='pull', lower=True, boy=True, pulse=1, door=0.25, view='rp1_cliff', mood='terror'),
+        S('rguncabinet', fr='waist', cm='creep', scratch=0, lamp=0.1, door=0.2, pose='cower', expr='shock', view='rp1_doorstop', mood='terror'),
+    ],
+
+    # 18-32: Part 2 - Recap, Gun Cabinet Scratching, Bedsheet Fort, Morning Twist, Final Shadow
+    [
+        S('rstaircase', fr='wide', cm='reveal', lower=True, boy=True, pulse=1, ang='low', view='rp2_recap', mood='dread', scare='floorboard', scareAt=0.3),
+        S('rboybed', fr='waist', cm='push', pose='cower', expr='shock', lamp=0.1, view='rp2_recap2', mood='dread'),
     ],
     [
-        S('rdoorgrip', fr='detail', cm='push', pose='reach', expr='scream', act='door:grip', view='handle', mood='dread'),
-        S('rporchdoor', fr='waist', cm='reveal', pose='reach', expr='scream', act='door:open', open=0.85, mood='terror', scare='jumpscare', scareAt=0.8),
-        S('rzombiedrag', fr='bust', cm='crash', pose='scream', expr='scream', act='door:through', view='brains', mood='terror'),
+        S('rboybed', fr='close', cm='creep', pose='cower', expr='fear', lamp=0.08, act='bed:crawl', view='rp2_blanket', mood='terror', scare='metal', scareAt=0.4),
+        S('rguncabinet', fr='detail', cm='crash', detailOnly=True, scratch=0.35, lamp=0.14, view='rp2_slice', mood='terror'),
     ],
     [
-        S('rporchdoor', fr='wide', cm='arc', pose='cover', expr='fear', open=0.95, view='bags', mood='terror'),
-        S('rporchdoor', fr='close', cm='push', pose='recoil', expr='shock', open=0.95, view='stare', mood='terror'),
-    ],
-    # 25-29 Bolting, kids arrive, "home of the devil"
-    [
-        S('rboltaway', fr='wide', cm='truck', pose='run', expr='fear', view='steps2', mood='terror'),
-        S('rboltaway', fr='waist', cm='pull', pose='run', expr='shock', view='bikes', mood='dread'),
+        S('rguncabinet', fr='wide', cm='reveal', scratch=0.65, lamp=0.2, tag=True, pose='cower', expr='shock', view='rp2_cabinet', mood='terror'),
+        S('rguncabinet', fr='waist', cm='push', detailOnly=True, scratch=0.75, lamp=0.22, ang='low', view='rp2_corner', mood='terror'),
     ],
     [
-        S('rboltaway', fr='bust', cm='orbit', pose='idle', expr='shock', view='corner', mood='dread'),
-        S('rboltaway', fr='wide', cm='pull', pose='look', expr='shock', view='frozen', mood='unease'),
+        S('rguncabinet', fr='detail', cm='tilt', detailOnly=True, scratch=1.0, lamp=0.25, view='rp2_claws', mood='terror', scare='riser_fast', scareAt=0.2),
+        S('rguncabinet', fr='bust', cm='orbit', scratch=1.0, lamp=0.2, pose='cower', expr='fear', view='rp2_glass', mood='terror'),
     ],
     [
-        S('rkidsdevil', fr='wide', cm='truck', pose='walk', expr='smile', view='arrival', mood='calm'),
-        S('rkidsdevil', fr='waist', cm='push', pose='cheer', expr='smile', view='curb', mood='calm'),
+        S('rguncabinet', fr='close', cm='crash', scratch=1.0, lamp=0.3, pose='scream', expr='scream', ang='low', act='door:grip', view='rp2_scream', mood='terror', scare='jumpscare', scareAt=0.5),
+        S('rboybed', fr='wide', cm='pull', pose='scream', expr='scream', door=0.45, lamp=0.3, view='rp2_yell', mood='terror'),
     ],
     [
-        S('rkidsdevil', fr='bust', cm='orbit', pose='point', expr='fear', view='cross', mood='unease'),
-        S('rkidsdevil', fr='wide', cm='crane', pose='look', expr='fear', view='street', mood='unease'),
+        S('rguncabinet', fr='wide', cm='reveal', grandpa=True, scratch=0.5, lamp=0.65, door=0.9, act='door:open', pose='cower', expr='fear', view='rp2_gprush', mood='calm'),
+        S('rguncabinet', fr='waist', cm='truck', grandpa=True, scratch=0.2, lamp=0.7, act='door:through', pose='idle', expr='fear', view='rp2_locked', mood='calm'),
     ],
     [
-        S('rkidsdevil', fr='close', cm='push', pose='point', expr='shock', view='devil', mood='dread'),
-        S('rporchdoor', fr='waist', cm='orbit', pose='look', expr='fear', open=0.25, view='avoid', mood='dread'),
+        S('runderbed', fr='wide', cm='crane', pose='crouch', expr='determined', act='bed:hide', tag=True, view='rp2_fort1', mood='calm'),
+        S('runderbed', fr='waist', cm='orbit', pose='cower', expr='smile', view='rp2_fort2', mood='calm'),
     ],
-    # 30-31 Credit + Closing question card
     [
-        S('rporchdoor', fr='waist', cm='pull', pose='idle', expr='smile', open=0.45, view='credit', mood='calm'),
-        S('rboltaway', fr='wide', cm='arc', pose='idle', expr='smile', view='end', mood='calm'),
+        S('runderbed', fr='bust', cm='push', pose='sit', expr='determined', view='rp2_phones', mood='calm'),
+        S('runderbed', fr='close', cm='pull', pose='idle', expr='smile', view='rp2_burrito', mood='calm'),
+    ],
+    [
+        S('rmorningtwist', fr='wide', cm='reveal', pose='sit', expr='smile', view='rp2_morning', mood='calm'),
+        S('rmorningtwist', fr='waist', cm='truck', pose='sit', expr='calm', view='rp2_gplaugh', mood='calm'),
+    ],
+    [
+        S('rmorningtwist', fr='bust', cm='push', pose='sit', expr='shock', view='rp2_gmsay', mood='unease', scare='clue', scareAt=0.5),
+        S('rmorningtwist', fr='wide', cm='orbit', pose='sit', expr='shock', tag=True, view='rp2_cousin', mood='dread'),
+    ],
+    [
+        S('rmorningtwist', fr='close', cm='crash', pose='sit', expr='shock', ang='dutch', view='rp2_cold', mood='terror', scare='reveal', scareAt=0.2),
+        S('rmorningtwist', fr='waist', cm='pull', pose='idle', expr='fear', view='rp2_cold2', mood='dread'),
+    ],
+    [
+        S('rreveal', fr='wide', beat='dark', view='rp2_closetopen', mood='terror', scare='door', scareAt=0.3),
+        S('rreveal', fr='bust', beat='loom', view='rp2_shadow', mood='terror'),
+    ],
+    [
+        S('rhouseext', fr='wide', cm='pull', hero=True, pose='idle', expr='fear', view='rp2_credit', mood='dread'),
+        S('rupstairsroom', fr='waist', cm='orbit', boy=False, shadow=True, open=0.35, view='rp2_credit2', mood='dread'),
+    ],
+    [
+        S('rreveal', fr='close', beat='sockets', view='rp2_whowalk', mood='terror'),
     ],
     [
         S('rqcard'),

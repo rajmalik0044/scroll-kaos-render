@@ -1,0 +1,13 @@
+[
+  ["rhouseext", {}, 1.0, 3.0],
+  ["rupstairsroom", {"boy": true}, 1.0, 3.0],
+  ["rgorillaroom", {"boy": true}, 1.0, 3.0],
+  ["rboybed", {}, 1.0, 3.0],
+  ["rhalltalk", {}, 1.0, 3.0],
+  ["rstaircase", {"pulse": 1}, 1.0, 3.0],
+  ["rguncabinet", {"scratch": 1, "grandpa": true}, 1.0, 3.0],
+  ["runderbed", {}, 1.0, 3.0],
+  ["rmorningtwist", {}, 1.0, 3.0],
+  ["rreveal", {"beat": "loom"}, 1.0, 3.0],
+  ["rqcard", {}, 1.0, 3.0]
+]

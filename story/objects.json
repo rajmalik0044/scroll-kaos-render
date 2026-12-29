@@ -1,70 +1,91 @@
 [
   {
-    "name": "the front door and frame",
-    "words": ["door", "doors", "handle"],
-    "file": "src/DevilsDoor.tsx",
-    "component": "FrontDoor",
-    "detail": "panelled timber front door with brass handle, knocker, peephole, doorframe trim, and porch threshold swinging smoothly open"
+    "name": "the tall wooden closets",
+    "words": ["closet", "closets"],
+    "file": "src/GrandmaHouse.tsx",
+    "component": "OakCloset",
+    "detail": "tall double-door antique oak wardrobe with cornice molding, recessed panels, brass handles, swinging doors, and dark interior cavity"
   },
   {
-    "name": "the porch window and studio window",
-    "words": ["window", "windows"],
-    "file": "src/DevilsDoor.tsx",
-    "component": "HouseWindow",
-    "detail": "mullioned glass window with wooden frame, sill, warm interior glow, and gently swaying sheer curtains"
+    "name": "Grandpa's locked wooden gun cabinet",
+    "words": ["cabinet", "glass", "lock"],
+    "file": "src/GrandmaHouse.tsx",
+    "component": "GunCabinet",
+    "detail": "corner walnut gun cabinet with crown trim, lower locked drawer, glass front pane, brass lock, interior rifle stocks, and animated claw scratch marks"
   },
   {
-    "name": "the stage blood bottle and theatrical stains",
-    "words": ["blood", "red", "bottle", "bottles"],
-    "file": "src/DevilsDoor.tsx",
-    "component": "StageBloodProps",
-    "detail": "Fleet Street stage-blood bottle with red label, pump cap, brush jar, and theatrical crimson stains/smears on props and doorstep (fake stage makeup, no wounds)"
+    "name": "the bedroom bed, blanket, quilt, pillow, and sheet fort",
+    "words": ["bed", "blanket", "quilt", "pillow", "mattress", "sheet"],
+    "file": "src/GrandmaHouse.tsx",
+    "component": "QuiltBed",
+    "detail": "carved oak post bed with thick mattress, pillow, patchwork quilt with red accent stripe, breathing sleeper bump, and draped side bedsheet fort"
   },
   {
-    "name": "the theatre makeup station",
-    "words": ["table", "chair", "mirror"],
-    "file": "src/DevilsDoor.tsx",
-    "component": "MakeupStation",
-    "detail": "dressing table with glowing vanity mirror bulbs, makeup stool, brush cup, palette tray, and open stage-blood kit"
+    "name": "the boy's headphones",
+    "words": ["headphones"],
+    "file": "src/GrandmaHouse.tsx",
+    "component": "BoyHeadphones",
+    "detail": "over-ear padded headphones with curved headband, cushioned earcups, and pulsing red indicator LED"
   },
   {
-    "name": "the campus police car and hero sedan",
-    "words": ["car", "lights", "light"],
-    "file": "src/DevilsDoor.tsx",
-    "component": "RoadCars",
-    "detail": "parked student sedan and campus officer cruiser with roof red-blue lightbar, headlights, wheels, windshield, and streetlamps"
+    "name": "the antique hall grandfather clock",
+    "words": ["clock"],
+    "file": "src/GrandmaHouse.tsx",
+    "component": "HallClock",
+    "detail": "tall grandfather clock with pediment, glass pendulum door, ticking clock hand, and swinging brass pendulum"
   },
   {
-    "name": "the hallway wall clock",
-    "words": ["clock", "2:45"],
-    "file": "src/DevilsDoor.tsx",
-    "component": "WallClock",
-    "detail": "round hallway clock reading 2:45 with brass bezel, glass cover, ticking second hand, and red minute marker"
+    "name": "the two-flight wooden staircase",
+    "words": ["stairs", "staircase"],
+    "file": "src/GrandmaHouse.tsx",
+    "component": "WoodenStaircase",
+    "detail": "two-flight dark oak staircase with upper 5 steps, middle landing, lower 5 steps, crimson runner rug, and wooden handrails"
   },
   {
-    "name": "the solicitors' bicycles",
-    "words": ["bike", "bikes"],
-    "file": "src/DevilsDoor.tsx",
-    "component": "SolicitorBike",
-    "detail": "two-wheeled bicycle with steel frame, handlebars, saddle, spinning spokes, and front wire basket"
+    "name": "the mullioned windows and curtains",
+    "words": ["window", "curtain"],
+    "file": "src/GrandmaHouse.tsx",
+    "component": "HouseWindowCurtain",
+    "detail": "tall mullioned window with wooden sill, crossbars, softly swaying lace curtains, and moonlight or morning light shaft"
   },
   {
-    "name": "the pamphlet satchels and booklets",
-    "words": ["bag", "bags"],
-    "file": "src/DevilsDoor.tsx",
-    "component": "PamphletBag",
-    "detail": "dark leather shoulder satchel with brass buckle, strap, and stacked paper pamphlet booklets tucked inside"
+    "name": "the wooden bedroom and closet doors",
+    "words": ["door", "doors"],
+    "file": "src/GrandmaHouse.tsx",
+    "component": "OakDoor",
+    "detail": "panelled oak door with doorframe casing, brass doorknob, dark hallway interior, and smooth hinge rotation"
   },
   {
-    "name": "the suburban house, porch, hallway, and street",
-    "words": ["house", "home", "hall", "floorboards", "street", "porch", "road"],
-    "file": "src/DevilsDoor.tsx",
-    "component": "SuburbanFront",
-    "detail": "layered clapboard house facade with steps, railing, porch lantern, yard fence, autumn trees, oak floorboards inside, asphalt street, and distant silhouettes"
+    "name": "the wall portraits and family pictures",
+    "words": ["picture"],
+    "file": "src/GrandmaHouse.tsx",
+    "component": "WallPortrait",
+    "detail": "slightly crooked framed vintage portrait hanging on the timber wall with subtle gentle sway"
   },
   {
-    "name": "cross and well (non-object words in script)",
-    "words": ["cross", "well"],
-    "skip": "verb ('cross the street') and comment phrasing, not physical props"
+    "name": "the bedside lamp and Grandpa's flashlight",
+    "words": ["lamp", "light", "flashlight"],
+    "file": "src/GrandmaHouse.tsx",
+    "component": "GrandmaLampFlashlight",
+    "detail": "flickering antique brass bedside lamp with glowing shade and handheld metal flashlight casting a bright volumetric beam"
+  },
+  {
+    "name": "the morning tea table and ceramic mugs",
+    "words": ["table", "mug"],
+    "file": "src/GrandmaHouse.tsx",
+    "component": "TeaSetTable",
+    "detail": "oak living room coffee table holding a wooden tray, porcelain teapot with red lid, and two ceramic tea mugs"
+  },
+  {
+    "name": "grandma's two-story haunted farmhouse, rooms, floorboards, walls, ceiling, and trees",
+    "words": ["house", "floorboards", "hall", "hallway", "wall", "walls", "ceiling", "trees"],
+    "file": "src/GrandmaHouse.tsx",
+    "component": "HouseExterior",
+    "detail": "two-story clapboard farmhouse with wrap-around porch, glowing upstairs window, wooden fence, autumn trees, and detailed plank-walled interiors"
+  },
+  {
+    "name": "blood (idiom in script)",
+    "words": ["blood"],
+    "skip": "figure of speech ('my blood ran cold') in script_reel.py; no blood is shown in this story"
   }
 ]
