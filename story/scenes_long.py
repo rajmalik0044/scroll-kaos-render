@@ -26,7 +26,7 @@ SC = [
     ],
     # 4 TEASER cut line (1.53s -> 1 shot)
     [
-        S('porchshock', fr='close', cm='drop', pose='idle', expr='fear', view='cut', mood='unease'),
+        S('porchshock', fr='close', cm='drop', pose='idle', expr='fear', view='cut', mood='unease', tr='cut'),
     ],
     # 5 Theatre Class (4.00s -> 1 shot)
     [
@@ -59,7 +59,7 @@ SC = [
     ],
     # 11 Checked the mirror (3.51s -> 1 shot)
     [
-        S('mirrorcheck', fr='close', cm='orbit', pose='scream', expr='fear', view='glass', mood='dread'),
+        S('mirrorcheck', fr='close', cm='orbit', pose='scream', expr='fear', view='glass', mood='dread', tr='cut'),
         S('mirrorcheck', fr='bust', cm='pull', pose='look', expr='smile', view='side', mood='dread'),
     ],
     # 12 Pulled Over - flashing lights (3.20s -> 1 shot)
@@ -73,7 +73,7 @@ SC = [
     ],
     # 14 Cop speaks (4.34s -> 2 shots)
     [
-        S('roadstop', fr='waist', cm='arc', pose='point', expr='shock', view='officer', mood='unease'),
+        S('roadstop', fr='waist', cm='arc', pose='point', expr='shock', view='officer', mood='unease', tr='cut'),
         S('roadstop', fr='bust', cm='orbit', pose='raise', expr='smile', view='driver', mood='unease'),
     ],
     # 15 Wait For The Kids - made it home (3.29s -> 1 shot)
@@ -92,12 +92,12 @@ SC = [
     ],
     # 18 Zombie prank plan (4.58s -> 2 shots)
     [
-        S('halldad', fr='bust', cm='drop', pose='scream', expr='smile', view='rehearse', mood='unease'),
+        S('halldad', fr='bust', cm='drop', pose='scream', expr='smile', view='rehearse', mood='unease', tr='cut'),
         S('doorapproach', fr='wide', cm='pull', pose='idle', expr='smile', view='hallend', mood='unease'),
     ],
     # 19 Clock 2:45 + three sharp knocks (3.97s -> 1 shot)
     [
-        S('clockshot', fr='detail', cm='push', pose='idle', expr='shock', view='face', mood='dread', scare='knock', scareAt=1.2),
+        S('clockshot', fr='detail', cm='push', pose='idle', expr='shock', view='face', mood='dread', scare='knock', scareAt=1.2, tr='cut'),
         S('doorapproach', fr='waist', cm='creep', pose='walk', expr='determined', act='door:approach', mood='dread'),
     ],
     # 20 Did not check window (1.75s -> 1 shot)
