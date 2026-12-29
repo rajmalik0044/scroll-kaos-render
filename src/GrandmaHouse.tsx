@@ -457,12 +457,12 @@ export const GorillaModel: React.FC<{ at?: V3; rot?: number; t: number }> = ({ a
 /** 1. Two-story old grandmother's farmhouse exterior at night */
 export const HouseExterior: React.FC<{ t: number; upstairsLit?: boolean }> = ({ t, upstairsLit = true }) => (
   <group>
-    <Night t={t} density={0.018} amb={0.55} moonI={1.4} rim={0.55} fill={0.45} fog={KIT.fog} />
-    <Ground flat={24} c="#1a221d" />
+    <Night t={t} density={0.014} amb={0.84} moonI={1.9} hemi={1.15} rim={0.75} fill={0.65} fog="#22303c" />
+    <Ground flat={24} c="#27342c" />
     <group position={[0, 0, -3.5]}>
       {/* ground floor & second story clapboard */}
-      <mesh position={[0, 1.4, 0]} material={M('#48504a')} geometry={RBOX(7.8, 2.8, 5.6, 0.04)} />
-      <mesh position={[0, 3.85, 0]} material={M('#3d4540')} geometry={RBOX(7.0, 2.3, 5.0, 0.04)} />
+      <mesh position={[0, 1.4, 0]} material={M('#5d6860')} geometry={RBOX(7.8, 2.8, 5.6, 0.04)} />
+      <mesh position={[0, 3.85, 0]} material={M('#505b54')} geometry={RBOX(7.0, 2.3, 5.0, 0.04)} />
       {/* gabled roof + chimney */}
       <mesh position={[0, 5.55, 0]} rotation={[0, Math.PI / 4, 0]} material={M('#24292b')}><coneGeometry args={[5.4, 1.65, 4]} /></mesh>
       <mesh position={[2.2, 5.4, -1.0]} material={M('#3a3634')} geometry={RBOX(0.6, 1.7, 0.6, 0.02)} />
@@ -507,8 +507,8 @@ export const UpstairsBedroom: React.FC<{
   lamp?: number;
 }> = ({ t, leftOpen = 0, rightOpen = 0, lamp = 0 }) => (
   <group>
-    <Night t={t} indoor density={0.028} amb={0.62} moonI={1.0} rim={0.55} fill={0.4} disc={null} stars={false} fog={KIT.fog} />
-    <Room w={6.2} d={7.0} h={3.0} wall="plank" wallC={KIT.wall} floorC="#4a3a2c" t={t} window={null} beams />
+    <Night t={t} indoor density={0.022} amb={0.88} moonI={1.6} hemi={1.1} rim={0.7} fill={0.6} disc={null} stars={false} fog="#22303c" />
+    <Room w={6.2} d={7.0} h={3.0} wall="plank" wallC="#68766b" floorC="#5a4738" t={t} window={null} beams />
     <HouseWindowCurtain at={[0, 1.55, -3.44]} w={1.15} h={1.55} t={t} />
     <OakCloset at={[-2.35, 0, -0.55]} rot={Math.PI / 2} open={leftOpen} t={t} glow={leftOpen > 0.08} />
     <OakCloset at={[2.35, 0, -0.55]} rot={-Math.PI / 2} open={rightOpen} t={t} glow={rightOpen > 0.08} />
@@ -533,14 +533,16 @@ export const DownstairsBedroom: React.FC<{
   bump?: number;
   sheetFort?: boolean;
   flashOn?: boolean;
-}> = ({ t, lamp = 0.8, doorOpen = 0, scratch = 0, bump = 0, sheetFort = false, flashOn = false }) => (
+}> = ({ t, lamp = 0.8, doorOpen = 0, scratch = 0, bump = 0, sheetFort = false, flashOn = false }) => {
+  const safeLamp = Math.max(0.42, lamp);
+  return (
   <group>
-    <Night t={t} indoor density={0.025} amb={0.65} moonI={0.9} rim={0.5} fill={0.4} disc={null} stars={false} fog={KIT.fog} />
-    <Room w={6.4} d={6.0} h={2.9} wall="plank" wallC="#545e56" floorC="#503d2e" t={t} window={null} beams />
+    <Night t={t} indoor density={0.02} amb={0.9} moonI={1.5} hemi={1.1} rim={0.7} fill={0.6} disc={null} stars={false} fog="#22303c" />
+    <Room w={6.4} d={6.0} h={2.9} wall="plank" wallC="#637065" floorC="#5e4937" t={t} window={null} beams />
     <HouseWindowCurtain at={[-1.4, 1.5, -2.94]} w={1.0} h={1.35} t={t} />
     <QuiltBed at={[-1.15, 0, 0.15]} t={t} bump={bump} sheetFort={sheetFort} />
     <Nightstand at={[-2.35, 0, -0.55]} t={t} lamp={false} seed={5} />
-    <GrandmaLampFlashlight lampAt={[-2.35, 0.62, -0.55]} lampOn={lamp} flashOn={flashOn} flashAt={[0.7, 1.15, 1.3]} flashRot={[0, -0.5, 0]} t={t} />
+    <GrandmaLampFlashlight lampAt={[-2.35, 0.62, -0.55]} lampOn={safeLamp} flashOn={flashOn} flashAt={[0.7, 1.15, 1.3]} flashRot={[0, -0.5, 0]} t={t} />
     <GunCabinet at={[2.15, 0, -2.35]} rot={-0.38} scratch={scratch} t={t} />
     <OakDoor at={[1.45, 0, 2.94]} rot={Math.PI} open={doorOpen} lit={0.7} t={t} />
     <Rug at={[0.35, 0, 0.9]} w={2.2} d={1.6} c="#3e4742" c2={KIT.red} />
@@ -553,7 +555,8 @@ export const DownstairsBedroom: React.FC<{
     {scratch > 0.1 && <SoundTag at={[1.95, 1.65, -2.1]} text="SCRATCH!" t={t} />}
     {scratch > 0.1 && <pointLight position={[1.7, 1.4, -1.7]} intensity={1.8} distance={4} color={KIT.cold} />}
   </group>
-);
+  );
+};
 
 /** 4. Dark two-flight wooden staircase & hallway with grandfather clock */
 export const StaircaseHall: React.FC<{
@@ -563,10 +566,11 @@ export const StaircaseHall: React.FC<{
   stepText?: string;
 }> = ({ t, doorOpen = 0.25, stepPulse = 0, stepText }) => (
   <group>
-    <Night t={t} indoor density={0.025} amb={0.58} moonI={0.85} rim={0.5} fill={0.35} disc={null} stars={false} fog={KIT.fog} />
-    <Room w={6.2} d={6.4} h={4.1} wall="plank" wallC="#4d5750" floorC="#473628" t={t} window={null} beams />
+    <Night t={t} indoor density={0.02} amb={0.95} moonI={1.6} hemi={1.2} rim={0.75} fill={0.65} disc={null} stars={false} fog="#22303c" />
+    <Room w={6.2} d={6.4} h={4.1} wall="plank" wallC="#616e64" floorC="#5a4534" t={t} window={null} beams />
     <WoodenStaircase at={[-0.7, 0, -0.2]} t={t} />
-    <pointLight position={[-0.7, 2.35, -0.3]} intensity={2.2} distance={6.5} color={KIT.warm} />
+    <pointLight position={[-0.7, 2.55, -0.1]} intensity={3.8} distance={9} color={KIT.warm} />
+    <pointLight position={[0.4, 2.2, 1.8]} intensity={2.2} distance={8} color={KIT.cold} />
     <HallClock at={[2.1, 0, -2.4]} rot={-0.3} t={t} />
     <OakDoor at={[1.85, 0, 2.95]} rot={Math.PI} open={doorOpen} lit={0.6} t={t} />
     <HouseWindowCurtain at={[-2.0, 2.5, -3.14]} w={0.95} h={1.25} t={t} />
@@ -576,7 +580,7 @@ export const StaircaseHall: React.FC<{
     <Table at={[2.1, 0, 0.6]} rot={-Math.PI / 2} w={1.1} d={0.55} h={0.75} c={KIT.wood} />
     <Clutter t={t} area={[1.7, 2.5, 0.2, 1.0]} y={0.79} n={6} seed={9} kinds={['candle', 'frame', 'books', 'cup']} />
     <Clutter t={t} area={[-2.2, 2.1, 0.5, 2.4]} y={0} n={9} seed={19} kinds={['shoe', 'box', 'plant', 'books']} />
-    <GrandmaLampFlashlight lampAt={[2.1, 0.79, 0.6]} lampOn={0.55} t={t} />
+    <GrandmaLampFlashlight lampAt={[2.1, 0.79, 0.6]} lampOn={1.0} t={t} />
     {stepPulse > 0 && <Pulse at={[-0.7, 1.25, -0.45]} t={t} r={1.1} c={KIT.red} />}
     {stepText && <SoundTag at={[-0.7, 1.75, -0.35]} text={stepText} t={t} />}
   </group>
