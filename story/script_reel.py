@@ -1,47 +1,52 @@
 # Reel / Short script (9:16): ONE voice (narrator only) for Instagram Voice translation.
-# Long video is ~7 minutes -> 2 Reel parts under 3:00 each (~155s + ~155s = ~310s total).
-# Part 1 ends on a cliffhanger right outside the bedroom door; Part 2 opens with a one-line recap and ends on QUESTION.
+# Long video is < 5 minutes -> ONE Reel under 3:00 (target ~162-172 s).
 
 BEATS = [
     # 0-4: TEASER (~17 s, fast <= 2.2 s cuts)
-    ("Intro", "Every night at my grandma's old house, heavy footsteps walked across the upstairs floorboards."),
-    (None, "Thump, thump, thump, slowly crossing the narrow room above my bed."),
-    (None, "Yet the scariest part was not hearing them climb down the stairs."),
-    (None, "It was knowing that nobody had slept upstairs in years."),
+    ("Intro", "At twelve forty in the morning, slow fingernails began scratching across the outside of my car."),
+    (None, "Hidden behind dark roadside bushes, I looked in the rearview mirror and saw a shadow sprint into the trees."),
+    (None, "Around the next bend, another car waited with its driver's door hanging wide open in the fog."),
+    (None, "Who was standing outside my car while I slept?"),
     (None, "Let us go back to the beginning."),
 
-    # 5-14: Part 1 - The Mysterious House, Gorilla Legend, First Footsteps, Coming Downstairs
-    ("The Mysterious House", "Imagine staying at your grandma's creaky old farmhouse, where everything feels normal until midnight."),
-    (None, "My guest bedroom sat directly underneath a long, narrow upstairs bedroom with two tall wooden closets, one bed, and a window at the end."),
-    (None, "My grandparents joked that the previous owner's sons swore a giant gorilla used to climb out of that closet, dance wildly around the room, and vanish back inside."),
-    (None, "A gorilla when I came here to visit my grandparents, not move into a haunted jungle!"),
-    (None, "Still, when night fell, that upstairs ceiling felt awfully heavy above my head."),
-    (None, "Lying awake in the dark, I suddenly heard it: thump, thump, thump."),
-    (None, "Heavy footsteps dragged slowly from one end of the upstairs room to the other."),
-    (None, "I rushed out to wake my grandpa, but he yawned and told me it was just an old house cooling down."),
-    (None, "So I went back to bed and pulled the blanket tight around my ears."),
-    (None, "Minutes later, the footsteps started again, heading straight out onto the dark wooden staircase."),
-    (None, "One, two, three, four, five, then dead silence on the middle landing."),
-    (None, "I held my breath until the lower steps groaned: six, seven, eight, nine, ten."),
-    (None, "Whatever was upstairs was now standing on my floor, right outside my bedroom door."),
+    # 5-9: Scene 1 - Reunion & Forest Road
+    ("The Forest Road", "About two years ago, I spent a long evening at a family reunion before the night grew very late."),
+    (None, "Even though my family asked me to stay overnight, I had to report to the office early the next morning."),
+    (None, "So I grabbed my keys, climbed into my sedan, and started the two-hour drive back home."),
+    (None, "Tall trees and tangled bushes pressed close against the narrow highway under cold moonlight."),
+    (None, "Inspired by a chilling late-night highway story, retold in our own words with original artwork."),
 
-    # 18-32: Part 2 - Recap, Scratching Gun Cabinet, Funny Escape, Morning Twist, Final Closet Shadow
-    ("Part 2", "Last time, heavy footsteps came down the empty stairs and stopped right outside my bedroom door."),
-    (None, "I hid completely under my blanket as a sharp scratching noise sliced through the dark room."),
-    (None, "Peeking out, I spotted Grandpa's old wooden gun cabinet standing in the shadowy corner."),
-    (None, "Something unseen was dragging claws slowly down the front wood and glass."),
-    (None, "I tried to scream, but terror locked my throat until I finally yelled at the top of my lungs!"),
-    (None, "Grandpa rushed into the room with a flashlight, yet every corner was empty and the cabinet was still locked."),
-    (None, "So I did what any brave teenager would do: I hung a bedsheet down the side of my bed like a fort and slept underneath it."),
-    (None, "Wrapped inside a blanket burrito with my headphones on, even a ghost could not bother me there."),
-    (None, "The next morning in the sunny living room, Grandpa laughed and told Grandma what happened."),
-    (None, "Grandma smiled and said, oh that is silly, your cousin woke me up hearing footsteps upstairs too!"),
-    (None, "My blood ran cold: wait, my cousin heard them too?"),
-    (None, "Upstairs in that dark, narrow bedroom, one wooden closet door slowly cracks open in the shadows."),
-    (None, "Inspired by a chilling family horror-comedy tale, told in our own words."),
-    (None, "If nobody was sleeping upstairs, who was walking?"),
-    (None, "Would you sleep in this house?"),
+    # 10-14: Scene 2 - 11:22 PM Sleep Behind Bushes
+    ("Eleven Twenty-Two", "About forty-five minutes into the mist, heavy exhaustion suddenly slammed into my eyelids."),
+    (None, "There were no houses, no streetlights, and no safe parking spots anywhere along the dark shoulder."),
+    (None, "Finally, I pulled onto the damp grass and tucked my car behind thick bushes so passing drivers could not spot me."),
+    (None, "I killed the lights, leaned my seat back, and glanced down at the glowing dashboard clock."),
+    (None, "It read eleven twenty-two at night before I shut my eyes and drifted into a deep sleep."),
+
+    # 15-18: Scene 3 - 11:50 PM First Scratching
+    ("Eleven Fifty", "Later in the dark, a sharp scraping noise pulled me awake inside the quiet cabin."),
+    (None, "Scritch, scratch, scritch—like long fingernails dragging slowly down the car door and glass outside."),
+    (None, "The red clock read eleven fifty, then the noise stopped, so I blamed a wild forest animal and fell back asleep."),
+
+    # 19-23: Scene 4 - 12:40 AM Second Scratching & Shadow
+    ("Twelve Forty", "Not long after, the exact same scratching woke me again at twelve forty in the morning—louder and relentless."),
+    (None, "My pulse froze as I lifted my eyes toward the rearview mirror."),
+    (None, "Just then, a dark human shadow bolted away from my rear bumper and vanished into the trees."),
+    (None, "Remembering an old story about a man who scratches parked cars to ambush drivers, I twisted the key and sped back onto the road."),
+
+    # 24-28: Scene 5 - Around the Bend & Highway Chase
+    ("Around the Bend", "A hundred yards ahead, my headlights swept around a sharp curve and lit up a second car stopped on the shoulder."),
+    (None, "Its driver-side door stood wide open toward the asphalt, yet when I slowed down to peek inside, the front seat was completely empty."),
+    (None, "Then I checked my rearview mirror—and a terrifying man was sprinting straight at me through the fog!"),
+    (None, "He waved wildly and screamed at the top of his lungs for me to stop the car and get out right now!"),
+    (None, "Panic exploded in my chest as I floored the gas pedal and bolted down the empty highway without ever looking back."),
+
+    # 29-33: Ending
+    ("Dark Suspense", "After that night, I never saw that stranger again or learned why that other car's door hung open."),
+    (None, "One hard rule stayed burned into my memory forever: never sleep in your car beside a lonely forest road."),
+    (None, "Because while your eyes are shut, someone might already be standing outside watching you."),
+    (None, "Would you sleep beside a lonely forest road?"),
 ]
 
 TEASER_LAST_BEAT = 4
-QUESTION = "Would you sleep in this house?"
+QUESTION = "Would you sleep beside a lonely forest road?"

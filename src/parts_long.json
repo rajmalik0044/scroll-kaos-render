@@ -1,45 +1,33 @@
 {
  "name": "long",
  "fps": 30,
- "total_s": 416.824,
- "n": 3,
+ "total_s": 251.812,
+ "n": 2,
  "max_part_s": 180.0,
  "parts": [
   {
    "i": 1,
-   "of": 3,
+   "of": 2,
    "s": 0.0,
-   "e": 140.328,
-   "secs": 140.328,
+   "e": 135.564,
+   "secs": 135.564,
    "cut_reason": "start",
    "score": 0.0,
    "unit": 0,
    "a": 0,
-   "b": 4210
+   "b": 4067
   },
   {
    "i": 2,
-   "of": 3,
-   "s": 140.328,
-   "e": 291.131,
-   "secs": 150.803,
-   "cut_reason": "chapter 'The First Footsteps' starts, 0.48s pause, next line opens a new time",
-   "score": 8.52,
+   "of": 2,
+   "s": 135.564,
+   "e": 251.812,
+   "secs": 116.248,
+   "cut_reason": "chapter 'Twelve Forty' starts, 0.48s pause, the place changes",
+   "score": 8.12,
    "unit": 29,
-   "a": 4210,
-   "b": 8734
-  },
-  {
-   "i": 3,
-   "of": 3,
-   "s": 291.131,
-   "e": 416.824,
-   "secs": 125.693,
-   "cut_reason": "chapter 'The Funny Escape' starts, 0.48s pause, the place changes",
-   "score": 8.72,
-   "unit": 65,
-   "a": 8734,
-   "b": 12505
+   "a": 4067,
+   "b": 7554
   }
  ]
 }

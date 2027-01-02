@@ -1,7 +1,8 @@
 import React from 'react';
 import { AbsoluteFill } from 'remotion';
 
-// LOOK KIT "o": Carved cedarwood house-key plaque with brass grommet, aged parchment, and knotted crimson ribbon.
+// LOOK KIT "q": Weathered midnight steel highway mile-marker sign with reflective white trim, steel rivets,
+// and stamped red highway badge.
 // Contract: ChapterCard({ W, H, t, n, title, vertical }) where t = SECONDS since card started; visible 0..3 s.
 export const ChapterCard: React.FC<{ W: number; H: number; t: number; n: number; title: string; vertical?: boolean }> = ({
   W,
@@ -22,56 +23,56 @@ export const ChapterCard: React.FC<{ W: number; H: number; t: number; n: number;
   const h = sz * 0.72;
   const fs = h * 0.16 * (title.length > 18 ? 0.76 : title.length > 13 ? 0.88 : 1);
   return (
-    <AbsoluteFill style={{ background: `rgba(6,10,14,${0.58 * a})` }}>
+    <AbsoluteFill style={{ background: `rgba(5,9,14,${0.62 * a})` }}>
       <div
         style={{
           position: 'absolute',
           left: (W - w) / 2,
-          top: (H - h) / 2 + (1 - a) * 50,
+          top: (H - h) / 2 + (1 - a) * 44,
           width: w,
           height: h,
           opacity: a,
-          transform: `rotate(${-1.5 + (1 - a) * 2.5}deg)`,
+          transform: `rotate(${(1 - a) * 1.8 - 0.8}deg)`,
         }}
       >
-        <svg viewBox="0 0 560 300" style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', filter: 'drop-shadow(12px 16px 0 rgba(0,0,0,0.65))' }}>
-          {/* Cedarwood key-tag plaque with chamfered corners */}
-          <path d="M46,24 H514 L538,52 V248 L514,276 H46 L22,248 V52 Z" fill="#2d2219" stroke="#150f0a" strokeWidth={5} strokeLinejoin="round" />
-          {/* Brass keyhole grommet + crimson ribbon */}
-          <circle cx={68} cy={150} r={18} fill="#101418" stroke="#c8a24e" strokeWidth={5} />
-          <path d="M52,146 C18,128 8,92 34,74" stroke="#c82320" strokeWidth={7} fill="none" strokeLinecap="round" />
-          <path d="M52,154 C18,172 14,212 42,226" stroke="#c82320" strokeWidth={7} fill="none" strokeLinecap="round" />
-          {/* Aged parchment insert */}
-          <rect x={108} y={46} width={402} height={208} rx={6} fill="#dfd4ba" stroke="#7d6443" strokeWidth={3} />
-          <rect x={118} y={56} width={382} height={188} rx={3} fill="none" stroke="#a68d66" strokeWidth={1.5} />
-          <path d="M140,104 H478" stroke="#b39c76" strokeWidth={1.5} />
+        <svg viewBox="0 0 560 300" style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', filter: 'drop-shadow(10px 16px 0 rgba(0,0,0,0.7))' }}>
+          {/* Steel highway sign plate */}
+          <rect x={24} y={24} width={512} height={252} rx={22} fill="#18222a" stroke="#0c1116" strokeWidth={6} />
+          <rect x={36} y={36} width={488} height={228} rx={15} fill="none" stroke="#9ec6db" strokeWidth={3.5} strokeOpacity={0.85} />
+          {/* Red reflective milepost header strip */}
+          <rect x={54} y={50} width={452} height={42} rx={6} fill="#c41e1e" />
+          {/* Corner steel mounting bolts */}
+          <circle cx={60} cy={150} r={8} fill="#70808c" stroke="#0c1116" strokeWidth={2.5} />
+          <circle cx={500} cy={150} r={8} fill="#70808c" stroke="#0c1116" strokeWidth={2.5} />
+          {/* Subtle highway reflector divider */}
+          <path d="M90,236 H470" stroke="#4d5c68" strokeWidth={2} strokeDasharray="16 10" />
         </svg>
         <div
           style={{
             position: 'absolute',
-            left: '22%',
-            right: '11%',
-            top: '20%',
-            height: '14%',
+            left: '12%',
+            right: '12%',
+            top: '18.5%',
+            height: '13%',
             display: 'flex',
             alignItems: 'center',
             justifyContent: 'center',
             fontFamily: 'Lora',
             fontWeight: 700,
-            fontSize: fs * 0.44,
+            fontSize: fs * 0.43,
             letterSpacing: fs * 0.14,
-            color: '#c82320',
+            color: '#f4f0ea',
           }}
         >
-          CHAPTER {String(n).padStart(2, '0')}
+          MILE {String(n).padStart(2, '0')} · CHAPTER {String(n).padStart(2, '0')}
         </div>
         <div
           style={{
             position: 'absolute',
-            left: '22%',
-            right: '11%',
+            left: '14%',
+            right: '14%',
             top: '38%',
-            height: '44%',
+            height: '42%',
             display: 'flex',
             alignItems: 'center',
             justifyContent: 'center',
@@ -81,7 +82,7 @@ export const ChapterCard: React.FC<{ W: number; H: number; t: number; n: number;
             fontWeight: 700,
             fontSize: fs,
             lineHeight: 1.08,
-            color: '#1b1614',
+            color: '#eef3f6',
           }}
         >
           {title}

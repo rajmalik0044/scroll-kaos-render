@@ -1,41 +1,41 @@
 {
- "duration": 164.93283333333332,
+ "duration": 164.95025,
  "units": [
   {
    "i": 0,
    "beat": 0,
    "chapter": "Intro",
-   "text": "Every night at my grandma's old house, heavy footsteps walked across the upstairs floorboards.",
+   "text": "At twelve forty in the morning, slow fingernails began scratching across the outside of my car.",
    "who": "nar",
    "start": 0.0,
-   "end": 4.751
+   "end": 4.962
   },
   {
    "i": 1,
    "beat": 1,
    "chapter": null,
-   "text": "Thump, thump, thump, slowly crossing the narrow room above my bed.",
+   "text": "Hidden behind dark roadside bushes, I looked in the rearview mirror and saw a shadow sprint into the trees.",
    "who": "nar",
-   "start": 5.131,
-   "end": 9.605
+   "start": 5.342,
+   "end": 10.936
   },
   {
    "i": 2,
    "beat": 2,
    "chapter": null,
-   "text": "Yet the scariest part was not hearing them climb down the stairs.",
+   "text": "Around the next bend, another car waited with its driver's door hanging wide open in the fog.",
    "who": "nar",
-   "start": 9.985,
-   "end": 13.288
+   "start": 11.316,
+   "end": 16.16
   },
   {
    "i": 3,
    "beat": 3,
    "chapter": null,
-   "text": "It was knowing that nobody had slept upstairs in years.",
+   "text": "Who was standing outside my car while I slept?",
    "who": "nar",
-   "start": 13.668,
-   "end": 16.497
+   "start": 16.54,
+   "end": 18.993
   },
   {
    "i": 4,
@@ -43,260 +43,242 @@
    "chapter": null,
    "text": "Let us go back to the beginning.",
    "who": "nar",
-   "start": 16.877,
-   "end": 18.41
+   "start": 19.373,
+   "end": 20.904
   },
   {
    "i": 5,
    "beat": 5,
-   "chapter": "The Mysterious House",
-   "text": "Imagine staying at your grandma's creaky old farmhouse, where everything feels normal until midnight.",
+   "chapter": "The Forest Road",
+   "text": "About two years ago, I spent a long evening at a family reunion before the night grew very late.",
    "who": "nar",
-   "start": 18.89,
-   "end": 24.103
+   "start": 21.384,
+   "end": 26.526
   },
   {
    "i": 6,
    "beat": 6,
    "chapter": null,
-   "text": "My guest bedroom sat directly underneath a long, narrow upstairs bedroom with two tall wooden closets, one bed, and a window at the end.",
+   "text": "Even though my family asked me to stay overnight, I had to report to the office early the next morning.",
    "who": "nar",
-   "start": 24.483,
-   "end": 32.125
+   "start": 26.906,
+   "end": 31.915
   },
   {
    "i": 7,
    "beat": 7,
    "chapter": null,
-   "text": "My grandparents joked that the previous owner's sons swore a giant gorilla used to climb out of that closet, dance wildly around the room, and vanish back inside.",
+   "text": "So I grabbed my keys, climbed into my sedan, and started the two-hour drive back home.",
    "who": "nar",
-   "start": 32.505,
-   "end": 40.799
+   "start": 32.295,
+   "end": 37.241
   },
   {
    "i": 8,
    "beat": 8,
    "chapter": null,
-   "text": "A gorilla when I came here to visit my grandparents, not move into a haunted jungle!",
+   "text": "Tall trees and tangled bushes pressed close against the narrow highway under cold moonlight.",
    "who": "nar",
-   "start": 41.179,
-   "end": 45.812
+   "start": 37.621,
+   "end": 42.162
   },
   {
    "i": 9,
    "beat": 9,
    "chapter": null,
-   "text": "Still, when night fell, that upstairs ceiling felt awfully heavy above my head.",
+   "text": "Inspired by a chilling late-night highway story, retold in our own words with original artwork.",
    "who": "nar",
-   "start": 46.192,
-   "end": 50.877
+   "start": 42.542,
+   "end": 47.71
   },
   {
    "i": 10,
    "beat": 10,
-   "chapter": null,
-   "text": "Lying awake in the dark, I suddenly heard it: thump, thump, thump.",
+   "chapter": "Eleven Twenty-Two",
+   "text": "About forty-five minutes into the mist, heavy exhaustion suddenly slammed into my eyelids.",
    "who": "nar",
-   "start": 51.257,
-   "end": 55.724
+   "start": 48.19,
+   "end": 53.145
   },
   {
    "i": 11,
    "beat": 11,
    "chapter": null,
-   "text": "Heavy footsteps dragged slowly from one end of the upstairs room to the other.",
+   "text": "There were no houses, no streetlights, and no safe parking spots anywhere along the dark shoulder.",
    "who": "nar",
-   "start": 56.104,
-   "end": 59.808
+   "start": 53.525,
+   "end": 58.697
   },
   {
    "i": 12,
    "beat": 12,
    "chapter": null,
-   "text": "I rushed out to wake my grandpa, but he yawned and told me it was just an old house cooling down.",
+   "text": "Finally, I pulled onto the damp grass and tucked my car behind thick bushes so passing drivers could not spot me.",
    "who": "nar",
-   "start": 60.188,
-   "end": 65.173
+   "start": 59.077,
+   "end": 65.053
   },
   {
    "i": 13,
    "beat": 13,
    "chapter": null,
-   "text": "So I went back to bed and pulled the blanket tight around my ears.",
+   "text": "I killed the lights, leaned my seat back, and glanced down at the glowing dashboard clock.",
    "who": "nar",
-   "start": 65.553,
-   "end": 68.732
+   "start": 65.433,
+   "end": 70.075
   },
   {
    "i": 14,
    "beat": 14,
    "chapter": null,
-   "text": "Minutes later, the footsteps started again, heading straight out onto the dark wooden staircase.",
+   "text": "It read eleven twenty-two at night before I shut my eyes and drifted into a deep sleep.",
    "who": "nar",
-   "start": 69.112,
-   "end": 74.074
+   "start": 70.455,
+   "end": 74.814
   },
   {
    "i": 15,
    "beat": 15,
-   "chapter": null,
-   "text": "One, two, three, four, five, then dead silence on the middle landing.",
+   "chapter": "Eleven Fifty",
+   "text": "Later in the dark, a sharp scraping noise pulled me awake inside the quiet cabin.",
    "who": "nar",
-   "start": 74.454,
-   "end": 79.729
+   "start": 75.294,
+   "end": 79.787
   },
   {
    "i": 16,
    "beat": 16,
    "chapter": null,
-   "text": "I held my breath until the lower steps groaned: six, seven, eight, nine, ten.",
+   "text": "Scritch, scratch, scritch\u2014like long fingernails dragging slowly down the car door and glass outside.",
    "who": "nar",
-   "start": 80.109,
-   "end": 85.869
+   "start": 80.167,
+   "end": 86.295
   },
   {
    "i": 17,
    "beat": 17,
    "chapter": null,
-   "text": "Whatever was upstairs was now standing on my floor, right outside my bedroom door.",
+   "text": "The red clock read eleven fifty, then the noise stopped, so I blamed a wild forest animal and fell back asleep.",
    "who": "nar",
-   "start": 86.249,
-   "end": 90.767
+   "start": 86.675,
+   "end": 92.532
   },
   {
    "i": 18,
    "beat": 18,
-   "chapter": "Part 2",
-   "text": "Last time, heavy footsteps came down the empty stairs and stopped right outside my bedroom door.",
+   "chapter": "Twelve Forty",
+   "text": "Not long after, the exact same scratching woke me again at twelve forty in the morning\u2014louder and relentless.",
    "who": "nar",
-   "start": 91.247,
-   "end": 96.434
+   "start": 93.012,
+   "end": 99.0
   },
   {
    "i": 19,
    "beat": 19,
    "chapter": null,
-   "text": "I hid completely under my blanket as a sharp scratching noise sliced through the dark room.",
+   "text": "My pulse froze as I lifted my eyes toward the rearview mirror.",
    "who": "nar",
-   "start": 96.814,
-   "end": 101.174
+   "start": 99.38,
+   "end": 102.774
   },
   {
    "i": 20,
    "beat": 20,
    "chapter": null,
-   "text": "Peeking out, I spotted Grandpa's old wooden gun cabinet standing in the shadowy corner.",
+   "text": "Just then, a dark human shadow bolted away from my rear bumper and vanished into the trees.",
    "who": "nar",
-   "start": 101.554,
-   "end": 106.26
+   "start": 103.154,
+   "end": 108.261
   },
   {
    "i": 21,
    "beat": 21,
    "chapter": null,
-   "text": "Something unseen was dragging claws slowly down the front wood and glass.",
+   "text": "Remembering an old story about a man who scratches parked cars to ambush drivers, I twisted the key and sped back onto the road.",
    "who": "nar",
-   "start": 106.64,
-   "end": 110.513
+   "start": 108.641,
+   "end": 115.281
   },
   {
    "i": 22,
    "beat": 22,
-   "chapter": null,
-   "text": "I tried to scream, but terror locked my throat until I finally yelled at the top of my lungs!",
+   "chapter": "Around the Bend",
+   "text": "A hundred yards ahead, my headlights swept around a sharp curve and lit up a second car stopped on the shoulder.",
    "who": "nar",
-   "start": 110.893,
-   "end": 115.786
+   "start": 115.761,
+   "end": 121.221
   },
   {
    "i": 23,
    "beat": 23,
    "chapter": null,
-   "text": "Grandpa rushed into the room with a flashlight, yet every corner was empty and the cabinet was still locked.",
+   "text": "Its driver-side door stood wide open toward the asphalt, yet when I slowed down to peek inside, the front seat was completely empty.",
    "who": "nar",
-   "start": 116.166,
-   "end": 121.501
+   "start": 121.601,
+   "end": 128.509
   },
   {
    "i": 24,
    "beat": 24,
    "chapter": null,
-   "text": "So I did what any brave teenager would do: I hung a bedsheet down the side of my bed like a fort and slept underneath it.",
+   "text": "Then I checked my rearview mirror\u2014and a terrifying man was sprinting straight at me through the fog!",
    "who": "nar",
-   "start": 121.881,
-   "end": 128.135
+   "start": 128.889,
+   "end": 133.754
   },
   {
    "i": 25,
    "beat": 25,
    "chapter": null,
-   "text": "Wrapped inside a blanket burrito with my headphones on, even a ghost could not bother me there.",
+   "text": "He waved wildly and screamed at the top of his lungs for me to stop the car and get out right now!",
    "who": "nar",
-   "start": 128.515,
-   "end": 133.299
+   "start": 134.134,
+   "end": 138.856
   },
   {
    "i": 26,
    "beat": 26,
    "chapter": null,
-   "text": "The next morning in the sunny living room, Grandpa laughed and told Grandma what happened.",
+   "text": "Panic exploded in my chest as I floored the gas pedal and bolted down the empty highway without ever looking back.",
    "who": "nar",
-   "start": 133.679,
-   "end": 138.275
+   "start": 139.236,
+   "end": 144.756
   },
   {
    "i": 27,
    "beat": 27,
-   "chapter": null,
-   "text": "Grandma smiled and said, oh that is silly, your cousin woke me up hearing footsteps upstairs too!",
+   "chapter": "Dark Suspense",
+   "text": "After that night, I never saw that stranger again or learned why that other car's door hung open.",
    "who": "nar",
-   "start": 138.655,
-   "end": 144.093
+   "start": 145.236,
+   "end": 150.088
   },
   {
    "i": 28,
    "beat": 28,
    "chapter": null,
-   "text": "My blood ran cold: wait, my cousin heard them too?",
+   "text": "One hard rule stayed burned into my memory forever: never sleep in your car beside a lonely forest road.",
    "who": "nar",
-   "start": 144.473,
-   "end": 147.796
+   "start": 150.468,
+   "end": 156.22
   },
   {
    "i": 29,
    "beat": 29,
    "chapter": null,
-   "text": "Upstairs in that dark, narrow bedroom, one wooden closet door slowly cracks open in the shadows.",
+   "text": "Because while your eyes are shut, someone might already be standing outside watching you.",
    "who": "nar",
-   "start": 148.176,
-   "end": 153.926
+   "start": 156.6,
+   "end": 160.907
   },
   {
    "i": 30,
    "beat": 30,
    "chapter": null,
-   "text": "Inspired by a chilling family horror-comedy tale, told in our own words.",
+   "text": "Would you sleep beside a lonely forest road?",
    "who": "nar",
-   "start": 154.306,
-   "end": 158.622
-  },
-  {
-   "i": 31,
-   "beat": 31,
-   "chapter": null,
-   "text": "If nobody was sleeping upstairs, who was walking?",
-   "who": "nar",
-   "start": 159.002,
-   "end": 161.881
-  },
-  {
-   "i": 32,
-   "beat": 32,
-   "chapter": null,
-   "text": "Would you sleep in this house?",
-   "who": "nar",
-   "start": 162.261,
-   "end": 163.733
+   "start": 161.287,
+   "end": 163.75
   }
  ]
 }

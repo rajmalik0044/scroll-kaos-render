@@ -1,91 +1,72 @@
 [
   {
-    "name": "the tall wooden closets",
-    "words": ["closet", "closets"],
-    "file": "src/GrandmaHouse.tsx",
-    "component": "OakCloset",
-    "detail": "tall double-door antique oak wardrobe with cornice molding, recessed panels, brass handles, swinging doors, and dark interior cavity"
+    "name": "Noah's midnight sedan",
+    "words": ["car"],
+    "file": "src/MidnightHighway.tsx",
+    "component": "HeroSedan",
+    "detail": "midnight slate sedan with sculpted hood and trunk, four rotating wheels with hubcaps, red taillights, steering wheel, seats, and animated driver door"
   },
   {
-    "name": "Grandpa's locked wooden gun cabinet",
-    "words": ["cabinet", "glass", "lock"],
-    "file": "src/GrandmaHouse.tsx",
-    "component": "GunCabinet",
-    "detail": "corner walnut gun cabinet with crown trim, lower locked drawer, glass front pane, brass lock, interior rifle stocks, and animated claw scratch marks"
-  },
-  {
-    "name": "the bedroom bed, blanket, quilt, pillow, and sheet fort",
-    "words": ["bed", "blanket", "quilt", "pillow", "mattress", "sheet"],
-    "file": "src/GrandmaHouse.tsx",
-    "component": "QuiltBed",
-    "detail": "carved oak post bed with thick mattress, pillow, patchwork quilt with red accent stripe, breathing sleeper bump, and draped side bedsheet fort"
-  },
-  {
-    "name": "the boy's headphones",
-    "words": ["headphones"],
-    "file": "src/GrandmaHouse.tsx",
-    "component": "BoyHeadphones",
-    "detail": "over-ear padded headphones with curved headband, cushioned earcups, and pulsing red indicator LED"
-  },
-  {
-    "name": "the antique hall grandfather clock",
-    "words": ["clock"],
-    "file": "src/GrandmaHouse.tsx",
-    "component": "HallClock",
-    "detail": "tall grandfather clock with pediment, glass pendulum door, ticking clock hand, and swinging brass pendulum"
-  },
-  {
-    "name": "the two-flight wooden staircase",
-    "words": ["stairs", "staircase"],
-    "file": "src/GrandmaHouse.tsx",
-    "component": "WoodenStaircase",
-    "detail": "two-flight dark oak staircase with upper 5 steps, middle landing, lower 5 steps, crimson runner rug, and wooden handrails"
-  },
-  {
-    "name": "the mullioned windows and curtains",
-    "words": ["window", "curtain"],
-    "file": "src/GrandmaHouse.tsx",
-    "component": "HouseWindowCurtain",
-    "detail": "tall mullioned window with wooden sill, crossbars, softly swaying lace curtains, and moonlight or morning light shaft"
-  },
-  {
-    "name": "the wooden bedroom and closet doors",
+    "name": "the abandoned car's open driver door",
     "words": ["door", "doors"],
-    "file": "src/GrandmaHouse.tsx",
-    "component": "OakDoor",
-    "detail": "panelled oak door with doorframe casing, brass doorknob, dark hallway interior, and smooth hinge rotation"
+    "file": "src/MidnightHighway.tsx",
+    "component": "AbandonedSedan",
+    "detail": "dark dusty sedan stopped around the bend with its driver-side door swung wide open, empty front seat, steering wheel, and dim warm dome light"
   },
   {
-    "name": "the wall portraits and family pictures",
-    "words": ["picture"],
-    "file": "src/GrandmaHouse.tsx",
-    "component": "WallPortrait",
-    "detail": "slightly crooked framed vintage portrait hanging on the timber wall with subtle gentle sway"
+    "name": "the digital dashboard clock",
+    "words": ["clock"],
+    "file": "src/MidnightHighway.tsx",
+    "component": "DashClock",
+    "detail": "glowing red 7-segment dashboard clock displaying 11:22, 11:50, and 12:40 with blinking colon, hazard button, and red glow"
   },
   {
-    "name": "the bedside lamp and Grandpa's flashlight",
-    "words": ["lamp", "light", "flashlight"],
-    "file": "src/GrandmaHouse.tsx",
-    "component": "GrandmaLampFlashlight",
-    "detail": "flickering antique brass bedside lamp with glowing shade and handheld metal flashlight casting a bright volumetric beam"
+    "name": "the cabin rearview mirror",
+    "words": ["mirror"],
+    "file": "src/MidnightHighway.tsx",
+    "component": "RearviewMirror",
+    "detail": "beveled interior rearview mirror on a ball-joint stalk between sun visors, reflecting pine silhouettes, the road, and the running pursuer"
   },
   {
-    "name": "the morning tea table and ceramic mugs",
-    "words": ["table", "mug"],
-    "file": "src/GrandmaHouse.tsx",
-    "component": "TeaSetTable",
-    "detail": "oak living room coffee table holding a wooden tray, porcelain teapot with red lid, and two ceramic tea mugs"
+    "name": "the scratched car window glass",
+    "words": ["window", "glass"],
+    "file": "src/MidnightHighway.tsx",
+    "component": "CarWindowGlass",
+    "detail": "framed car door window with tinted transparent glass, pale fingernail scratch streaks, metallic lock pin, and beltline trim"
   },
   {
-    "name": "grandma's two-story haunted farmhouse, rooms, floorboards, walls, ceiling, and trees",
-    "words": ["house", "floorboards", "hall", "hallway", "wall", "walls", "ceiling", "trees"],
-    "file": "src/GrandmaHouse.tsx",
-    "component": "HouseExterior",
-    "detail": "two-story clapboard farmhouse with wrap-around porch, glowing upstairs window, wooden fence, autumn trees, and detailed plank-walled interiors"
+    "name": "the car headlights and road beams",
+    "words": ["lights"],
+    "file": "src/MidnightHighway.tsx",
+    "component": "HeadlightsBeam",
+    "detail": "dual LED projector headlights with amber corner markers, halos, volumetric fog cones, and forward spotlight"
   },
   {
-    "name": "blood (idiom in script)",
-    "words": ["blood"],
-    "skip": "figure of speech ('my blood ran cold') in script_reel.py; no blood is shown in this story"
+    "name": "the ignition key and fob",
+    "words": ["key", "keys"],
+    "file": "src/MidnightHighway.tsx",
+    "component": "CarKeyIgnition",
+    "detail": "steering column ignition cylinder with chrome key ring, brass car key, and dangling fob with glowing red LED"
+  },
+  {
+    "name": "the dark forest highway and pine trees",
+    "words": ["trees"],
+    "file": "src/MidnightHighway.tsx",
+    "component": "ForestHighway",
+    "detail": "two-lane asphalt highway with dashed yellow line, dense roadside hiding bushes, instanced swaying pine forest, rocks, and drifting mist"
+  },
+  {
+    "name": "the roadside lamp and highway milepost",
+    "words": ["lamp"],
+    "file": "src/MidnightHighway.tsx",
+    "component": "RoadsideLamp",
+    "detail": "metal roadside post with red reflective strip and overhead amber lamp housing"
+  },
+  {
+    "name": "the family reunion front porch",
+    "words": ["frame", "picture"],
+    "file": "src/MidnightHighway.tsx",
+    "component": "ReunionPorch",
+    "detail": "warm clapboard family home porch with glowing doorway, windows, framed porch plaque, hanging lamp, and front steps"
   }
 ]

@@ -242,7 +242,7 @@ export const CamGuard: React.FC<{ s: CamState; W: number; H: number; on?: boolea
         const up = base.clone(); up.y += k * 0.18;
         const d2 = up.clone().sub(look); const D2 = d2.length(); d2.normalize();
         _ray.set(look, d2); _ray.near = 0.02; _ray.far = D2 + 0.01;
-        const h2 = _ray.intersectObjects(solids, false).map((h) => ({ d: h.distance, r: radius(h.object) }));
+        const h2 = _ray.intersectObjects(scene.children, true).filter((h) => solid(h.object)).map((h) => ({ d: h.distance, r: radius(h.object) }));
         if (safeDistance(h2, D2) >= D2 - 1e-3) {
           applyCam(camera as THREE.PerspectiveCamera, { ...s, pos: [up.x, up.y, up.z] }, W / H);
           advance(performance.now());

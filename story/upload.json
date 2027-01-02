@@ -1,116 +1,88 @@
 {
-  "title": "My Grandma's House Has Something TERRIFYING Upstairs!",
-  "question": "Would you sleep in this house?",
+  "title": "Who Was Outside My Car at 12:40 AM?",
+  "question": "Would you sleep beside a lonely forest road?",
   "titles": {
     "A": {
-      "angle": "the core mystery + scary hook",
-      "text": "My Grandma's House Has Something TERRIFYING Upstairs!"
+      "angle": "the core midnight mystery + time hook",
+      "text": "Who Was Outside My Car at 12:40 AM?"
     },
     "B": {
-      "angle": "the midnight footsteps + staircase hook",
-      "text": "Something Came Down My Grandma's Stairs at Night"
+      "angle": "the abandoned car around the bend",
+      "text": "I Saw an Open Car Door on a Lonely Forest Road..."
     },
     "C": {
-      "angle": "the final twist + short warning",
-      "text": "Never Sleep Underneath That Upstairs Room..."
+      "angle": "the short warning",
+      "text": "Never Sleep in Your Car Beside a Forest Road"
     }
   },
-  "hindi_title": "मेरी दादी के घर के ऊपर कोई डरावनी चीज़ चलती है!",
+  "hindi_title": "रात 12:40 पर मेरी कार के बाहर कौन था? | डरावनी कहानी",
   "thumbs": {
-    "A": "Low angle staircase bottom left terrified boy, tall dark shadow at top landing right, title top left",
-    "B": "Open oak closet doorway left, tall clawed shadow reaching out, recoiling boy right, title bottom left",
-    "C": "Boy hiding under bedsheet fort with headphones left, clawed walnut gun cabinet right, title centered top"
+    "A": "Driver side car window close angle center, shocked driver inside cabin, dark reaching silhouette left, title top left",
+    "B": "Sharp forest road curve center, dark burgundy car with driver door swung wide open left, headlights sweeping from right, title top right",
+    "C": "Low rear bumper chase angle, glowing red taillights foreground right, sprinting dark-coated man center road, title centered top"
   },
   "description": [
-    "Every night at my grandma's old house, heavy footsteps walked slowly across the upstairs floorboards—even though nobody had slept upstairs in years.",
-    "At fourteen years old, I figured a weekend stay in a creaky two-story farmhouse would be boring at worst. My grandparents even joked about an old rumor of a dancing gorilla in the upstairs closets. Then midnight hit, the footsteps came down the empty wooden stairs one flight at a time, and something started scratching Grandpa's gun cabinet.",
-    "A Scroll Kaos 3D horror-comedy story, told in the first person. Watch until the very end for the twist."
+    "At 12:40 in the morning, slow fingernails began scratching across the outside of my parked car behind dark roadside bushes.",
+    "Driving two hours home through an unlit forest highway after a late family reunion, Noah grew too exhausted to keep his eyes open and pulled off behind dense bushes at 11:22 PM. At 11:50 PM, a scraping sound across the car door woke him up before fading away—until 12:40 AM, when the scratching returned, a dark shadow bolted from his rearview mirror into the trees, and an abandoned car waited just around the bend with its driver door wide open.",
+    "A Scroll Kaos 3D horror story, told in the first person. Watch until the very end."
   ],
-  "credit_long": "Inspired by a user-submitted horror-comedy story about a haunted grandmother's house. This is a non-graphic retelling in our own words, with original 3D artwork.",
-  "hashtags_long": "#horrorstories #hauntedhouse #scarystories #horrorcomedy",
-  "tags_story": "my grandmas house, grandmas house upstairs, footsteps upstairs, haunted house story, horror comedy story, scary stories animated, creepy bedroom, gun cabinet scratching, dancing gorilla story, creepy closet, 3d animated horror, sleepover horror story, family horror twist, animated horror story, paper cutout horror, yamishibai style",
-  "short_title": "Something Came Down My Grandma's Stairs... #shorts",
-  "short_hook": "Every night at my grandma's house, heavy footsteps walked upstairs—even though nobody lived up there.",
-  "short_credit": "Inspired by a user-submitted horror-comedy story. AI narration, original 3D animation.",
-  "short_hashtags": "#shorts #horrorstories #hauntedhouse #scarystories",
-  "reel_parts": [
-    {
-      "title": "The Footsteps Coming Down Grandma's Stairs | Part 1",
-      "description": [
-        "Part 1 of 2: A fourteen-year-old stays at his grandma's creaky farmhouse directly below an unused upstairs room with two oak closets—and hears heavy footsteps pacing above before coming straight down the stairs."
-      ],
-      "ig_caption": [
-        "Part 1 of 2: My grandparents joked about a dancing gorilla in the upstairs closet. 🦍👻",
-        "Then midnight hit—and heavy footsteps walked slowly down the empty wooden stairs toward my door."
-      ],
-      "thumb": "Boy staring up at the pale blue glowing upstairs window of an old haunted farmhouse",
-      "next_hook": "Watch Part 2 to hear what started scratching outside his blanket."
-    },
-    {
-      "title": "Something Scratched the Gun Cabinet | Part 2",
-      "description": [
-        "Part 2 of 2: Something scratches down Grandpa's wooden gun cabinet in the dark, leading to a hilarious under-the-bed escape—and a morning twist that ruins sleep forever."
-      ],
-      "ig_caption": [
-        "Part 2 of 2: I hid under a bedsheet fort with my headphones on after something clawed at Grandpa's gun cabinet. 🎧😱",
-        "Then the next morning, Grandma dropped a line I will never forget."
-      ],
-      "thumb": "Scratching claw marks glowing down a locked wooden gun cabinet while the boy hides",
-      "recap": "Last time, heavy footsteps came down the empty wooden stairs and stopped right outside his bedroom door."
-    }
-  ],
+  "credit_long": "Inspired by a user-submitted late-night highway horror story. This is a non-graphic retelling in our own words, with original 3D artwork.",
+  "hashtags_long": "#horrorstories #scarystories #realhorror #creepypasta",
+  "tags_story": "12 40 am car horror, forest road horror story, scratching outside car, lonely highway scary story, rearview mirror shadow, open car door horror, late night driving horror, scary stories animated, 3d animated horror, paper cutout horror, hindi horror story english",
+  "short_title": "Who Was Outside My Car at 12:40 AM? #shorts",
+  "short_hook": "At 12:40 AM, fingernails started scratching my parked car behind dark forest bushes—then a man chased me down the highway.",
+  "short_credit": "Inspired by a user-submitted late-night highway horror story. AI narration, original 3D animation.",
+  "short_hashtags": "#shorts #horrorstories #scarystories #nightdrive",
   "ig_caption": [
-    "Every night at my grandma's old house, heavy footsteps walked across the upstairs floorboards. 🏚️👣",
-    "One night they came down the stairs—and stopped right beside Grandpa's gun cabinet.",
-    "Wait until you hear what my grandma told me the next morning."
+    "At 12:40 AM, slow fingernails began scratching across the outside of my parked car. 🚗🌲",
+    "When I looked in the rearview mirror, a shadow bolted into the woods—and around the next bend, another car waited with its door wide open."
   ],
-  "ig_credit": "Inspired by a chilling family horror-comedy story. AI narration, original 3D animation by Scroll Kaos.",
-  "ig_hashtags": "#horrorstories #scarystories #hauntedhouse #horrorcomedy #ghoststory #storytime #3danimation #horrorreels #scaryreels #creepy #latenightstories #animatedhorror #scrollkaos",
+  "ig_credit": "Inspired by a chilling late-night highway horror story. AI narration, original 3D animation by Scroll Kaos.",
+  "ig_hashtags": "#horrorstories #scarystories #realhorror #nightdrive #foresthorror #ghoststory #storytime #3danimation #horrorreels #scaryreels #creepy #latenightstories #scrollkaos",
   "hindi_caption": [
-    "हर रात दादी के पुराने घर की ऊपरी मंज़िल पर भारी कदमों की आवाज़ आती थी—जबकि वहाँ सालों से कोई नहीं सोता था। 🏚️👣",
-    "एक रात वे कदम सीढ़ियों से नीचे उतर आए और बंदूक वाली अलमारी पर खुरचने लगे।",
-    "अगली सुबह दादी ने जो कहा, उसे सुनकर मेरे होश उड़ गए।",
+    "रात 12:40 बजे जब मैं सुनसान जंगल वाली सड़क पर झाड़ियों के पीछे कार रोककर सो रहा था, तो कोई बाहर से कार को नाखूनों से खुरचने लगा। 🚗🌲",
+    "रियर व्यू मिरर में एक साया जंगल की तरफ भागा—और अगले मोड़ पर एक दूसरी कार का दरवाजा खुला हुआ था।",
     "",
-    "एक रोंगटे खड़े कर देने वाली हॉरर-कॉमेडी कहानी से प्रेरित। AI आवाज़, ओरिजिनल 3D एनिमेशन।",
+    "एक रोंगटे खड़े कर देने वाली हाईवे हॉरर कहानी से प्रेरित। AI आवाज़, ओरिजिनल 3D एनिमेशन।",
     "",
-    "क्या आप इस घर में सो पाएंगे?"
+    "क्या आप कभी किसी सुनसान जंगल वाली सड़क के किनारे सोएंगे?"
   ],
   "facebook": [
-    "At 14 years old, staying at grandma's creaky farmhouse sounded harmless—until heavy footsteps paced above his bed, walked step-by-step down the dark staircase, and started scratching Grandpa's gun cabinet."
+    "Exhausted on a two-hour midnight drive home from a family reunion, Noah hid his car behind roadside bushes at 11:22 PM—only to wake up at 11:50 and 12:40 AM to slow fingernails scratching his car, a shadow darting into the forest, and a terrifying stranger chasing him down the bend."
   ],
-  "facebook_credit": "Our new 3D horror-comedy story, inspired by a chilling family tale. AI narration, original animation.",
+  "facebook_credit": "Our new 3D horror story, inspired by a chilling late-night highway tale. AI narration, original animation.",
   "threads": [
-    "One, two, three, four, five... silence.",
-    "Six, seven, eight, nine, ten. Whatever was upstairs was now on my floor.",
-    "New Scroll Kaos horror-comedy story about a haunted grandma's house."
+    "11:22 PM: pulled behind the bushes to sleep.",
+    "11:50 PM: fingernails scratched the car door.",
+    "12:40 AM: someone was standing in the mirror. New Scroll Kaos story."
   ],
-  "pinterest_title": "My Grandma's House Has Something Terrifying Upstairs - Paper-Cutout Horror Story",
-  "pinterest_description": "Heavy footsteps pacing an empty upstairs bedroom, a funny dancing gorilla rumor, a clawed wooden gun cabinet, and a shocking morning twist. Original 3D horror-comedy animation by Scroll Kaos. AI narration.",
+  "pinterest_title": "Who Was Outside My Car at 12:40 AM - Paper-Cutout Horror Story",
+  "pinterest_description": "A driver pulls over behind dense forest bushes at 11:22 PM, wakes to scratching noises at 11:50 and 12:40 AM, spots an abandoned car with an open door around the bend, and flees a sprinting stranger. Original 3D animation by Scroll Kaos. AI narration.",
   "community": {
     "teaser": [
-      "Thump... thump... thump. Someone was walking upstairs at grandma's house.",
-      "The terrifying part? Nobody had slept in that room for years.",
-      "Tomorrow's horror-comedy story climbs those stairs—and comes back down."
+      "12:40 AM. Something was scratching the outside of my parked car.",
+      "Tomorrow's midnight highway horror story hides behind the roadside bushes—until the rearview mirror shows who is there.",
+      "Would you step outside to check?"
     ],
-    "long_first_line": "New story is live: \"My Grandma's House Has Something TERRIFYING Upstairs!\" 🏚️👣",
-    "long_second_line": "Heavy upstairs footsteps, a dancing gorilla rumor, a scratched gun cabinet, and a bedsheet fortress.",
-    "short_line": "The footsteps came down the stairs one flight at a time—and stopped outside my door.",
+    "long_first_line": "New story is live: \"Who Was Outside My Car at 12:40 AM?\" 🚗🌲",
+    "long_second_line": "A lonely forest highway, scratching fingernails at midnight, an open car door around the bend, and a sprint through the fog.",
+    "short_line": "What started as scratching outside his car turned into a terrifying chase around the next bend.",
     "poll_options": [
-      "The dancing gorilla rumor in the closet",
-      "Counting the footsteps down the empty stairs",
-      "Scratching on Grandpa's wooden gun cabinet",
-      "Grandma revealing my cousin heard them too"
+      "Pulling behind the bushes at 11:22 PM",
+      "The scratching noise returning at 12:40 AM",
+      "The second car with its driver door wide open",
+      "The man sprinting straight into the rearview mirror"
     ]
   },
   "flags": {
     "top": [
-      "- **Story rights:** based on an original story prompt supplied by the user. No outside copyrighted text or third-party webpage was copied."
+      "- **Story rights:** based on a user-submitted Hindi horror script about a late-night forest highway encounter. No outside copyrighted webpage text was copied."
     ],
-    "age_restriction": "- Age-restriction risk: mild horror suspense and a locked wooden gun cabinet scratched from the outside (no weapons held or fired, no gore, no blood). Should be safe for general audiences (UNVERIFIED).",
+    "age_restriction": "- Age-restriction risk: suspenseful midnight stalking and highway chase with zero blood, zero gore, and zero graphic violence. Should be safe for general audiences (UNVERIFIED).",
     "bottom": [
-      "- Non-graphic adaptation: zero blood, gore, or violence; the antique gun cabinet stays locked as a background prop.",
-      "- Photosensitive safety: no strobe or fast flashing lights; the final reveal uses one smooth brightness swell.",
-      "- Multilingual format note: per Scroll Kaos channel policy, Hindi is delivered as natural Hindi subtitles (Hindi.srt) plus Hindi title/caption rather than a separate Hindi-dubbed video; the Reel is narrator-only (2 parts under 3:00 each) for Instagram Voice translation."
+      "- Non-graphic adaptation: zero blood, gore, wounds, or physical contact; the danger is implied through scratching sounds, shadows, and pursuit.",
+      "- Photosensitive safety: no strobe or fast flashing lights anywhere in either video.",
+      "- Multilingual format note: per Scroll Kaos channel policy, the user's Hindi story is adapted into English narration with natural Hindi subtitles (Hindi.srt) plus Hindi title/caption; the Reel uses a single narrator voice for Instagram Voice translation."
     ]
   }
 }

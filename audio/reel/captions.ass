@@ -10,91 +10,91 @@ Style: Cap,Lora,70,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.00,0:00:01.58,Cap,,0,0,0,,Every night at my\Ngrandma's old
-Dialogue: 0,0:00:01.60,0:00:03.44,Cap,,0,0,0,,house, heavy footsteps\Nwalked across
-Dialogue: 0,0:00:03.46,0:00:05.11,Cap,,0,0,0,,the upstairs\Nfloorboards.
-Dialogue: 0,0:00:05.13,0:00:07.59,Cap,,0,0,0,,Thump, thump, thump,\Nslowly crossing
-Dialogue: 0,0:00:07.61,0:00:09.96,Cap,,0,0,0,,the narrow room above\Nmy bed.
-Dialogue: 0,0:00:09.98,0:00:11.87,Cap,,0,0,0,,Yet the scariest part\Nwas not hearing
-Dialogue: 0,0:00:11.89,0:00:13.65,Cap,,0,0,0,,them climb down the\Nstairs.
-Dialogue: 0,0:00:13.67,0:00:15.22,Cap,,0,0,0,,It was knowing that\Nnobody had
-Dialogue: 0,0:00:15.24,0:00:16.86,Cap,,0,0,0,,slept upstairs in\Nyears.
-Dialogue: 0,0:00:16.88,0:00:18.87,Cap,,0,0,0,,Let us go back to the\Nbeginning.
-Dialogue: 0,0:00:18.89,0:00:20.61,Cap,,0,0,0,,Imagine staying at\Nyour grandma's
-Dialogue: 0,0:00:20.63,0:00:22.61,Cap,,0,0,0,,creaky old farmhouse,\Nwhere everything
-Dialogue: 0,0:00:22.63,0:00:24.46,Cap,,0,0,0,,feels normal until\Nmidnight.
-Dialogue: 0,0:00:24.48,0:00:26.76,Cap,,0,0,0,,My guest bedroom sat\Ndirectly underneath
-Dialogue: 0,0:00:26.78,0:00:28.54,Cap,,0,0,0,,a long, narrow\Nupstairs bedroom
-Dialogue: 0,0:00:28.56,0:00:30.21,Cap,,0,0,0,,with two tall wooden\Nclosets,
-Dialogue: 0,0:00:30.23,0:00:32.48,Cap,,0,0,0,,one bed, and a window\Nat the end.
-Dialogue: 0,0:00:32.51,0:00:34.53,Cap,,0,0,0,,My grandparents joked\Nthat the previous
-Dialogue: 0,0:00:34.55,0:00:35.90,Cap,,0,0,0,,owner's sons swore a\Ngiant
-Dialogue: 0,0:00:35.92,0:00:37.63,Cap,,0,0,0,,gorilla used to climb\Nout of that
-Dialogue: 0,0:00:37.65,0:00:39.26,Cap,,0,0,0,,closet, dance wildly\Naround the
-Dialogue: 0,0:00:39.28,0:00:41.16,Cap,,0,0,0,,room, and vanish back\Ninside.
-Dialogue: 0,0:00:41.18,0:00:42.80,Cap,,0,0,0,,A gorilla when I came\Nhere to
-Dialogue: 0,0:00:42.82,0:00:44.27,Cap,,0,0,0,,visit my grandparents,\Nnot
-Dialogue: 0,0:00:44.29,0:00:46.17,Cap,,0,0,0,,move into a haunted\Njungle!
-Dialogue: 0,0:00:46.19,0:00:47.88,Cap,,0,0,0,,Still, when night\Nfell, that
-Dialogue: 0,0:00:47.90,0:00:49.64,Cap,,0,0,0,,upstairs ceiling felt\Nawfully
-Dialogue: 0,0:00:49.66,0:00:51.24,Cap,,0,0,0,,heavy above my head.
-Dialogue: 0,0:00:51.26,0:00:53.64,Cap,,0,0,0,,Lying awake in the\Ndark, I suddenly
-Dialogue: 0,0:00:53.66,0:00:56.08,Cap,,0,0,0,,heard it: thump,\Nthump, thump.
-Dialogue: 0,0:00:56.10,0:00:57.55,Cap,,0,0,0,,Heavy footsteps\Ndragged slowly
-Dialogue: 0,0:00:57.57,0:00:58.91,Cap,,0,0,0,,from one end of the\Nupstairs
-Dialogue: 0,0:00:58.93,0:01:00.17,Cap,,0,0,0,,room to the other.
-Dialogue: 0,0:01:00.19,0:01:01.85,Cap,,0,0,0,,I rushed out to wake\Nmy grandpa,
-Dialogue: 0,0:01:01.87,0:01:03.53,Cap,,0,0,0,,but he yawned and told\Nme it was
-Dialogue: 0,0:01:03.55,0:01:05.53,Cap,,0,0,0,,just an old house\Ncooling down.
-Dialogue: 0,0:01:05.55,0:01:07.29,Cap,,0,0,0,,So I went back to bed\Nand pulled the
-Dialogue: 0,0:01:07.31,0:01:09.09,Cap,,0,0,0,,blanket tight around\Nmy ears.
-Dialogue: 0,0:01:09.11,0:01:10.99,Cap,,0,0,0,,Minutes later, the\Nfootsteps started
-Dialogue: 0,0:01:11.01,0:01:12.42,Cap,,0,0,0,,again, heading\Nstraight out
-Dialogue: 0,0:01:12.44,0:01:14.43,Cap,,0,0,0,,onto the dark wooden\Nstaircase.
-Dialogue: 0,0:01:14.45,0:01:17.38,Cap,,0,0,0,,One, two, three, four,\Nfive, then dead
-Dialogue: 0,0:01:17.40,0:01:20.09,Cap,,0,0,0,,silence on the middle\Nlanding.
-Dialogue: 0,0:01:20.11,0:01:22.97,Cap,,0,0,0,,I held my breath until\Nthe lower steps
-Dialogue: 0,0:01:22.99,0:01:26.23,Cap,,0,0,0,,groaned: six, seven,\Neight, nine, ten.
-Dialogue: 0,0:01:26.25,0:01:27.87,Cap,,0,0,0,,Whatever was upstairs\Nwas now
-Dialogue: 0,0:01:27.89,0:01:29.39,Cap,,0,0,0,,standing on my floor,\Nright
-Dialogue: 0,0:01:29.41,0:01:31.23,Cap,,0,0,0,,outside my bedroom\Ndoor.
-Dialogue: 0,0:01:31.25,0:01:33.21,Cap,,0,0,0,,Last time, heavy\Nfootsteps came down
-Dialogue: 0,0:01:33.23,0:01:34.76,Cap,,0,0,0,,the empty stairs and\Nstopped
-Dialogue: 0,0:01:34.78,0:01:36.79,Cap,,0,0,0,,right outside my\Nbedroom door.
-Dialogue: 0,0:01:36.81,0:01:38.41,Cap,,0,0,0,,I hid completely under\Nmy blanket
-Dialogue: 0,0:01:38.43,0:01:39.73,Cap,,0,0,0,,as a sharp scratching\Nnoise
-Dialogue: 0,0:01:39.75,0:01:41.53,Cap,,0,0,0,,sliced through the\Ndark room.
-Dialogue: 0,0:01:41.55,0:01:43.89,Cap,,0,0,0,,Peeking out, I spotted\NGrandpa's old wooden
-Dialogue: 0,0:01:43.91,0:01:46.62,Cap,,0,0,0,,gun cabinet standing\Nin the shadowy corner.
-Dialogue: 0,0:01:46.64,0:01:48.88,Cap,,0,0,0,,Something unseen was\Ndragging claws slowly
-Dialogue: 0,0:01:48.90,0:01:50.87,Cap,,0,0,0,,down the front wood\Nand glass.
-Dialogue: 0,0:01:50.89,0:01:52.81,Cap,,0,0,0,,I tried to scream, but\Nterror locked
-Dialogue: 0,0:01:52.83,0:01:54.15,Cap,,0,0,0,,my throat until I\Nfinally
-Dialogue: 0,0:01:54.17,0:01:56.15,Cap,,0,0,0,,yelled at the top of\Nmy lungs!
-Dialogue: 0,0:01:56.17,0:01:57.57,Cap,,0,0,0,,Grandpa rushed into\Nthe room
-Dialogue: 0,0:01:57.59,0:01:58.99,Cap,,0,0,0,,with a flashlight, yet\Nevery
-Dialogue: 0,0:01:59.01,0:02:00.21,Cap,,0,0,0,,corner was empty and\Nthe
-Dialogue: 0,0:02:00.23,0:02:01.86,Cap,,0,0,0,,cabinet was still\Nlocked.
-Dialogue: 0,0:02:01.88,0:02:03.56,Cap,,0,0,0,,So I did what any\Nbrave teenager
-Dialogue: 0,0:02:03.58,0:02:04.99,Cap,,0,0,0,,would do: I hung a\Nbedsheet
-Dialogue: 0,0:02:05.01,0:02:06.58,Cap,,0,0,0,,down the side of my\Nbed like a
-Dialogue: 0,0:02:06.60,0:02:08.49,Cap,,0,0,0,,fort and slept\Nunderneath it.
-Dialogue: 0,0:02:08.51,0:02:10.14,Cap,,0,0,0,,Wrapped inside a\Nblanket burrito
-Dialogue: 0,0:02:10.16,0:02:11.94,Cap,,0,0,0,,with my headphones on,\Neven a ghost
-Dialogue: 0,0:02:11.96,0:02:13.66,Cap,,0,0,0,,could not bother me\Nthere.
-Dialogue: 0,0:02:13.68,0:02:15.54,Cap,,0,0,0,,The next morning in\Nthe sunny living
-Dialogue: 0,0:02:15.56,0:02:16.84,Cap,,0,0,0,,room, Grandpa laughed\Nand
-Dialogue: 0,0:02:16.86,0:02:18.64,Cap,,0,0,0,,told Grandma what\Nhappened.
-Dialogue: 0,0:02:18.66,0:02:20.47,Cap,,0,0,0,,Grandma smiled and\Nsaid, oh that
-Dialogue: 0,0:02:20.49,0:02:22.30,Cap,,0,0,0,,is silly, your cousin\Nwoke me up
-Dialogue: 0,0:02:22.32,0:02:24.45,Cap,,0,0,0,,hearing footsteps\Nupstairs too!
-Dialogue: 0,0:02:24.47,0:02:26.28,Cap,,0,0,0,,My blood ran cold:\Nwait, my
-Dialogue: 0,0:02:26.30,0:02:28.16,Cap,,0,0,0,,cousin heard them too?
-Dialogue: 0,0:02:28.18,0:02:30.48,Cap,,0,0,0,,Upstairs in that dark,\Nnarrow bedroom,
-Dialogue: 0,0:02:30.50,0:02:32.25,Cap,,0,0,0,,one wooden closet door\Nslowly
-Dialogue: 0,0:02:32.27,0:02:34.29,Cap,,0,0,0,,cracks open in the\Nshadows.
-Dialogue: 0,0:02:34.31,0:02:36.90,Cap,,0,0,0,,Inspired by a chilling\Nfamily horror-comedy
-Dialogue: 0,0:02:36.92,0:02:38.98,Cap,,0,0,0,,tale, told in our own\Nwords.
-Dialogue: 0,0:02:39.00,0:02:40.90,Cap,,0,0,0,,If nobody was sleeping\Nupstairs,
-Dialogue: 0,0:02:40.92,0:02:42.24,Cap,,0,0,0,,who was walking?
-Dialogue: 0,0:02:42.26,0:02:43.73,Cap,,0,0,0,,Would you sleep in\Nthis house?
+Dialogue: 0,0:00:00.00,0:00:01.63,Cap,,0,0,0,,At twelve forty in the\Nmorning,
+Dialogue: 0,0:00:01.65,0:00:03.39,Cap,,0,0,0,,slow fingernails began\Nscratching
+Dialogue: 0,0:00:03.41,0:00:05.32,Cap,,0,0,0,,across the outside of\Nmy car.
+Dialogue: 0,0:00:05.34,0:00:07.19,Cap,,0,0,0,,Hidden behind dark\Nroadside bushes,
+Dialogue: 0,0:00:07.21,0:00:09.05,Cap,,0,0,0,,I looked in the\Nrearview mirror and
+Dialogue: 0,0:00:09.07,0:00:11.30,Cap,,0,0,0,,saw a shadow sprint\Ninto the trees.
+Dialogue: 0,0:00:11.32,0:00:13.05,Cap,,0,0,0,,Around the next bend,\Nanother car
+Dialogue: 0,0:00:13.07,0:00:14.60,Cap,,0,0,0,,waited with its\Ndriver's door
+Dialogue: 0,0:00:14.62,0:00:16.52,Cap,,0,0,0,,hanging wide open in\Nthe fog.
+Dialogue: 0,0:00:16.54,0:00:17.83,Cap,,0,0,0,,Who was standing\Noutside
+Dialogue: 0,0:00:17.85,0:00:19.35,Cap,,0,0,0,,my car while I slept?
+Dialogue: 0,0:00:19.37,0:00:21.36,Cap,,0,0,0,,Let us go back to the\Nbeginning.
+Dialogue: 0,0:00:21.38,0:00:23.28,Cap,,0,0,0,,About two years ago, I\Nspent a long
+Dialogue: 0,0:00:23.30,0:00:25.14,Cap,,0,0,0,,evening at a family\Nreunion before
+Dialogue: 0,0:00:25.16,0:00:26.89,Cap,,0,0,0,,the night grew very\Nlate.
+Dialogue: 0,0:00:26.91,0:00:28.77,Cap,,0,0,0,,Even though my family\Nasked me to stay
+Dialogue: 0,0:00:28.79,0:00:30.41,Cap,,0,0,0,,overnight, I had to\Nreport to the
+Dialogue: 0,0:00:30.43,0:00:32.28,Cap,,0,0,0,,office early the next\Nmorning.
+Dialogue: 0,0:00:32.30,0:00:33.98,Cap,,0,0,0,,So I grabbed my keys,\Nclimbed
+Dialogue: 0,0:00:34.00,0:00:35.75,Cap,,0,0,0,,into my sedan, and\Nstarted the
+Dialogue: 0,0:00:35.77,0:00:37.60,Cap,,0,0,0,,two-hour drive back\Nhome.
+Dialogue: 0,0:00:37.62,0:00:39.47,Cap,,0,0,0,,Tall trees and tangled\Nbushes pressed
+Dialogue: 0,0:00:39.49,0:00:40.68,Cap,,0,0,0,,close against the\Nnarrow
+Dialogue: 0,0:00:40.70,0:00:42.52,Cap,,0,0,0,,highway under cold\Nmoonlight.
+Dialogue: 0,0:00:42.54,0:00:44.36,Cap,,0,0,0,,Inspired by a chilling\Nlate-night
+Dialogue: 0,0:00:44.38,0:00:46.13,Cap,,0,0,0,,highway story, retold\Nin our own
+Dialogue: 0,0:00:46.15,0:00:48.17,Cap,,0,0,0,,words with original\Nartwork.
+Dialogue: 0,0:00:48.19,0:00:50.03,Cap,,0,0,0,,About forty-five\Nminutes into the
+Dialogue: 0,0:00:50.05,0:00:51.77,Cap,,0,0,0,,mist, heavy exhaustion\Nsuddenly
+Dialogue: 0,0:00:51.79,0:00:53.50,Cap,,0,0,0,,slammed into my\Neyelids.
+Dialogue: 0,0:00:53.52,0:00:55.55,Cap,,0,0,0,,There were no houses,\Nno streetlights,
+Dialogue: 0,0:00:55.57,0:00:57.38,Cap,,0,0,0,,and no safe parking\Nspots anywhere
+Dialogue: 0,0:00:57.40,0:00:59.06,Cap,,0,0,0,,along the dark\Nshoulder.
+Dialogue: 0,0:00:59.08,0:01:01.05,Cap,,0,0,0,,Finally, I pulled onto\Nthe damp grass
+Dialogue: 0,0:01:01.07,0:01:03.04,Cap,,0,0,0,,and tucked my car\Nbehind thick bushes
+Dialogue: 0,0:01:03.06,0:01:05.41,Cap,,0,0,0,,so passing drivers\Ncould not spot me.
+Dialogue: 0,0:01:05.43,0:01:07.00,Cap,,0,0,0,,I killed the lights,\Nleaned my
+Dialogue: 0,0:01:07.02,0:01:08.58,Cap,,0,0,0,,seat back, and glanced\Ndown at
+Dialogue: 0,0:01:08.60,0:01:10.44,Cap,,0,0,0,,the glowing dashboard\Nclock.
+Dialogue: 0,0:01:10.46,0:01:12.18,Cap,,0,0,0,,It read eleven\Ntwenty-two at night
+Dialogue: 0,0:01:12.20,0:01:13.46,Cap,,0,0,0,,before I shut my eyes\Nand
+Dialogue: 0,0:01:13.48,0:01:15.27,Cap,,0,0,0,,drifted into a deep\Nsleep.
+Dialogue: 0,0:01:15.29,0:01:17.58,Cap,,0,0,0,,Later in the dark, a\Nsharp scraping noise
+Dialogue: 0,0:01:17.60,0:01:20.15,Cap,,0,0,0,,pulled me awake inside\Nthe quiet cabin.
+Dialogue: 0,0:01:20.17,0:01:22.34,Cap,,0,0,0,,Scritch, scratch,\Nscritch—like long
+Dialogue: 0,0:01:22.36,0:01:24.34,Cap,,0,0,0,,fingernails dragging\Nslowly down
+Dialogue: 0,0:01:24.36,0:01:26.66,Cap,,0,0,0,,the car door and glass\Noutside.
+Dialogue: 0,0:01:26.68,0:01:28.64,Cap,,0,0,0,,The red clock read\Neleven fifty, then
+Dialogue: 0,0:01:28.66,0:01:30.63,Cap,,0,0,0,,the noise stopped, so\NI blamed a wild
+Dialogue: 0,0:01:30.65,0:01:32.99,Cap,,0,0,0,,forest animal and fell\Nback asleep.
+Dialogue: 0,0:01:33.01,0:01:35.29,Cap,,0,0,0,,Not long after, the\Nexact same scratching
+Dialogue: 0,0:01:35.31,0:01:37.08,Cap,,0,0,0,,woke me again at\Ntwelve forty in
+Dialogue: 0,0:01:37.10,0:01:39.36,Cap,,0,0,0,,the morning—louder and\Nrelentless.
+Dialogue: 0,0:01:39.38,0:01:41.25,Cap,,0,0,0,,My pulse froze as I\Nlifted my eyes
+Dialogue: 0,0:01:41.27,0:01:43.13,Cap,,0,0,0,,toward the rearview\Nmirror.
+Dialogue: 0,0:01:43.15,0:01:44.86,Cap,,0,0,0,,Just then, a dark\Nhuman shadow
+Dialogue: 0,0:01:44.88,0:01:46.63,Cap,,0,0,0,,bolted away from my\Nrear bumper
+Dialogue: 0,0:01:46.65,0:01:48.62,Cap,,0,0,0,,and vanished into the\Ntrees.
+Dialogue: 0,0:01:48.64,0:01:50.32,Cap,,0,0,0,,Remembering an old\Nstory about a
+Dialogue: 0,0:01:50.34,0:01:52.02,Cap,,0,0,0,,man who scratches\Nparked cars to
+Dialogue: 0,0:01:52.04,0:01:53.77,Cap,,0,0,0,,ambush drivers, I\Ntwisted the key
+Dialogue: 0,0:01:53.79,0:01:55.74,Cap,,0,0,0,,and sped back onto the\Nroad.
+Dialogue: 0,0:01:55.76,0:01:57.83,Cap,,0,0,0,,A hundred yards ahead,\Nmy headlights swept
+Dialogue: 0,0:01:57.85,0:01:59.46,Cap,,0,0,0,,around a sharp curve\Nand lit up a
+Dialogue: 0,0:01:59.48,0:02:01.58,Cap,,0,0,0,,second car stopped on\Nthe shoulder.
+Dialogue: 0,0:02:01.60,0:02:03.51,Cap,,0,0,0,,Its driver-side door\Nstood wide open
+Dialogue: 0,0:02:03.53,0:02:05.12,Cap,,0,0,0,,toward the asphalt,\Nyet when I
+Dialogue: 0,0:02:05.14,0:02:06.78,Cap,,0,0,0,,slowed down to peek\Ninside, the
+Dialogue: 0,0:02:06.80,0:02:08.87,Cap,,0,0,0,,front seat was\Ncompletely empty.
+Dialogue: 0,0:02:08.89,0:02:10.71,Cap,,0,0,0,,Then I checked my\Nrearview mirror—and
+Dialogue: 0,0:02:10.73,0:02:12.20,Cap,,0,0,0,,a terrifying man was\Nsprinting
+Dialogue: 0,0:02:12.22,0:02:14.11,Cap,,0,0,0,,straight at me through\Nthe fog!
+Dialogue: 0,0:02:14.13,0:02:15.84,Cap,,0,0,0,,He waved wildly and\Nscreamed at the
+Dialogue: 0,0:02:15.86,0:02:17.36,Cap,,0,0,0,,top of his lungs for\Nme to stop
+Dialogue: 0,0:02:17.38,0:02:19.22,Cap,,0,0,0,,the car and get out\Nright now!
+Dialogue: 0,0:02:19.24,0:02:21.14,Cap,,0,0,0,,Panic exploded in my\Nchest as I floored
+Dialogue: 0,0:02:21.16,0:02:23.06,Cap,,0,0,0,,the gas pedal and\Nbolted down the empty
+Dialogue: 0,0:02:23.08,0:02:25.22,Cap,,0,0,0,,highway without ever\Nlooking back.
+Dialogue: 0,0:02:25.24,0:02:26.95,Cap,,0,0,0,,After that night, I\Nnever saw that
+Dialogue: 0,0:02:26.97,0:02:28.69,Cap,,0,0,0,,stranger again or\Nlearned why that
+Dialogue: 0,0:02:28.71,0:02:30.45,Cap,,0,0,0,,other car's door hung\Nopen.
+Dialogue: 0,0:02:30.47,0:02:32.42,Cap,,0,0,0,,One hard rule stayed\Nburned into my
+Dialogue: 0,0:02:32.44,0:02:34.40,Cap,,0,0,0,,memory forever: never\Nsleep in your
+Dialogue: 0,0:02:34.42,0:02:36.58,Cap,,0,0,0,,car beside a lonely\Nforest road.
+Dialogue: 0,0:02:36.60,0:02:38.21,Cap,,0,0,0,,Because while your\Neyes are shut,
+Dialogue: 0,0:02:38.23,0:02:39.85,Cap,,0,0,0,,someone might already\Nbe standing
+Dialogue: 0,0:02:39.87,0:02:41.27,Cap,,0,0,0,,outside watching you.
+Dialogue: 0,0:02:41.29,0:02:43.75,Cap,,0,0,0,,Would you sleep beside\Na lonely forest road?

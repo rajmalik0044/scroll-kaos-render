@@ -2,33 +2,25 @@ import React from 'react';
 import { Set3 } from './Stage3';
 import { CamSpec } from './k3/Cam';
 import { V3, ss } from './k3/core';
+import { Night } from './k3/World';
 import { Person } from './k3/Person';
-import { MonsterIntro, introCam, IntroBeat, flashK } from './k3/Intro';
-import { Creature } from './k3/Creature';
 import { SoundTag, Pulse } from './k3/Kit3';
 import {
+  KIT,
   HERO,
-  HERO_PJ,
-  GRANDPA,
-  GRANDMA,
-  UPSTAIRS_THING,
-  UPSTAIRS_BOX,
-  BEDROOM_BOX,
-  STAIRS_BOX,
-  LIVING_BOX,
-  EXT_BOX,
-  HouseExterior,
-  UpstairsBedroom,
-  DownstairsBedroom,
-  StaircaseHall,
-  MorningLivingRoom,
-  GorillaModel,
-  BoyHeadphones,
-} from './GrandmaHouse';
+  MIRA,
+  PURSUER,
+  HeroSedan,
+  AbandonedSedan,
+  ForestHighway,
+  ReunionPorch,
+  RoadsideLamp,
+} from './MidnightHighway';
 
 // Vertical 9:16 sets (1080x1920): drawn natively for the tall frame, importing nothing from SetsL.tsx.
 const FR: Record<string, number> = { wide: 1, waist: 0.62, bust: 0.42, close: 0.3, detail: 0.22 };
 const MOVE: Record<string, CamSpec['move']> = { still: 'hold', rise: 'crane' };
+const EXT_BOX: [number, number, number, number, number, number] = [-16, 16, 0.25, 10, -20, 20];
 const camR = (v: any, p: V3, l: V3, o: Partial<CamSpec> = {}, k0 = 1): CamSpec => {
   const k = (FR[v?.fr as string] ?? 1) / k0;
   return {
@@ -37,176 +29,205 @@ const camR = (v: any, p: V3, l: V3, o: Partial<CamSpec> = {}, k0 = 1): CamSpec =
     fov: 58,
     dir: v?.dir ?? 1,
     breath: 1,
-    box: BEDROOM_BOX,
+    box: EXT_BOX,
     ...o,
     move: v?.cm ? MOVE[v.cm] ?? v.cm : o.move,
   };
 };
 
-export const rhouseext: Set3 = ({ t, v, tag }) => {
-  if (v?.tag) tag({ at: [0, 3.9, -0.9], text: 'UPSTAIRS', big: true });
+export const rporch: Set3 = ({ t, len, v, tag }) => {
+  const doorOpen = v?.act === 'cardoor:open' ? 0.1 + 0.75 * ss(t / Math.max(0.8, len)) : v?.act === 'cardoor:close' ? 0.85 * (1 - ss(t / Math.max(0.8, len))) : Number(v?.door ?? 0.25);
+  if (v?.tag) tag({ at: [0.2, 2.0, 1.8], text: v.tagText || 'LATE NIGHT', big: true });
   return (
     <>
-      <HouseExterior t={t} upstairsLit />
-      {v?.hero !== false && <Person s={HERO} at={[-0.45, 0, 3.3]} rot={Math.PI - 0.25} t={t} pose={v?.pose || 'idle'} expr={v?.expr || 'fear'} seed={3} />}
+      <Night t={t} density={0.025} amb={0.62} moonI={1.8} sky={KIT.night} fog={KIT.fog} />
+      <ReunionPorch t={t} doorOpen={0.6} />
+      <HeroSedan at={[1.4, 0, 5.1]} rot={[0, -0.35, 0]} t={t} headlights={!!v?.lights} doorOpen={doorOpen} showDriver={false} />
+      <Person s={HERO} at={[0.25, 0.36, 0.5]} rot={-0.55} t={t} pose={v?.pose || 'idle'} expr={v?.expr || 'calm'} seed={3} />
+      <Person s={MIRA} at={[-0.7, 0.36, 0.1]} rot={0.9} t={t} pose={v?.mpose || 'idle'} expr={v?.mexpr || 'sad'} seed={8} />
     </>
   );
 };
-rhouseext.camR = (v) => camR(v, [2.2, 2.0, 9.4], [0, 2.2, 0.2], { fov: 60, box: EXT_BOX, minD: 1.8 });
+rporch.camR = (v) => camR(v, [1.5, 1.8, 4.8], [-0.1, 1.3, 0.4], { fov: 58, minD: 1.4 }, 0.9);
 
-export const rupstairsroom: Set3 = ({ t, len, v, tag }) => {
-  const open = v?.open !== undefined ? Number(v.open) : v?.act === 'closet:open' ? 0.1 + 0.65 * ss(t / Math.max(1, len)) : 0.1;
-  if (v?.tag) tag({ at: [-1.8, 1.8, -0.55], text: 'TWO CLOSETS', big: true });
+export const rhighway: Set3 = ({ t, len, v, tag }) => {
+  const drift = v?.driving ? (t / Math.max(1, len)) * 3.4 : 0;
+  const carZ = v?.driving ? 3.2 - drift : 1.0;
+  if (v?.tag) tag({ at: [0, 1.9, carZ], text: v.tagText || 'LONELY ROAD', big: true });
   return (
     <>
-      <UpstairsBedroom t={t} leftOpen={open} rightOpen={v?.rightOpen ?? 0.05} lamp={v?.lamp ?? 0} />
-      {v?.boy && <Person s={HERO} at={[0.2, 0, 1.7]} rot={Math.PI + 0.15} t={t} pose={v?.pose || 'look'} expr={v?.expr || 'fear'} seed={3} />}
-      {v?.shadow && <Creature c={UPSTAIRS_THING} at={[-2.05, 0, -0.55]} rot={Math.PI / 2} t={t} pose="stand" seed={7} />}
-      {v?.thump && <SoundTag at={[0, 0.85, -0.4]} text="THUMP... THUMP" t={t} />}
+      <Night t={t} density={0.036} amb={0.56} moonI={2.1} sky={KIT.night} fog={KIT.fog} />
+      <ForestHighway t={t} bend={!!v?.bend} bushes distantLamp={false} />
+      <HeroSedan at={[0.9, 0, carZ]} rot={[0, Math.PI, 0]} t={t} headlights driving={!!v?.driving} driverPose="sit" driverExpr={v?.expr || 'calm'} clockTime={v?.clock || '11:05'} />
     </>
   );
 };
-rupstairsroom.camR = (v) => camR(v, [0.4, 1.48, 2.85], [0, 1.18, -1.25], { fov: 58, box: UPSTAIRS_BOX, minD: 1.45 }, 0.92);
+rhighway.camR = (v) => camR(v, [2.4, 2.0, 5.8], [0.9, 1.0, 0.4], { fov: 60, minD: 1.5 }, 0.92);
 
-export const rgorillaroom: Set3 = ({ t, v, tag }) => {
-  if (v?.tag) tag({ at: [0.3, 1.95, -0.1], text: 'A GORILLA?!', big: true });
+export const rparked: Set3 = ({ t, len, v, tag }) => {
+  const p = ss(t / Math.max(0.8, len));
+  const stalkerX = v?.bolt ? -4.1 - p * 3.4 : -2.55;
+  const stalkerZ = v?.bolt ? -2.3 - p * 3.0 : -0.35;
+  if (v?.tag) tag({ at: [-3.8, 1.65, 0.2], text: v.tagText || 'SCRITCH... SCRATCH', big: true });
   return (
     <>
-      <UpstairsBedroom t={t} leftOpen={0.95} rightOpen={0.1} lamp={0.5} />
-      <GorillaModel at={[0.25, 0, -0.15]} rot={0.2} t={t} />
-      {v?.boy && <Person s={HERO} at={[-0.9, 0, 1.65]} rot={Math.PI - 0.5} t={t} pose={v?.pose || 'cheer'} expr={v?.expr || 'smile'} seed={3} />}
-    </>
-  );
-};
-rgorillaroom.camR = (v) => camR(v, [1.35, 1.45, 2.65], [0, 1.1, -0.2], { fov: 58, box: UPSTAIRS_BOX, minD: 1.4 }, 0.88);
-
-export const rboybed: Set3 = ({ t, v, tag }) => {
-  if (v?.tag) tag({ at: [-0.9, 2.45, 0.15], text: 'THUMP... THUMP', big: true });
-  const inBed = v?.inBed !== false;
-  return (
-    <>
-      <DownstairsBedroom t={t} lamp={v?.lamp ?? 0.25} doorOpen={v?.door ?? 0.08} bump={inBed ? 1 : 0} />
-      <Person
-        s={HERO_PJ}
-        at={inBed ? [-1.15, 0.56, -0.05] : [0.25, 0, 1.35]}
-        rot={inBed ? 0.15 : Math.PI - 0.3}
+      <Night t={t} density={0.038} amb={0.55} moonI={2.0} sky={KIT.night} fog={KIT.fog} />
+      <ForestHighway t={t} bushes distantLamp={false} />
+      <HeroSedan
+        at={[-3.9, 0, 0.2]}
+        rot={[0, 0.22, 0]}
         t={t}
-        pose={v?.pose || (inBed ? 'sleep' : 'cower')}
-        expr={v?.expr || 'fear'}
-        seed={3}
+        headlights={!!v?.lights}
+        brakes={!!v?.brakes}
+        scratch={v?.scratch ? 0.95 : 0}
+        clockTime={v?.clock || '11:22'}
+        mirrorMode={v?.bolt ? 'dart' : 'empty'}
+        driverPose={v?.sleep ? 'sleep' : 'sit'}
+        driverExpr={v?.expr || (v?.sleep ? 'sleepy' : 'fear')}
       />
-      {v?.thump && <SoundTag at={[-0.6, 2.25, 0.1]} text="THUMP!" t={t} />}
-    </>
-  );
-};
-rboybed.camR = (v) => camR(v, [1.25, 1.5, 2.4], [-0.9, 1.0, 0.05], { fov: 56, box: BEDROOM_BOX, minD: 1.35 }, 0.82);
-
-export const rhalltalk: Set3 = ({ t, v }) => (
-  <>
-    <StaircaseHall t={t} doorOpen={0.4} />
-    <Person s={HERO_PJ} at={[0.4, 0, 1.35]} rot={0.65} t={t} pose={v?.pose || 'point'} expr={v?.expr || 'fear'} seed={3} />
-    <Person s={GRANDPA} at={[1.6, 0, 2.0]} rot={-Math.PI + 0.65} t={t} pose={v?.gpose || 'idle'} expr={v?.gexpr || 'calm'} seed={9} />
-  </>
-);
-rhalltalk.camR = (v) => camR(v, [-0.55, 1.48, 2.85], [0.85, 1.18, 1.65], { fov: 56, box: STAIRS_BOX, minD: 1.35 }, 0.8);
-
-export const rstaircase: Set3 = ({ t, v, tag }) => {
-  if (v?.tag) tag({ at: [-0.7, 1.45, -0.4], text: v.tagText || '1... 2... 3... 4... 5', big: true });
-  return (
-    <>
-      <StaircaseHall t={t} doorOpen={v?.door ?? 0.12} stepPulse={v?.pulse ?? 1} stepText={v?.stepText} />
-      {v?.boy && <Person s={HERO_PJ} at={[1.4, 0, 2.05]} rot={-2.3} t={t} pose="cower" expr="shock" seed={3} />}
-      {v?.pulse && <Pulse at={[-0.7, v?.lower ? 0.4 : 1.75, v?.lower ? 0.9 : -1.1]} t={t} r={0.95} />}
-    </>
-  );
-};
-rstaircase.camR = (v) => camR(v, [1.6, v?.lower ? 1.05 : 1.55, 2.7], [-0.7, v?.lower ? 0.7 : 1.6, -0.45], { fov: 58, box: STAIRS_BOX, minD: 1.45 }, 0.92);
-
-export const rguncabinet: Set3 = ({ t, len, v, tag }) => {
-  const scratch = v?.scratch !== undefined ? Number(v.scratch) : ss(t / Math.max(0.8, len));
-  if (v?.tag) tag({ at: [2.1, 1.55, -2.2], text: 'GUN CABINET', big: true });
-  return (
-    <>
-      <DownstairsBedroom t={t} lamp={v?.lamp ?? 0.25} doorOpen={v?.door ?? 0.6} scratch={scratch} bump={v?.grandpa ? 0 : 1} flashOn={!!v?.grandpa} />
-      {!v?.detailOnly && (
+      {v?.stalker && (
         <Person
-          s={HERO_PJ}
-          at={v?.grandpa ? [-0.35, 0.05, 0.95] : [-1.15, 0.56, -0.05]}
-          rot={v?.grandpa ? 0.8 : 0.7}
+          s={PURSUER}
+          at={[stalkerX, 0, stalkerZ]}
+          rot={v?.bolt ? -2.35 : -1.45}
           t={t}
-          pose={v?.pose || 'scream'}
-          expr={v?.expr || 'shock'}
-          seed={3}
+          pose={v?.bolt ? 'run' : 'crouch'}
+          expr="angry"
+          travel={false}
+          seed={14}
         />
       )}
-      {v?.grandpa && <Person s={GRANDPA} at={[0.75, 0, 1.45]} rot={Math.PI - 0.5} t={t} pose="point" expr="shock" seed={9} />}
+      {v?.scratch && <SoundTag at={[-3.1, 1.4, 0.35]} text="SCRATCH!" t={t} />}
+      {v?.scratch && <Pulse at={[-3.05, 0.9, 0.2]} t={t} r={0.7} floor={false} />}
     </>
   );
 };
-rguncabinet.camR = (v) => camR(v, [-0.5, 1.42, 2.35], [1.4, 1.18, -1.5], { fov: 56, box: BEDROOM_BOX, minD: 1.35 }, 0.78);
+rparked.camR = (v) => camR(v, [-0.9, 1.65, 4.9], [-3.8, 1.0, 0.1], { fov: 58, minD: 1.35 }, 0.9);
 
-export const runderbed: Set3 = ({ t, v, tag }) => {
-  if (v?.tag) tag({ at: [-0.8, 0.55, 0.6], text: 'BEDSHEET FORT', big: true });
+export const rcabin: Set3 = ({ t, len, v, tag }) => {
+  const focus = v?.focus || 'driver';
+  const timeStr = v?.clock || '12:40';
+  if (v?.tag) {
+    const tagAt: V3 = focus === 'clock' ? [-0.08, 1.05, 0.44] : [-0.45, 1.25, 0.1];
+    tag({ at: tagAt, text: v.tagText || timeStr, big: true });
+  }
   return (
     <>
-      <DownstairsBedroom t={t} lamp={0.5} doorOpen={0.2} sheetFort />
-      <Person s={HERO_PJ} at={[-0.25, 0.12, 0.35]} rot={Math.PI} t={t} pose="sleep" expr={v?.expr || 'smile'} seed={3} />
-      <BoyHeadphones at={[-0.25, 0.22, 0.88]} rot={[Math.PI / 2, 0, 0]} t={t} s={1.65} />
+      <Night t={t} density={0.032} amb={0.6} moonI={1.9} sky={KIT.night} fog={KIT.fog} />
+      <ForestHighway t={t} bushes distantLamp={false} />
+      <HeroSedan
+        at={[0, 0, 0]}
+        rot={[0, 0, 0]}
+        t={t}
+        headlights={!!v?.lights}
+        brakes={!!v?.brakes}
+        clockTime={timeStr}
+        scratch={v?.scratch ?? 0.85}
+        mirrorMode={v?.mirror || 'empty'}
+        driving={!!v?.driving}
+        driverPose={v?.pose || 'sit'}
+        driverExpr={v?.expr || 'fear'}
+        showDriver={focus !== 'clock' && focus !== 'key'}
+        openCabin
+      />
+      {v?.scratchSound && <SoundTag at={[-0.95, 1.15, -0.1]} text="SCRATCH!" t={t} />}
     </>
   );
 };
-runderbed.camR = (v) => camR(v, [1.5, 0.72, 2.3], [-0.45, 0.35, 0.4], { fov: 56, box: BEDROOM_BOX, minD: 1.3 }, 0.78);
+rcabin.camR = (v) => {
+  const f = v?.focus || 'driver';
+  if (f === 'clock') return camR(v, [0.02, 0.94, -0.06], [-0.08, 0.84, 0.44], { fov: 48, minD: 0.4 }, 0.95);
+  if (f === 'window') return camR(v, [0.22, 1.05, 0.15], [-0.9, 0.92, 0.04], { fov: 54, minD: 0.6 }, 0.92);
+  return camR(v, [0.62, 1.14, 0.16], [-0.38, 0.98, -0.12], { fov: 56, minD: 0.68 }, 0.92);
+};
 
-export const rmorningtwist: Set3 = ({ t, v, tag }) => {
-  if (v?.tag) tag({ at: [0.2, 1.65, -0.4], text: 'COUSIN HEARD TOO?!', big: true });
+export const rmirrorview: Set3 = ({ t, len, v, tag }) => {
+  const mode: 'dart' | 'chase' = v?.mode === 'chase' ? 'chase' : 'dart';
+  const p = ss(t / Math.max(0.8, len));
+  if (v?.tag) tag({ at: [0, 1.3, 0.5], text: v.tagText || (mode === 'chase' ? 'HE IS RUNNING!' : 'A SHADOW!'), big: true });
   return (
     <>
-      <MorningLivingRoom t={t} />
-      <Person s={GRANDMA} at={[-0.85, 0, -0.35]} rot={0.45} t={t} pose="sit" expr="smile" seed={12} />
-      <Person s={GRANDPA} at={[0.95, 0, -0.25]} rot={-0.55} t={t} pose="sit" expr="smile" seed={9} />
-      <Person s={HERO} at={[0.1, 0, 1.2]} rot={Math.PI - 0.15} t={t} pose="sit" expr={v?.expr || 'shock'} seed={3} />
+      <Night t={t} density={0.032} amb={0.58} moonI={2.1} sky={KIT.night} fog={KIT.fog} />
+      <ForestHighway t={t} bushes distantLamp={false} />
+      <HeroSedan
+        at={[0, 0, 0]}
+        rot={[0, 0, 0]}
+        t={t}
+        headlights
+        brakes={mode === 'chase'}
+        clockTime={mode === 'chase' ? '12:43' : '12:40'}
+        mirrorMode={mode}
+        driverPose="look"
+        driverExpr="shock"
+        showDriver={false}
+        openCabin
+      />
+      <Person
+        s={PURSUER}
+        at={mode === 'chase' ? [0.1, 0, -4.6 + p * 2.2] : [-1.8 - p * 3.0, 0, -4.2 - p * 2.5]}
+        rot={mode === 'chase' ? 0 : -2.3}
+        t={t}
+        pose="run"
+        expr="angry"
+        travel={false}
+        seed={14}
+      />
     </>
   );
 };
-rmorningtwist.camR = (v) => camR(v, [1.5, 1.45, 2.7], [0, 1.05, 0.1], { fov: 58, box: LIVING_BOX, minD: 1.4 }, 0.85);
+rmirrorview.camR = (v) => camR(v, [0.1, 1.16, -0.14], [0, 1.18, 0.5], { fov: 46, minD: 0.45 }, 0.95);
 
-const R_INTRO_AT: V3 = [-0.55, 0, -0.55];
-const R_INTRO_ROT = 0.4;
-export const rreveal: Set3 = ({ t, len, v }) => {
-  const beat: IntroBeat = v?.beat || 'dark';
-  const hit = beat === 'lunge' ? flashK(t, len * 0.78, 0.9) : 0;
+export const rabandoned: Set3 = ({ t, len, v, tag }) => {
+  const doorOpen = v?.act === 'abandoned:open' ? 0.5 + 0.45 * ss(t / Math.max(0.6, len)) : 0.92;
+  if (v?.tag) tag({ at: [-1.5, 1.55, -2.5], text: v.tagText || 'EMPTY SEAT', big: true });
   return (
     <>
-      <UpstairsBedroom t={t} leftOpen={0.45 + 0.35 * ss(t / Math.max(1, len))} rightOpen={0.05} lamp={0} />
-      <MonsterIntro c={UPSTAIRS_THING} beat={beat} t={t} len={len} at={R_INTRO_AT} rot={R_INTRO_ROT} />
-      {hit > 0 && <pointLight position={[0.1, 1.3, 1.4]} intensity={14 * hit} distance={9} decay={1.2} color="#ffffff" />}
+      <Night t={t} density={0.035} amb={0.58} moonI={2.1} sky={KIT.night} fog={KIT.fog} />
+      <ForestHighway t={t} bend bushes distantLamp={false} />
+      <AbandonedSedan at={[-1.3, 0, -3.0]} rot={[0, 0.18, 0]} t={t} doorOpen={doorOpen} />
+      {v?.heroCar !== false && (
+        <HeroSedan at={[1.2, 0, 3.2]} rot={[0, Math.PI - 0.12, 0]} t={t} headlights brakes clockTime="12:42" driverPose="look" driverExpr="fear" />
+      )}
     </>
   );
 };
-rreveal.camR = (v) => {
-  const c = introCam(v?.beat || 'dark', R_INTRO_AT, UPSTAIRS_THING.height, R_INTRO_ROT);
-  return { ...c, fov: Math.min(72, (c.fov ?? 40) * 1.35) };
+rabandoned.camR = (v) => camR(v, [-2.9, 1.8, 2.5], [-1.2, 0.9, -2.8], { fov: 58, minD: 1.3 }, 0.9);
+
+export const rchase: Set3 = ({ t, len, v, tag }) => {
+  const p = ss(t / Math.max(0.8, len));
+  const runnerZ = v?.escape ? -5.8 - p * 2.4 : -6.0 + p * 2.5;
+  const carZ = v?.escape ? 1.5 + p * 4.8 : 0.6 + p * 1.3;
+  if (v?.tag) tag({ at: [0.35, 2.2, runnerZ], text: v.tagText || 'STOP THE CAR!', big: true });
+  return (
+    <>
+      <Night t={t} density={0.035} amb={0.58} moonI={2.2} sky={KIT.night} fog={KIT.fog} />
+      <ForestHighway t={t} bend bushes distantLamp={false} />
+      <HeroSedan at={[0.9, 0, carZ]} rot={[0, 0, 0]} t={t} headlights brakes={!v?.escape} driving clockTime="12:43" driverPose="look" driverExpr="shock" />
+      <Person s={PURSUER} at={[0.3, 0, runnerZ]} rot={0.18} t={t} pose="run" expr="scream" travel={false} seed={14} />
+      <pointLight position={[0.3, 1.9, runnerZ + 1.2]} intensity={2.6} distance={5} color={KIT.cold} />
+      {v?.shout && <SoundTag at={[0.3, 2.1, runnerZ]} text="STOP!" t={t} />}
+    </>
+  );
 };
+rchase.camR = (v) => camR(v, [-1.7, 1.6, 2.8], [0.35, 1.15, -3.2], { fov: 60, minD: 1.35 }, 0.9);
 
 export const rqcard: Set3 = ({ t }) => (
   <>
-    <UpstairsBedroom t={t} leftOpen={0.55} rightOpen={0.05} lamp={0} />
-    <Creature c={UPSTAIRS_THING} at={[-1.95, 0, -0.55]} rot={Math.PI / 2 - 0.25} t={t} pose="stand" seed={7} />
-    <Person s={HERO} at={[0.35, 0, 1.65]} rot={Math.PI - 0.3} t={t} pose="look" expr="fear" seed={3} />
+    <Night t={t} density={0.038} amb={0.52} moonI={1.8} sky={KIT.night} fog={KIT.fog} />
+    <ForestHighway t={t} bushes distantLamp />
+    <RoadsideLamp at={[-2.6, 0, 1.2]} lit t={t} seed={9} />
+    <HeroSedan at={[1.0, 0, -2.5]} rot={[0, Math.PI, 0]} t={t} headlights driving driverPose="sit" driverExpr="fear" />
   </>
 );
-rqcard.camR = () => ({ p: [1.65, 1.65, 3.35], l: [-0.85, 1.25, -0.55], fov: 62, move: 'orbit', amt: 0.25, box: UPSTAIRS_BOX });
+rqcard.camR = (v) => camR(v, [-2.2, 2.0, 5.8], [0, 1.2, -2.0], { fov: 58 }, 1);
 
 export const SETS: Record<string, Set3> = {
-  rhouseext,
-  rupstairsroom,
-  rgorillaroom,
-  rboybed,
-  rhalltalk,
-  rstaircase,
-  rguncabinet,
-  runderbed,
-  rmorningtwist,
-  rreveal,
+  rporch,
+  rhighway,
+  rparked,
+  rcabin,
+  rmirrorview,
+  rabandoned,
+  rchase,
   rqcard,
 };

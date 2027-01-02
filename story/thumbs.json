@@ -1,27 +1,22 @@
 {
   "A": {
-    "layout": "low angle staircase bottom left terrified boy, tall dark shadow at top landing right, title top left",
-    "background": "dark two-flight oak farmhouse staircase with red velvet runner and cold blue upstairs glow",
-    "concept": "footsteps descending an empty dark wooden staircase toward a hiding teenager below"
+    "layout": "driver side car window close angle center, shocked driver inside cabin, dark reaching silhouette left, title top left",
+    "background": "foggy midnight forest shoulder behind dense pine bushes lit by red 12:40 dashboard glow",
+    "concept": "fingernails scratching across the outside of a parked sedan window at 12:40 AM while Noah wakes inside"
   },
   "B": {
-    "layout": "open oak closet doorway left, tall clawed shadow reaching out, recoiling boy right, title bottom left",
-    "background": "long narrow moonlit upstairs bedroom with timber planks and iron bed",
-    "concept": "tall dark figure emerging from the upstairs closet crack while the boy recoils"
+    "layout": "sharp forest road curve center, dark burgundy car with driver door swung wide open left, headlights sweeping from right, title top right",
+    "background": "misty unlit two-lane pine highway bend with amber interior car dome light",
+    "concept": "empty second car parked around the bend at midnight with its driver-side door hanging wide open"
   },
   "C": {
-    "layout": "boy hiding under bedsheet fort with headphones left, clawed walnut gun cabinet right, title centered top",
-    "background": "shadowed downstairs guest bedroom lit by amber lamp and flashlight beam",
-    "concept": "teenager hiding under a bedsheet fortress beside a freshly scratched wooden gun cabinet"
+    "layout": "low rear bumper chase angle, glowing red taillights foreground right, sprinting dark-coated man center road, title centered top",
+    "background": "dark wet asphalt forest road in thick midnight fog lit by red brake lights",
+    "concept": "terrifying man sprinting straight at the fleeing sedan through rear brake-light fog"
   },
-  "R1": {
-    "layout": "vertical front yard view, boy back turned bottom left looking up, glowing upstairs gable window center, title lower third",
-    "background": "two-story weathered grandmother farmhouse at midnight surrounded by autumn trees and fog",
-    "concept": "boy staring up at the pale blue glowing upstairs window of an old haunted farmhouse"
-  },
-  "R2": {
-    "layout": "vertical bedroom corner, clawed glass gun cabinet top right, boy cowering by bedsheet fort foreground, title lower third",
-    "background": "dark downstairs bedroom corner swept by a warm flashlight beam",
-    "concept": "scratching claw marks glowing down a locked wooden gun cabinet while the boy hides"
+  "R": {
+    "layout": "tall vertical forest highway view, sedan hidden behind bushes bottom left, crouching stalker near trunk, title lower third",
+    "background": "deep pine trees and grassy highway shoulder under cold moonlight and drifting mist",
+    "concept": "lonely car concealed behind roadside bushes while a shadowy figure lurks beside the rear fender at 12:40 AM"
   }
 }

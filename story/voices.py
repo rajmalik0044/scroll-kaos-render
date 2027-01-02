@@ -9,6 +9,7 @@ from voicecast import SPEAKER_NAMES as BASE_NAMES              # noqa: E402
 VOICES = {
     **PERMANENT,
     **OPTIONAL,
+    'pursuer': ('en-US-GuyNeural', 1.00),
 }
 
 # One speaker only in the Reel so Instagram Voice translation works cleanly.
@@ -16,13 +17,14 @@ REEL_VOICES = []
 
 PITCH = {
     **BASE_PITCH,
+    'pursuer': 0.94,
 }
 
 SPEAKER_NAMES = {
     **BASE_NAMES,
-    'teacher': 'GRANDPA',
-    'mother': 'GRANDMA',
     'man': '',
+    'sister': 'MIRA',
+    'pursuer': 'THE MAN',
 }
 
 SAY = []
